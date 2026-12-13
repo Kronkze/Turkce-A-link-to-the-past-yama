@@ -1,0 +1,321 @@
+{
+  "description": "ALTTP Pause Menu Item Names (35 entries, 2 lines x 8 chars max each). Set trTop/trBot (max 8 uppercase chars A-Z, space, -) to translate.",
+  "count": 35,
+  "items": [
+    {
+      "id": 0,
+      "label": "Bow (No Arrows)",
+      "pcOffset": "0x6F1C9",
+      "enTop": "        ",
+      "enBot": "{256B}{256C}      ",
+      "trTop": "        ",
+      "trBot": "  YAY   "
+    },
+    {
+      "id": 1,
+      "label": "Boomerang",
+      "pcOffset": "0x6F1E9",
+      "enTop": "        ",
+      "enBot": "{2570}{2571}{2572}{2573}{2574}{2575}{2576}{2577}",
+      "trTop": "        ",
+      "trBot": "BUMERANG"
+    },
+    {
+      "id": 2,
+      "label": "Hookshot",
+      "pcOffset": "0x6F209",
+      "enTop": "        ",
+      "enBot": "HOOKSHOT",
+      "trTop": "  KANCA ",
+      "trBot": "  ATICI "
+    },
+    {
+      "id": 3,
+      "label": "Bomb",
+      "pcOffset": "0x6F229",
+      "enTop": "        ",
+      "enBot": "BOMB    ",
+      "trTop": "        ",
+      "trBot": " BOMBA  "
+    },
+    {
+      "id": 4,
+      "label": "Mushroom",
+      "pcOffset": "0x6F249",
+      "enTop": "        ",
+      "enBot": "MUSHROOM",
+      "trTop": "        ",
+      "trBot": " MANTAR "
+    },
+    {
+      "id": 5,
+      "label": "Fire Rod",
+      "pcOffset": "0x6F269",
+      "enTop": "        ",
+      "enBot": "FIREROD ",
+      "trTop": "  ATES  ",
+      "trBot": "  ASASI "
+    },
+    {
+      "id": 6,
+      "label": "Ice Rod",
+      "pcOffset": "0x6F289",
+      "enTop": "        ",
+      "enBot": "ICEROD  ",
+      "trTop": "  BUZ   ",
+      "trBot": "  ASASI "
+    },
+    {
+      "id": 7,
+      "label": "Bombos",
+      "pcOffset": "0x6F2A9",
+      "enTop": "        ",
+      "enBot": "BOMBOS  ",
+      "trTop": "        ",
+      "trBot": " BOMBOS "
+    },
+    {
+      "id": 8,
+      "label": "Ether",
+      "pcOffset": "0x6F2C9",
+      "enTop": "        ",
+      "enBot": "ETHER   ",
+      "trTop": "        ",
+      "trBot": "  ETER  "
+    },
+    {
+      "id": 9,
+      "label": "Quake",
+      "pcOffset": "0x6F2E9",
+      "enTop": "        ",
+      "enBot": "QUAKE   ",
+      "trTop": "        ",
+      "trBot": " DEPREM "
+    },
+    {
+      "id": 10,
+      "label": "Lamp",
+      "pcOffset": "0x6F309",
+      "enTop": "        ",
+      "enBot": "LAMP    ",
+      "trTop": "        ",
+      "trBot": " FENER  "
+    },
+    {
+      "id": 11,
+      "label": "Magic Hammer",
+      "pcOffset": "0x6F329",
+      "enTop": "MAGIC   ",
+      "enBot": "  HAMMER",
+      "trTop": "  BUYU  ",
+      "trBot": " CEKICI "
+    },
+    {
+      "id": 12,
+      "label": "Shovel",
+      "pcOffset": "0x6F349",
+      "enTop": "        ",
+      "enBot": "SHOVEL  ",
+      "trTop": "        ",
+      "trBot": " KUREK  "
+    },
+    {
+      "id": 13,
+      "label": "Bug-Catching Net",
+      "pcOffset": "0x6F369",
+      "enTop": "{2400}{2401}{2402}{2403}{2404}{2405}{2406}{2407}",
+      "enBot": "{2408}{2409}      ",
+      "trTop": "  BOCEK ",
+      "trBot": "  AGI   "
+    },
+    {
+      "id": 14,
+      "label": "Book of Mudora",
+      "pcOffset": "0x6F389",
+      "enTop": "BOOK OF ",
+      "enBot": "MUDORA  ",
+      "trTop": " MUDORA ",
+      "trBot": " KITABI "
+    },
+    {
+      "id": 15,
+      "label": "Bottle Slot (Unused)",
+      "pcOffset": "0x6F3A9",
+      "enTop": "        ",
+      "enBot": "MUSHROOM",
+      "trTop": "        ",
+      "trBot": "  SISE  "
+    },
+    {
+      "id": 16,
+      "label": "Cane of Somaria",
+      "pcOffset": "0x6F3C9",
+      "enTop": "CANE OF ",
+      "enBot": " SOMARIA",
+      "trTop": "SOMARIA ",
+      "trBot": "  ASASI "
+    },
+    {
+      "id": 17,
+      "label": "Cane of Byrna",
+      "pcOffset": "0x6F3E9",
+      "enTop": "CANE OF ",
+      "enBot": "   BYRNA",
+      "trTop": " BYRNA  ",
+      "trBot": "  ASASI "
+    },
+    {
+      "id": 18,
+      "label": "Magic Cape",
+      "pcOffset": "0x6F409",
+      "enTop": "MAGIC   ",
+      "enBot": "   CAPE ",
+      "trTop": "  BUYU  ",
+      "trBot": "PELERINI"
+    },
+    {
+      "id": 19,
+      "label": "Mirror Slot (Unused)",
+      "pcOffset": "0x6F429",
+      "enTop": "        ",
+      "enBot": "        ",
+      "trTop": "        ",
+      "trBot": "        "
+    },
+    {
+      "id": 20,
+      "label": "Bottle Slot 0 (Unused)",
+      "pcOffset": "0x6F449",
+      "enTop": "        ",
+      "enBot": "MUSHROOM",
+      "trTop": "        ",
+      "trBot": "  SISE  "
+    },
+    {
+      "id": 21,
+      "label": "Empty Bottle",
+      "pcOffset": "0x6F469",
+      "enTop": "        ",
+      "enBot": "BOTTLE  ",
+      "trTop": "  BOS   ",
+      "trBot": "  SISE  "
+    },
+    {
+      "id": 22,
+      "label": "Red Potion (Life Medicine)",
+      "pcOffset": "0x6F489",
+      "enTop": "LIFE    ",
+      "enBot": "MEDICINE",
+      "trTop": "  CAN   ",
+      "trBot": "  IKSIRI"
+    },
+    {
+      "id": 23,
+      "label": "Green Potion (Magic Medicine)",
+      "pcOffset": "0x6F4A9",
+      "enTop": "MAGIC   ",
+      "enBot": "MEDICINE",
+      "trTop": "  BUYU  ",
+      "trBot": "  IKSIRI"
+    },
+    {
+      "id": 24,
+      "label": "Blue Potion (Cure-All Medicine)",
+      "pcOffset": "0x6F4C9",
+      "enTop": "CURE-ALL",
+      "enBot": "MEDICINE",
+      "trTop": "  TAM   ",
+      "trBot": "  IKSIR "
+    },
+    {
+      "id": 25,
+      "label": "Faerie",
+      "pcOffset": "0x6F4E9",
+      "enTop": "        ",
+      "enBot": "FAERIE  ",
+      "trTop": "        ",
+      "trBot": "  PERI  "
+    },
+    {
+      "id": 26,
+      "label": "Bee",
+      "pcOffset": "0x6F509",
+      "enTop": "        ",
+      "enBot": "BEE     ",
+      "trTop": "        ",
+      "trBot": "  ARI   "
+    },
+    {
+      "id": 27,
+      "label": "Good Bee",
+      "pcOffset": "0x6F529",
+      "enTop": "        ",
+      "enBot": "GOOD BEE",
+      "trTop": " ALTIN  ",
+      "trBot": "  ARI   "
+    },
+    {
+      "id": 28,
+      "label": "Magic Powder",
+      "pcOffset": "0x6F549",
+      "enTop": "MAGIC   ",
+      "enBot": " POWDER ",
+      "trTop": "  BUYU  ",
+      "trBot": "  TOZU  "
+    },
+    {
+      "id": 29,
+      "label": "Flute (Inactive)",
+      "pcOffset": "0x6F569",
+      "enTop": "        ",
+      "enBot": "FLUTE   ",
+      "trTop": "        ",
+      "trBot": "  FLUT  "
+    },
+    {
+      "id": 30,
+      "label": "Flute (Active)",
+      "pcOffset": "0x6F589",
+      "enTop": "        ",
+      "enBot": "FLUTE   ",
+      "trTop": "        ",
+      "trBot": "  FLUT  "
+    },
+    {
+      "id": 31,
+      "label": "Magic Mirror",
+      "pcOffset": "0x6F5A9",
+      "enTop": "MAGIC   ",
+      "enBot": "  MIRROR",
+      "trTop": "  BUYU  ",
+      "trBot": " AYNASI "
+    },
+    {
+      "id": 32,
+      "label": "Bow & Arrows",
+      "pcOffset": "0x6F5C9",
+      "enTop": "        ",
+      "enBot": "{256B}{256C}{256E}{256F}{257C}{257D}{257E}{257F}",
+      "trTop": "  YAY   ",
+      "trBot": " VE OK  "
+    },
+    {
+      "id": 33,
+      "label": "Silver Bow (No Arrows)",
+      "pcOffset": "0x6F5E9",
+      "enTop": "        ",
+      "enBot": "{256B}{256C}      ",
+      "trTop": " GUMUS  ",
+      "trBot": "  YAY   "
+    },
+    {
+      "id": 34,
+      "label": "Bow & Silver Arrows",
+      "pcOffset": "0x6F609",
+      "enTop": "{256B}{256C} {256E}{256F}   ",
+      "enBot": "{2578}{2579}{257A}{257B}{257C}{257D}{257E}{257F}",
+      "trTop": " GUMUS  ",
+      "trBot": "   OK   "
+    }
+  ]
+}

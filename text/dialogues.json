@@ -1,0 +1,2388 @@
+{
+  "description": "ALTTP USA v1.0 Dialogues (397/397 entries translated to Turkish). Supports Ç,Ğ,İ,Ö,Ş,Ü,ç,ğ,ı,ö,ş,ü and all {CONTROL} tags.",
+  "count": 397,
+  "dialogues": [
+    {
+      "id": 0,
+      "hexId": "0x000",
+      "en": "{END}",
+      "tr": "{END}"
+    },
+    {
+      "id": 1,
+      "hexId": "0x001",
+      "en": "{SPEED:00}{L3}      {L2}    >{CHOOSE}{END}",
+      "tr": "{SPEED:00}{L3}      {L2}    >{CHOOSE}{END}"
+    },
+    {
+      "id": 2,
+      "hexId": "0x002",
+      "en": "{SPEED:00}{L2}      {L3}    >{CHOOSE}{END}",
+      "tr": "{SPEED:00}{L2}      {L3}    >{CHOOSE}{END}"
+    },
+    {
+      "id": 3,
+      "hexId": "0x003",
+      "en": "{SPEED:00}Save And Continue{L2}Save And Quit{L3}Do Not Save And Continue{END}",
+      "tr": "{SPEED:00}Kaydet ve Devam Et{L2}Kaydet ve Çık{L3}Kaydetmeden Devam Et{END}"
+    },
+    {
+      "id": 4,
+      "hexId": "0x004",
+      "en": "{SPEED:00}0- {NUMBER:00}. 1- {NUMBER:01}{L2}2- {NUMBER:02}. 3- {NUMBER:03}{END}",
+      "tr": "{SPEED:00}0- {NUMBER:00}. 1- {NUMBER:01}{L2}2- {NUMBER:02}. 3- {NUMBER:03}{END}"
+    },
+    {
+      "id": 5,
+      "hexId": "0x005",
+      "en": "You can't enter with something{L2}following you.{END}",
+      "tr": "Peşinde biri varken buraya{L2}giremezsin.{END}"
+    },
+    {
+      "id": 6,
+      "hexId": "0x006",
+      "en": "{SPEED:00}{L1}>{L2}  {L3}  {CHOOSE3}{END}",
+      "tr": "{SPEED:00}{L1}>{L2}  {L3}  {CHOOSE3}{END}"
+    },
+    {
+      "id": 7,
+      "hexId": "0x007",
+      "en": "{SPEED:00}{L1}  {L2}>{L3}  {CHOOSE3}{END}",
+      "tr": "{SPEED:00}{L1}  {L2}>{L3}  {CHOOSE3}{END}"
+    },
+    {
+      "id": 8,
+      "hexId": "0x008",
+      "en": "{SPEED:00}{L1}  {L2}  {L3}>{CHOOSE3}{END}",
+      "tr": "{SPEED:00}{L1}  {L2}  {L3}>{CHOOSE3}{END}"
+    },
+    {
+      "id": 9,
+      "hexId": "0x009",
+      "en": "{SPEED:00}{L1}>{L2}  {CHOOSE2}{END}",
+      "tr": "{SPEED:00}{L1}>{L2}  {CHOOSE2}{END}"
+    },
+    {
+      "id": 10,
+      "hexId": "0x00A",
+      "en": "{SPEED:00}{L1}  {L2}>{CHOOSE2}{END}",
+      "tr": "{SPEED:00}{L1}  {L2}>{CHOOSE2}{END}"
+    },
+    {
+      "id": 11,
+      "hexId": "0x00B",
+      "en": "{SPEED:00}{L3}    {L2}  >{SELCHG}{END}",
+      "tr": "{SPEED:00}{L3}    {L2}  >{SELCHG}{END}"
+    },
+    {
+      "id": 12,
+      "hexId": "0x00C",
+      "en": "{SPEED:00}{L2}    {L3}  >{SELCHG}{END}",
+      "tr": "{SPEED:00}{L2}    {L3}  >{SELCHG}{END}"
+    },
+    {
+      "id": 13,
+      "hexId": "0x00D",
+      "en": "{NAME}, I'm going out for a{L2}while.  I'll be back by morning.{L3}Don't leave the house.{END}",
+      "tr": "{NAME}, biraz dışarı çıkıyorum.{L2}Sabaha kadar dönmüş olurum.{L3}Sakın evden çıkma.{END}"
+    },
+    {
+      "id": 14,
+      "hexId": "0x00E",
+      "en": "Unnh[...] {NAME}, I didn't want{L2}you involved in this[...]  I told{L3}you not to leave the house[...]{WAITKEY}{SCROLL}Take my sword and shield and{SCROLL}listen.  You can focus power in{SCROLL}the blade (hold the [B] Button).{WAITKEY}{SCROLL}[...]Then release it using the{SCROLL}secret technique handed down{SCROLL}by our people[...]{WAITKEY}{SCROLL}{NAME}, you can do it!{SCROLL}Save the Princess[...]{SCROLL}Zelda is your[...] [...] [...]{END}",
+      "tr": "Ahh[...] {NAME}, seni buna hiç{L2}karıştırmak istemezdim[...] Sana{L3}evden çıkma demiştim[...]{WAITKEY}{SCROLL}Kılıcımı ve kalkanımı al,{SCROLL}beni dinle. Kılıçta güç{SCROLL}toplayabilirsin ([B] tuşunu{WAITKEY}{SCROLL}basılı tut). Sonra bırakıp{SCROLL}halkımızın gizli tekniğini{SCROLL}kullan[...]{WAITKEY}{SCROLL}{NAME}, başarabilirsin!{SCROLL}Prensesi kurtar[...]{SCROLL}Zelda senin[...] [...] [...]{END}"
+    },
+    {
+      "id": 15,
+      "hexId": "0x00F",
+      "en": "What're you doing up this late,{L2}kid?  You can stay up when{L3}you're grown up!  Now go home!{END}",
+      "tr": "Bu saatte ayakta ne işin var{L2}çocuk? Büyüyünce geç saatte{L3}gezebilirsin! Şimdi eve dön!{END}"
+    },
+    {
+      "id": 16,
+      "hexId": "0x010",
+      "en": "I see you brought a map so you{L2}don't get lost.  (Press the{L3}[X] Button to see your map).{END}",
+      "tr": "Kaybolma diye harita almışsın.{L2}(Haritanı görmek için [X]{L3}tuşuna basabilirsin.){END}"
+    },
+    {
+      "id": 17,
+      "hexId": "0x011",
+      "en": "You look strong for a kid.  How{L2}much can you lift?  (Press the{L3}[A] Button while touching a thing{WAITKEY}{SCROLL}to lift it.){END}",
+      "tr": "Yaşına göre güçlü duruyorsun.{L2}Ne kadar ağırlık kaldırırsın?{L3}(Bir şeye dokunurken [A] tuşuna{WAITKEY}{SCROLL}basarak kaldırabilirsin.){END}"
+    },
+    {
+      "id": 18,
+      "hexId": "0x012",
+      "en": "I'll bet you can't wait until you{L2}are old enough to use a sword!{L3}(Press the [B] Button to use{WAITKEY}{SCROLL}your sword when you get it.){END}",
+      "tr": "Eminim kılıç kullanacak yaşa{L2}gelmeyi iple çekiyorsundur!{L3}(Kılıç bulduğunda kullanmak için{WAITKEY}{SCROLL}[B] tuşuna bas.){END}"
+    },
+    {
+      "id": 19,
+      "hexId": "0x013",
+      "en": "That mark on your map must be{L2}your destination.{END}",
+      "tr": "Haritadaki o işaret gitmen{L2}gereken yer olmalı.{END}"
+    },
+    {
+      "id": 20,
+      "hexId": "0x014",
+      "en": "You can often find valuables{L2}in chests.  (Press the [A]{L3}Button in front of a chest to{WAITKEY}{SCROLL}open it.){END}",
+      "tr": "Sandıklarda sıkça değerli eşya{L2}bulunur. (Açmak için sandığın{L3}önünde [A] tuşuna bas.){END}"
+    },
+    {
+      "id": 21,
+      "hexId": "0x015",
+      "en": "Us soldiers have been around,{L2}kid.  You can learn a lot from{L3}us.  But you already know that!{END}",
+      "tr": "Biz askerler çok şey gördük,{L2}çocuk. Bizden çok şey kaparsın.{L3}Üstelik bunu zaten biliyorsun!{END}"
+    },
+    {
+      "id": 22,
+      "hexId": "0x016",
+      "en": "Meet the elder of the village{L2}and get the Master Sword.{END}",
+      "tr": "Köyün bilgesiyle görüş ve{L2}Usta Kılıç'ı elde et.{END}"
+    },
+    {
+      "id": 23,
+      "hexId": "0x017",
+      "en": "Princess Zelda, you are safe!{L2}Is this your doing, {NAME}?{END}",
+      "tr": "Prenses Zelda, güvendesiniz!{L2}Bunu sen mi başardın, {NAME}?{END}"
+    },
+    {
+      "id": 24,
+      "hexId": "0x018",
+      "en": "I sense that a mighty evil{L2}force guides the wizard's{L3}actions and augments his{WAITKEY}{SCROLL}magical power.  The only{SCROLL}weapon potent enough to{SCROLL}defeat the wizard is the{WAITKEY}{SCROLL}legendary Master Sword.{SCROLL}It is said that the village elder{SCROLL}is a descendant of one of the{WAITKEY}{SCROLL}seven wise men.  Maybe{SCROLL}he can tell you more[...]{SCROLL}I will mark his house on your{WAITKEY}{SCROLL}map.  But watch your every{SCROLL}move!  I am certain that the{SCROLL}castle soldiers will be looking{WAITKEY}{SCROLL}for you now!  [...]    [...]    [...]{SFX:2D}{SCROLL}I will hide Princess Zelda here.{SCROLL}Do not worry!  Seek the elder!{WAITKEY}{SCROLL}[...]    [...]    [...]{SCROLL}Do you understand?{SCROLL}    > Yes{SCROLL}       Not at all{CHOOSE}{END}",
+      "tr": "Büyücünün eylemlerini yöneten{L2}ve büyüsüne güç katan karanlık{L3}bir kudret hissediyorum.{WAITKEY}{SCROLL}Büyücüyü alt edebilecek tek{SCROLL}silah, efsanevi Usta Kılıç'tır.{SCROLL}Köy bilgesinin Yedi Bilge'den{WAITKEY}{SCROLL}birinin soyundan geldiği{SCROLL}söylenir. Belki sana daha fazla{SCROLL}bilgi verebilir[...]{WAITKEY}{SCROLL}Evini haritada işaretleyeceğim.{SCROLL}Ama her adımına dikkat et!{SCROLL}Kaledeki askerler kesinlikle{WAITKEY}{SCROLL}seni arıyor olacaktır![...]{SFX:2D}{SCROLL}Prenses Zelda'yı burada{SCROLL}saklayacağım. Endişelenme!{WAITKEY}{SCROLL}Hemen bilgeyi bul!{SCROLL}[...]    [...]    [...]{WAITKEY}{SCROLL}Anlaşıldı mı?{SCROLL}    > Evet{SCROLL}       Hiç anlamadım{CHOOSE}{END}"
+    },
+    {
+      "id": 25,
+      "hexId": "0x019",
+      "en": "If you defeat the wizard, the{L2}soldiers may regain{L3}their sanity.{WAITKEY}{SCROLL}Go, seek the Pendants!{END}",
+      "tr": "Büyücüyü yenersen askerler{L2}belki yeniden kendilerine{L3}gelebilirler.{WAITKEY}{SCROLL}Haydi, Kolyeleri ara!{END}"
+    },
+    {
+      "id": 26,
+      "hexId": "0x01A",
+      "en": "Take the three Pendants into{L2}the Lost Woods.  The Master{L3}Sword awaits you there.{END}",
+      "tr": "Üç Kolyeyi Kayıp Orman'a{L2}götür. Usta Kılıç orada{L3}seni bekliyor.{END}"
+    },
+    {
+      "id": 27,
+      "hexId": "0x01B",
+      "en": "{NAME}!  You are a second too{L2}late.  I have failed[...] Zelda[...]{L3}The soldiers have{WAITKEY}{SCROLL}abducted her.{SCROLL}They have taken her to{SCROLL}the castle.{WAITKEY}{SCROLL}You must find her before the{SCROLL}wizard works his magic.{SCROLL}Please[...]You are our only hope[...]{END}",
+      "tr": "{NAME}! Bir an geç kaldın.{L2}Başaramadım[...] Zelda[...]{L3}Askerler onu kaçırdı.{WAITKEY}{SCROLL}Onu kaleye götürdüler.{SCROLL}Büyücü büyüsünü yapmadan{SCROLL}onu bulmalısın.{WAITKEY}{SCROLL}Lütfen[...] Tek umudumuz{SCROLL}sensin[...]{END}"
+    },
+    {
+      "id": 28,
+      "hexId": "0x01C",
+      "en": "Thank you, {NAME}.  I had a{L2}feeling you were getting close.{END}",
+      "tr": "Teşekkürler, {NAME}. Yaklaştığını{L2}hissediyordum.{END}"
+    },
+    {
+      "id": 29,
+      "hexId": "0x01D",
+      "en": "Yes, it was {NAME} who helped{L2}me escape from the dungeon!{L3}When I was captive the wizard{WAITKEY}{SCROLL}said, \"Once I have finished with{SCROLL}you, the final one, the seal of{SCROLL}the wise men will open.\"{WAITKEY}{SCROLL}[...]    [...]    [...]{SCROLL}{NAME}, you must not let the{SCROLL}land of Hyrule fall into the{WAITKEY}{SCROLL}wizard's clutches.{SCROLL}If he releases the seal of the{SCROLL}seven wise men, evil power will{WAITKEY}{SCROLL}overwhelm this land.{SCROLL}Before that happens[...]{SCROLL}before it's too late[...] destroy{WAITKEY}{SCROLL}the wizard before he destroys{SCROLL}all of Hyrule!  You can do it!{SCROLL}You can[...]{END}",
+      "tr": "Evet, zindandan kaçmama{L2}yardım eden {NAME} oldu!{L3}Tutsakken büyücü bana şöyle{WAITKEY}{SCROLL}dedi, \"Sonuncusu olan seninle{SCROLL}işimi bitirdiğimde, bilgelerin{SCROLL}mührü açılacak.\"{WAITKEY}{SCROLL}[...]    [...]    [...]{SCROLL}{NAME}, Hyrule topraklarının{SCROLL}büyücünün pençesine düşmesine{WAITKEY}{SCROLL}izin vermemelisin.{SCROLL}Eğer Yedi Bilge'nin mührünü{SCROLL}bozarsa, karanlık güç bu{WAITKEY}{SCROLL}diyarı kaplayacak.{SCROLL}Bu olmadan önce[...] çok geç{SCROLL}olmadan[...] tüm Hyrule'u yok{WAITKEY}{SCROLL}etmeden büyücüyü durdur!{SCROLL}Bunu başarabilirsin!{SCROLL}Başarabilirsin[...]{END}"
+    },
+    {
+      "id": 30,
+      "hexId": "0x01E",
+      "en": "{NAME}, be careful out there!{L2}I know you can save Hyrule!{END}",
+      "tr": "{NAME}, dışarıda dikkatli ol!{L2}Hyrule'u kurtarabileceğini{L3}biliyorum!{END}"
+    },
+    {
+      "id": 31,
+      "hexId": "0x01F",
+      "en": "{WINDOW:02}{SPEED:03}Help me[...]{WAIT:01}{L3}Please help me[...]{WAITKEY}{SCROLL}I am a prisoner in the dungeon{SCROLL}of the castle.{SCROLL}My name is Zelda.{WAITKEY}{SCROLL}The wizard, Agahnim, has done[...]{SCROLL}something to the other missing{SCROLL}girls.  Now only I remain[...]{WAITKEY}{SCROLL}Agahnim has seized control of{SCROLL}the castle and is now trying to{SCROLL}open the seven wise men's{WAITKEY}{SCROLL}seal.  [...]   [...]{SCROLL}I am in the dungeon of the{SCROLL}castle.{WAITKEY}{SCROLL}Please help me[...]{END}",
+      "tr": "{WINDOW:02}{SPEED:03}Yardım et[...]{WAIT:01}{L3}Lütfen yardım et[...]{WAITKEY}{SCROLL}Kalenin zindanında tutsağım.{SCROLL}Benim adım Zelda.{WAITKEY}{SCROLL}Büyücü Agahnim diğer kayıp{SCROLL}kızlara bir şey yaptı[...]{SCROLL}Şimdi geriye sadece ben kaldım.{WAITKEY}{SCROLL}Agahnim kaleyi ele geçirdi ve{SCROLL}şimdi Yedi Bilge'nin mührünü{SCROLL}kırmaya çalışıyor.[...]{WAITKEY}{SCROLL}Kalenin zindanındayım.{SCROLL}Lütfen bana yardım et[...]{END}"
+    },
+    {
+      "id": 32,
+      "hexId": "0x020",
+      "en": "{WINDOW:02}{SPEED:03}Help me[...]{L2}I am in the dungeon of the{L3}castle.{WAITKEY}{SCROLL}I know there is a hidden path{SCROLL}from outside of  the castle to{SCROLL}the garden inside.{END}",
+      "tr": "{WINDOW:02}{SPEED:03}Yardım et[...]{L2}Kalenin zindanındayım.{WAITKEY}{SCROLL}Kalenin dışından iç bahçeye{SCROLL}açılan gizli bir geçit{SCROLL}olduğunu biliyorum.{END}"
+    },
+    {
+      "id": 33,
+      "hexId": "0x021",
+      "en": "There is a secret passage in{L2}the throne room that leads to{L3}Sanctuary.  I'm sure the old{WAITKEY}{SCROLL}man there will help us.{END}",
+      "tr": "Taht odasında Sığınak'a giden{L2}gizli bir geçit var. Oradaki{L3}yaşlı adam bize yardım eder.{END}"
+    },
+    {
+      "id": 34,
+      "hexId": "0x022",
+      "en": "That ornamental shelf should{L2}open.  Do you have a light?{L3}It's pitch dark inside and you{WAITKEY}{SCROLL}can't see without one.{SCROLL}If you're ready, let's go!{SCROLL}Help me push it from the left!{END}",
+      "tr": "Şu süslü raf açılabiliyor olmalı.{L2}Işığın var mı? İçerisi zifiri{L3}karanlık, ışıksız göremezsin.{WAITKEY}{SCROLL}Hazırsan gidelim! Soldan{SCROLL}itmeme yardım et!{END}"
+    },
+    {
+      "id": 35,
+      "hexId": "0x023",
+      "en": "You have to pull the lever to{L2}open the door.  (Press the [A]{L3}Button and hold Down on the{WAITKEY}{SCROLL}Control Pad. ){END}",
+      "tr": "Kapıyı açmak için kolu çekmen{L2}gerekiyor. ([A] tuşuna basılı{L3}tut ve Aşağı yönüne çek.){END}"
+    },
+    {
+      "id": 36,
+      "hexId": "0x024",
+      "en": "All right,  let's get out of here{L2}before the wizard notices.  I{L3}know a secret path, but first{WAITKEY}{SCROLL}we have to go to the{SCROLL}first floor.  Let's  go!{END}",
+      "tr": "Tamam, büyücü fark etmeden{L2}buradan çıkalım. Gizli bir yol{L3}biliyorum ama önce birinci{WAITKEY}{SCROLL}kata çıkmalıyız. Haydi gidelim!{END}"
+    },
+    {
+      "id": 37,
+      "hexId": "0x025",
+      "en": "{NAME}, listen carefully.  The{L2}wizard is magically controlling{L3}all the soldiers in the castle.{WAITKEY}{SCROLL}I fear the worst for{SCROLL}my father[...]{SCROLL}The wizard is an inhuman fiend{WAITKEY}{SCROLL}with strong magical powers!{SCROLL}[...]   [...]   [...]{WAITKEY}{SCROLL}Do you understand?{SCROLL}    > Yes{SCROLL}       Not at all{CHOOSE}{END}",
+      "tr": "{NAME}, beni iyi dinle.{L2}Büyücü, kaledeki tüm askerleri{L3}büyüyle kontrol ediyor.{WAITKEY}{SCROLL}Babam için en kötüsünden{SCROLL}korkuyorum[...] Büyücü, güçlü{SCROLL}büyülere sahip insanlık dışı{WAITKEY}{SCROLL}bir canavar!{SCROLL}[...]   [...]   [...]{WAITKEY}{SCROLL}Anlaşıldı mı?{SCROLL}    > Evet{SCROLL}       Hiç anlamadım{CHOOSE}{END}"
+    },
+    {
+      "id": 38,
+      "hexId": "0x026",
+      "en": "You should follow the marks{L2}the elder made on your map{L3}when you explore.{WAITKEY}{SCROLL}If you don't know what to do{SCROLL}next, you can also visit a{SCROLL}fortune teller.{END}",
+      "tr": "Keşfe çıkarken bilgenin{L2}haritanda bıraktığı işaretleri{L3}takip etmelisin.{WAITKEY}{SCROLL}Sırada ne yapacağını bilemezsen{SCROLL}bir falcıya da uğrayabilirsin.{END}"
+    },
+    {
+      "id": 39,
+      "hexId": "0x027",
+      "en": "{NAME}, you are wonderful!{L2}As I thought, you have the{L3}power of the Hero inside you!{WAITKEY}{SCROLL}Now, you should get the Master{SCROLL}Sword.  I am confident that you{SCROLL}can defeat the evil wizard!{END}",
+      "tr": "{NAME}, harikasın!{L2}Tahmin ettiğim gibi, içinde{L3}Kahramanın gücü varmış!{WAITKEY}{SCROLL}Artık Usta Kılıç'ı almalısın.{SCROLL}Kötü büyücüyü yenebileceğine{SCROLL}yürekten inanıyorum!{END}"
+    },
+    {
+      "id": 40,
+      "hexId": "0x028",
+      "en": "{WINDOW:02}{SPEED:03}{NAME}!  Help!  The soldiers{L2}are coming to Sanctuary!{L3}AIEEEEEEE!{WAITKEY}{SCROLL}[...] [...] [...]{END}",
+      "tr": "{WINDOW:02}{SPEED:03}{NAME}! İmdat! Askerler{L2}Sığınak'a geliyorlar!{L3}AAAHHHHH!{WAITKEY}{SCROLL}[...] [...] [...]{END}"
+    },
+    {
+      "id": 41,
+      "hexId": "0x029",
+      "en": "After passing through these{L2}sewers, we will be very close{L3}to Sanctuary!{WAITKEY}{SCROLL}Let's be careful!{END}",
+      "tr": "Bu lağımlardan geçtikten sonra{L2}Sığınak'a çok yaklaşmış{L3}olacağız!{WAITKEY}{SCROLL}Dikkatli olalım!{END}"
+    },
+    {
+      "id": 42,
+      "hexId": "0x02A",
+      "en": "Sanctuary is just beyond that{L2}door.  Pull the switch over{L3}there.{END}",
+      "tr": "Sığınak hemen şu kapının{L2}ardında. Şuradaki kolu çek.{END}"
+    },
+    {
+      "id": 43,
+      "hexId": "0x02B",
+      "en": "Who? Oh, it's you, {NAME}!{L2}What can I do for you, young{L3}man?  The elder?  Oh, no one{WAITKEY}{SCROLL}has seen him since the wizard{SCROLL}began collecting victims[...]{SCROLL}[...]   [...]   [...]{WAITKEY}{SCROLL}What?  Master Sword?  Well, I{SCROLL}don't remember the details{SCROLL}exactly, but[...]{END}",
+      "tr": "Kim o? Ah, sensin {NAME}!{L2}Senin için ne yapabilirim genç{L3}adam? Bilge mi? Ah, büyücü{WAITKEY}{SCROLL}kurbanlarını toplamaya{SCROLL}başladığından beri kimse onu{SCROLL}görmedi[...]   [...]   [...]{WAITKEY}{SCROLL}Ne? Usta Kılıç mı? Şey,{SCROLL}ayrıntıları tam olarak{SCROLL}hatırlamıyorum ama[...]{END}"
+    },
+    {
+      "id": 44,
+      "hexId": "0x02C",
+      "en": "Long ago, a prosperous people{L2}known as the Hylia inhabited{L3}this land[...]{WAITKEY}{SCROLL}Legends tell of many treasures{SCROLL}that the Hylia hid throughout{SCROLL}the land[...]{WAITKEY}{SCROLL}The Master Sword, a mighty{SCROLL}blade forged against those{SCROLL}with evil hearts, is one of{WAITKEY}{SCROLL}them.  People say that now it{SCROLL}is sleeping deep in the forest[...]{SCROLL}[...] [...] [...]{WAITKEY}{SCROLL}Do you understand the legend?{SCROLL}    > Yes{SCROLL}       Not at all{CHOOSE}{END}",
+      "tr": "Çok eskiden, Hylialılar diye{L2}bilinen refah içinde bir halk{L3}bu topraklarda yaşardı[...]{WAITKEY}{SCROLL}Efsaneler, Hylialıların bu{SCROLL}diyara pek çok hazine{SCROLL}sakladığını anlatır[...]{WAITKEY}{SCROLL}Kötü kalplilere karşı dövülmüş{SCROLL}kudretli kılıç Usta Kılıç da{SCROLL}onlardan biridir.{WAITKEY}{SCROLL}İnsanlar onun artık ormanın{SCROLL}derinliklerinde uyuduğunu{SCROLL}söyler[...] [...] [...]{WAITKEY}{SCROLL}Efsaneyi anladın mı?{SCROLL}    > Evet{SCROLL}       Hiç anlamadım{CHOOSE}{END}"
+    },
+    {
+      "id": 45,
+      "hexId": "0x02D",
+      "en": "Anyway, look for the elder.{L2}There must be someone in the{L3}village who knows where he is.{WAITKEY}{SCROLL}You take care now, {NAME}[...]{END}",
+      "tr": "Her neyse, sen bilgeyi ara.{L2}Köyde onun nerede olduğunu{L3}bilen biri mutlaka vardır.{WAITKEY}{SCROLL}Kendine iyi bak, {NAME}[...]{END}"
+    },
+    {
+      "id": 46,
+      "hexId": "0x02E",
+      "en": "Ohhh,{NAME}.  You've changed!{L2}You look marvelous[...]  Please{L3}save us from Agahnim{WAITKEY}{SCROLL}the wizard!{END}",
+      "tr": "Ooo, {NAME}. Çok değişmişsin!{L2}Harika görünüyorsun[...] Lütfen{L3}bizi büyücü Agahnim'den{WAITKEY}{SCROLL}kurtar!{END}"
+    },
+    {
+      "id": 47,
+      "hexId": "0x02F",
+      "en": "Hey!  Here is {NAME}, the{L2}wanted man!  Soldiers!  Anyone!{L3}Come quickly!{END}",
+      "tr": "Hey! Aranan suçlu {NAME}{L2}burada! Askerler! Kimse yok mu?{L3}Çabuk gelin!{END}"
+    },
+    {
+      "id": 48,
+      "hexId": "0x030",
+      "en": "Incredible!  At last you have{L2}the three Pendants[...]  Now, you{L3}should go to the Lost Woods.{WAITKEY}{SCROLL}If you are the true Hero, the{SCROLL}sword itself will select you.{SCROLL}[...] [...] [...]{END}",
+      "tr": "İnanılmaz! Sonunda üç Kolyeyi{L2}de topladın[...] Artık Kayıp{L3}Orman'a gitmelisin.{WAITKEY}{SCROLL}Eğer gerçek Kahraman sensen,{SCROLL}kılıç seni bizzat seçecektir.{SCROLL}[...] [...] [...]{END}"
+    },
+    {
+      "id": 49,
+      "hexId": "0x031",
+      "en": "I am too old to fight.{L2}I can only rely on you.{END}",
+      "tr": "Savaşmak için çok yaşlıyım.{L2}Yalnızca sana güvenebilirim.{END}"
+    },
+    {
+      "id": 50,
+      "hexId": "0x032",
+      "en": "I am, indeed, Sahasrahla, the{L2}village elder and a descendent{L3}of the seven wise men.{WAITKEY}{SCROLL}[...]   [...]     Oh really?{SCROLL}{NAME}, I am surprised a young{SCROLL}man like you is searching for{WAITKEY}{SCROLL}the sword of evil's bane.{SCROLL}Not just anyone can use that{SCROLL}weapon.  Legends say only the{WAITKEY}{SCROLL}Hero who has won the three{SCROLL}Pendants can wield the sword.{SCROLL}[...]   [...]   [...]{WAITKEY}{SCROLL}Do you really want to find it?{SCROLL}    > Yeah!{SCROLL}       Of Course!{CHOOSE}{END}",
+      "tr": "Evet, köy bilgesi ve Yedi{L2}Bilge'nin soyundan gelen{L3}Sahasrahla benim.{WAITKEY}{SCROLL}[...]   [...]   Öyle mi?{SCROLL}{NAME}, senin gibi genç birinin{SCROLL}kötülüğün felaketi kılıcı{WAITKEY}{SCROLL}aramasına şaşırdım. O silahı{SCROLL}herkes kullanamaz. Efsaneler,{SCROLL}yalnızca üç Kolyeyi kazanan{WAITKEY}{SCROLL}Kahramanın o kılıcı{SCROLL}kuşanabileceğini söyler.{SCROLL}[...]   [...]   [...]{WAITKEY}{SCROLL}Onu bulmak istiyor musun?{SCROLL}    > Evet!{SCROLL}       Elbette!{CHOOSE}{END}"
+    },
+    {
+      "id": 51,
+      "hexId": "0x033",
+      "en": "Good.  As a test, can you{L2}retrieve the Pendant Of{L3}Courage from the East Palace?{WAITKEY}{SCROLL}If you bring it here, I will tell{SCROLL}you more of the legend and{SCROLL}give you a magical artifact.{SFX:2D}{WAITKEY}{SCROLL}Now, go forward to the palace.{END}",
+      "tr": "Güzel. Bir sınav olarak Doğu{L2}Sarayı'ndan Cesaret Kolyesi'ni{L3}getirebilir misin?{WAITKEY}{SCROLL}Onu bana getirirsen, efsaneyi{SCROLL}daha ayrıntılı anlatır ve sana{SCROLL}büyülü bir yadigar veririm.{SFX:2D}{WAITKEY}{SCROLL}Haydi, saraya doğru yola çık.{END}"
+    },
+    {
+      "id": 52,
+      "hexId": "0x034",
+      "en": "Other relatives of the wise men{L2}are hiding from the evil{L3}wizard's followers.{WAITKEY}{SCROLL}You should find them.{END}",
+      "tr": "Bilgelerin diğer akrabaları da{L2}kötü büyücünün adamlarından{L3}saklanıyorlar.{WAITKEY}{SCROLL}Onları bulmalısın.{END}"
+    },
+    {
+      "id": 53,
+      "hexId": "0x035",
+      "en": "{WINDOW:02}{SPEED:03}{NAME}, it is I, Sahasrahla.{L2}I am communicating to you{L3}across the void through{WAITKEY}{SCROLL}telepathy[...]  The place where{SCROLL}you now stand was the Golden{SCROLL}Land, but evil power turned it{WAITKEY}{SCROLL}into the Dark World.  The{SCROLL}wizard has broken the wise{SCROLL}men's seal and opened a gate{WAITKEY}{SCROLL}to link the worlds{SCROLL}at Hyrule Castle.  In{SCROLL}order to save this half of the{WAITKEY}{SCROLL}world, the Light World, you{SCROLL}must win back the Golden{SCROLL}Power.  You must also rescue{WAITKEY}{SCROLL}the seven maidens who Agahnim{SCROLL}sent to the Dark World.  As{SCROLL}members of the blood-line of{WAITKEY}{SCROLL}the seven wise men, they have{SCROLL}power that will surely help you.{SCROLL}The maidens are locked in{WAITKEY}{SCROLL}hidden dungeons full of evil{SCROLL}creatures and dangerous traps.{SCROLL}The Palace of Darkness should{WAITKEY}{SCROLL}be your first goal in this world!{SFX:2D}{SCROLL}{NAME}, I can rely on only{SCROLL}you.  Please make this old{WAITKEY}{SCROLL}man's wishes come true.{SCROLL}I beg you!{END}",
+      "tr": "{WINDOW:02}{SPEED:03}{NAME}, ben Sahasrahla.{L2}Seninle boşluğun ötesinden{L3}telepati yoluyla konuşuyorum[...]{WAITKEY}{SCROLL}Şu an bastığın yer bir zamanlar{SCROLL}Altın Diyar'dı, ancak kötü güç{SCROLL}burayı Karanlık Dünya'ya{WAITKEY}{SCROLL}dönüştürdü. Büyücü, bilgelerin{SCROLL}mührünü kırıp Hyrule Kalesi'nde{SCROLL}iki dünyayı bağlayan bir kapı{WAITKEY}{SCROLL}açtı. Dünyanın bu yarısını,{SCROLL}Aydınlık Dünya'yı kurtarmak{SCROLL}için Altın Güç'ü geri almalısın.{WAITKEY}{SCROLL}Ayrıca Agahnim'in Karanlık{SCROLL}Dünya'ya gönderdiği yedi{SCROLL}Bakire'yi de kurtarmalısın.{WAITKEY}{SCROLL}Yedi Bilge'nin soyundan{SCROLL}geldikleri için, sana mutlaka{SCROLL}yardım edecek güçleri vardır.{WAITKEY}{SCROLL}Bakireler, kötü yaratıklar ve{SCROLL}tehlikeli tuzaklarla dolu gizli{SCROLL}zindanlara hapsedildiler.{WAITKEY}{SCROLL}Bu dünyadaki ilk hedefin{SCROLL}Karanlık Sarayı olmalı!{SFX:2D}{SCROLL}{NAME}, yalnızca sana{WAITKEY}{SCROLL}güvenebilirim. Lütfen bu yaşlı{SCROLL}adamın dileğini gerçekleştir.{SCROLL}Sana yalvarıyorum!{END}"
+    },
+    {
+      "id": 54,
+      "hexId": "0x036",
+      "en": "{WINDOW:02}{SPEED:03}But I sense your helplessness[...]{L2}Before you go any further,{L3}find the Moon Pearl on{WAITKEY}{SCROLL}Death Mountain.  It will protect{SCROLL}you from the Dark World's{SCROLL}magic so you can keep your{WAITKEY}{SCROLL}heroic figure.{END}",
+      "tr": "{WINDOW:02}{SPEED:03}Fakat çaresizliğini seziyorum[...]{L2}Daha ileri gitmeden önce Ölüm{L3}Dağı'ndaki Ay İncisi'ni bul.{WAITKEY}{SCROLL}Seni Karanlık Dünya'nın{SCROLL}büyüsünden korur, böylece{SCROLL}kahraman halini korursun.{END}"
+    },
+    {
+      "id": 55,
+      "hexId": "0x037",
+      "en": "A helpful item is hidden in the{L2}cave on the east side of Lake{L3}Hylia.  Get it!{END}",
+      "tr": "Hylia Gölü'nün doğu kıyısındaki{L2}mağarada yararlı bir eşya gizli.{L3}Onu al!{END}"
+    },
+    {
+      "id": 56,
+      "hexId": "0x038",
+      "en": "Oh!?  You got the Pendant Of{L2}Courage!  Now I will tell you{L3}more of the legend[...]{WAITKEY}{SCROLL}Three or four generations ago,{SCROLL}an order of knights protected{SCROLL}the royalty of the Hylia.{WAITKEY}{SCROLL}These Knights Of Hyrule were{SCROLL}also guardians of the Pendant{SCROLL}Of Courage.{WAITKEY}{SCROLL}Unfortunately, most of them{SCROLL}were destroyed in the great{SCROLL}war against evil that took{WAITKEY}{SCROLL}place when the seven wise men{SCROLL}created their seal.  Among the{SCROLL}descendants of the Knights Of{WAITKEY}{SCROLL}Hyrule a hero must appear.{SCROLL}[...]I see.  {NAME}, I believe you.{SCROLL}You should get the remaining{WAITKEY}{SCROLL}Pendants.{SCROLL}And carry this with you.{SCROLL}This is a treasure passed down{WAITKEY}{SCROLL}by the families of the wise{SCROLL}men.  I want you to have it.{END}",
+      "tr": "Oo!? Cesaret Kolyesi'ni aldın{L2}demek! Şimdi sana efsanenin{L3}devamını anlatayım[...]{WAITKEY}{SCROLL}Üç dört kuşak önce, bir şövalye{SCROLL}tarikatı Hylia kraliyet ailesini{SCROLL}korurdu.{WAITKEY}{SCROLL}Bu Hyrule Şövalyeleri aynı{SCROLL}zamanda Cesaret Kolyesi'nin de{SCROLL}koruyucularıydı.{WAITKEY}{SCROLL}Ne yazık ki çoğu, Yedi Bilge{SCROLL}mühürlerini yaratırken kötülüğe{SCROLL}karşı büyük savaşta yok oldu.{WAITKEY}{SCROLL}Hyrule Şövalyeleri'nin soyundan{SCROLL}bir kahraman çıkmalıdır.{SCROLL}[...]Anlıyorum. {NAME}, sana{WAITKEY}{SCROLL}inanıyorum. Kalan Kolyeleri de{SCROLL}almalısın. Bunu da yanında taşı.{SCROLL}Bu, bilgelerin ailelerinden{WAITKEY}{SCROLL}nesilden nesile aktarılan bir{SCROLL}hazinedir. Sende olmasını{SCROLL}istiyorum.{END}"
+    },
+    {
+      "id": 57,
+      "hexId": "0x039",
+      "en": "You are correct, young man!{L2}I am Sahasrahla, the village{L3}elder and a descendent of the{WAITKEY}{SCROLL}seven wise men.{SCROLL}[...] [...] [...] What?{SCROLL}{NAME}, I'm surprised a young{WAITKEY}{SCROLL}man like you is looking for the{SCROLL}sword of evil's bane.  Not just{SCROLL}anyone can use that sword.{WAITKEY}{SCROLL}According to the tales handed{SCROLL}down by the Hylia, only the{SCROLL}Hero who has destroyed three{WAITKEY}{SCROLL}great evils and won the three{SCROLL}Pendants can wield the sword[...]{SCROLL}[...] [...] [...]{WAITKEY}{SCROLL}I see you have acquired the{SCROLL}Pendant of Courage.  I will tell{SCROLL}you about the legend behind it.{WAITKEY}{SCROLL}Three or four generations ago,{SCROLL}an order of knights protected{SCROLL}the royalty of the Hylia.{WAITKEY}{SCROLL}These Knights Of Hyrule were{SCROLL}also guardians of the Pendant{SCROLL}Of Courage.{WAITKEY}{SCROLL}Unfortunately, most of them{SCROLL}were destroyed in the great{SCROLL}war against evil that took{WAITKEY}{SCROLL}place when the seven wise men{SCROLL}created their seal.  Among the{SCROLL}descendants of the Knights Of{WAITKEY}{SCROLL}Hyrule a hero must appear.{SCROLL}[...]I see.  {NAME}, I believe you.{SCROLL}You should get the remaining{WAITKEY}{SCROLL}Pendants.{SCROLL}And carry this with you.{SCROLL}This is a treasure passed down{WAITKEY}{SCROLL}by the families of the wise{SCROLL}men.  I want you to have it.{END}",
+      "tr": "Doğru bildin genç adam!{L2}Köy bilgesi Sahasrahla benim,{L3}Yedi Bilge'nin soyundanım.{WAITKEY}{SCROLL}[...] [...] [...] Ne?{SCROLL}{NAME}, senin gibi genç birinin{SCROLL}kötülüğün felaketi kılıcı{WAITKEY}{SCROLL}aramasına şaşırdım. O kılıcı{SCROLL}herkes kullanamaz.{SCROLL}Hylialıların aktardığı masallara{WAITKEY}{SCROLL}göre, ancak üç büyük kötülüğü{SCROLL}yok edip üç Kolyeyi kazanan{SCROLL}Kahraman onu kuşanabilir[...]{WAITKEY}{SCROLL}[...] [...] [...]{SCROLL}Cesaret Kolyesi'ni aldığını{SCROLL}görüyorum. Sana onun ardındaki{WAITKEY}{SCROLL}efsaneyi anlatayım.{WAITKEY}{SCROLL}Üç dört kuşak önce, bir şövalye{SCROLL}tarikatı Hylia kraliyet ailesini{SCROLL}korurdu.{WAITKEY}{SCROLL}Bu Hyrule Şövalyeleri aynı{SCROLL}zamanda Cesaret Kolyesi'nin de{SCROLL}koruyucularıydı.{WAITKEY}{SCROLL}Ne yazık ki çoğu, Yedi Bilge{SCROLL}mühürlerini yaratırken kötülüğe{SCROLL}karşı büyük savaşta yok oldu.{WAITKEY}{SCROLL}Hyrule Şövalyeleri'nin soyundan{SCROLL}bir kahraman çıkmalıdır.{SCROLL}[...]Anlıyorum. {NAME}, sana{WAITKEY}{SCROLL}inanıyorum. Kalan Kolyeleri de{SCROLL}almalısın. Bunu da yanında taşı.{SCROLL}Bu, bilgelerin ailelerinden{WAITKEY}{SCROLL}nesilden nesile aktarılan bir{SCROLL}hazinedir. Sende olmasını{SCROLL}istiyorum.{END}"
+    },
+    {
+      "id": 58,
+      "hexId": "0x03A",
+      "en": "I will give 100 Rupees to the{L2}man who finds the descendants{L3}of the wise men.   THE KING{END}",
+      "tr": "Bilgelerin soyundan gelenleri{L2}bulana 100 Rupi ödül{L3}vereceğim.       KRAL{END}"
+    },
+    {
+      "id": 59,
+      "hexId": "0x03B",
+      "en": "  [LINK1][LINK2]  WANTED!  This is the{L2}criminal who kidnapped Zelda.{L3}Call a soldier if you see him!{END}",
+      "tr": "  [LINK1][LINK2]  ARANIYOR! Zelda'yı{L2}kaçıran suçlu budur.{L3}Görürseniz askere haber verin!{END}"
+    },
+    {
+      "id": 60,
+      "hexId": "0x03C",
+      "en": "     DANGER!{L2}Do not enter Death Mountain{L3}without the King's permission!{END}",
+      "tr": "     TEHLİKE!{L2}Kralın izni olmadan Ölüm{L3}Dağı'na girmek yasaktır!{END}"
+    },
+    {
+      "id": 61,
+      "hexId": "0x03D",
+      "en": "This way to the{L2}     Lost Woods{END}",
+      "tr": "Bu yön{L2}     Kayıp Orman{END}"
+    },
+    {
+      "id": 62,
+      "hexId": "0x03E",
+      "en": "           DANGER!{L2}Beware of deep water and Zora!{END}",
+      "tr": "           TEHLİKE!{L2}Derin sulara ve Zora'lara{L3}dikkat edin!{END}"
+    },
+    {
+      "id": 63,
+      "hexId": "0x03F",
+      "en": "Welcome to the Magic Shop.{L2}The Waterfall Of Wishing is{L3}just ahead.  {END}",
+      "tr": "Büyü Dükkanı'na hoş geldiniz.{L2}Dilek Şelalesi hemen ileride.{END}"
+    },
+    {
+      "id": 64,
+      "hexId": "0x040",
+      "en": "This cave leads to the path{L2}back to Kakariko Village.{END}",
+      "tr": "Bu mağara Kakariko Köyü'ne{L2}dönen yola çıkar.{END}"
+    },
+    {
+      "id": 65,
+      "hexId": "0x041",
+      "en": "This way [DOWN]{L2}         Lake Hylia{L3}         Shop{END}",
+      "tr": "Bu yön [DOWN]{L2}         Hylia Gölü{L3}         Dükkan{END}"
+    },
+    {
+      "id": 66,
+      "hexId": "0x042",
+      "en": "This way [LEFT]{L2}         Kakariko Village{END}",
+      "tr": "Bu yön [LEFT]{L2}         Kakariko Köyü{END}"
+    },
+    {
+      "id": 67,
+      "hexId": "0x043",
+      "en": "This way [LEFT]{L2}         Desert Of Mystery{END}",
+      "tr": "Bu yön [LEFT]{L2}         Gizem Çölü{END}"
+    },
+    {
+      "id": 68,
+      "hexId": "0x044",
+      "en": "This way [UP] [RIGHT]{L2}         Magic Shop{L3}         Waterfall Of Wishing{END}",
+      "tr": "Bu yön [UP] [RIGHT]{L2}         Büyü Dükkanı{L3}         Dilek Şelalesi{END}"
+    },
+    {
+      "id": 69,
+      "hexId": "0x045",
+      "en": "This way [RIGHT] Eastern Palace{L3}This way [LEFT] Hyrule Castle{END}",
+      "tr": "Bu yön [RIGHT] Doğu Sarayı{L3}Bu yön [LEFT] Hyrule Kalesi{END}"
+    },
+    {
+      "id": 70,
+      "hexId": "0x046",
+      "en": "{L2}        Lake Hylia{END}",
+      "tr": "{L2}        Hylia Gölü{END}"
+    },
+    {
+      "id": 71,
+      "hexId": "0x047",
+      "en": "Pay no attention to the{L2}average middle-aged man{L3}standing by this sign.{WAITKEY}{SCROLL}Leave him alone!{END}",
+      "tr": "Bu tabelanın yanında duran{L2}sıradan orta yaşlı adama{L3}aldırış etmeyin.{WAITKEY}{SCROLL}Onu rahat bırakın!{END}"
+    },
+    {
+      "id": 72,
+      "hexId": "0x048",
+      "en": "{L2}The House Of Lumberjacks{L3}A. Bumpkin and B. Bumpkin{END}",
+      "tr": "{L2}Oduncuların Evi{L3}A. Kütük ve B. Kütük{END}"
+    },
+    {
+      "id": 73,
+      "hexId": "0x049",
+      "en": "This way [DOWN]{L2}       Kakariko Village{END}",
+      "tr": "Bu yön [DOWN]{L2}       Kakariko Köyü{END}"
+    },
+    {
+      "id": 74,
+      "hexId": "0x04A",
+      "en": "Double, double toil and trouble,{L2}fire burn and cauldron bubble[...]{L3}Making mushroom brew, I am[...]{END}",
+      "tr": "Kaynasın kazan, yansın ateş,{L2}çifte zahmet, çifte dert[...]{L3}Mantar iksiri yapıyorum[...]{END}"
+    },
+    {
+      "id": 75,
+      "hexId": "0x04B",
+      "en": "Heh heh[...]  Thank you, young{L2}man[...]  Come back to the shop{L3}later for something good[...]{WAITKEY}{SCROLL}Heh heh[...]{END}",
+      "tr": "Heh heh[...] Sağ olasın genç{L2}adam[...] Güzel bir şey için{L3}dükkana sonra yine uğra[...]{WAITKEY}{SCROLL}Heh heh[...]{END}"
+    },
+    {
+      "id": 76,
+      "hexId": "0x04C",
+      "en": "Mmmmm[...]  The smell of rotten{L2}fruit[...]  If you give me that{L3}Mushroom, I can finish my brew.{WAITKEY}{SCROLL}Heh heh[...]{END}",
+      "tr": "Mmmmm[...] Çürük meyve kokusu[...]{L2}O Mantarı bana verirsen{L3}iksirimi bitirebilirim.{WAITKEY}{SCROLL}Heh heh[...]{END}"
+    },
+    {
+      "id": 77,
+      "hexId": "0x04D",
+      "en": "If you want to buy the potion,{L2}you should bring a bottle to{L3}put it in[...]  He he he!{END}",
+      "tr": "İksir satın almak istiyorsan{L2}içine koyacak bir şişe{L3}getirmelisin[...] Hi hi hi!{END}"
+    },
+    {
+      "id": 78,
+      "hexId": "0x04E",
+      "en": "Red is the medicine of life.{L2}Green is the medicine of magic.{L3}Blue renews both life and{WAITKEY}{SCROLL}magic.{SCROLL}Here, taste a sample of the{SCROLL}Red Potion[...]  He he!{END}",
+      "tr": "Kırmızı, can ilacıdır.{L2}Yeşil, büyü ilacıdır.{L3}Mavi ise hem canı hem de{WAITKEY}{SCROLL}büyüyü yeniler.{SCROLL}Al, Kırmızı İksir'den biraz{SCROLL}tat bakalım[...] Hi hi!{END}"
+    },
+    {
+      "id": 79,
+      "hexId": "0x04F",
+      "en": "Without a magic bottle, you can{L2}not buy any potions.{L3}He he he!{END}",
+      "tr": "Büyü Şişesi olmadan hiç iksir{L2}satın alamazsın.{L3}Hi hi hi!{END}"
+    },
+    {
+      "id": 80,
+      "hexId": "0x050",
+      "en": "No,  no,  no[...]  I can't put{L2}anything into a full bottle.{L3}He he he!{END}",
+      "tr": "Olmaz, olmaz[...] Dolu şişeye{L2}hiçbir şey koyamam.{L3}Hi hi hi!{END}"
+    },
+    {
+      "id": 81,
+      "hexId": "0x051",
+      "en": "You got the Lamp!{L2}Now you can light torches and{L3}see your way in darkness.{END}",
+      "tr": "Feneri aldın! Artık meşaleleri{L2}yakabilir ve karanlıkta yolunu{L3}görebilirsin.{END}"
+    },
+    {
+      "id": 82,
+      "hexId": "0x052",
+      "en": "You got the Boomerang!{L2}Give it a try!  (To select an{L3}item, press the Start Button. ){END}",
+      "tr": "Bumerangı aldın! Hemen dene!{L2}(Eşya seçmek için Start'a veya{L3}hızlı geçiş için L-R'ye bas!){END}"
+    },
+    {
+      "id": 83,
+      "hexId": "0x053",
+      "en": "You found the Bow!{L2}You can shoot arrows until you{L3}run out!{END}",
+      "tr": "Yayı buldun!{L2}Okların bitene kadar ok{L3}atabilirsin!{END}"
+    },
+    {
+      "id": 84,
+      "hexId": "0x054",
+      "en": "You borrowed a shovel!{L2}You can dig in many places.{L3}You never know what you'll{WAITKEY}{SCROLL}find!{END}",
+      "tr": "Bir kürek ödünç aldın!{L2}Birçok yeri kazabilirsin.{L3}Ne bulacağın hiç belli olmaz!{END}"
+    },
+    {
+      "id": 85,
+      "hexId": "0x055",
+      "en": "This is the Magic Cape!{L2}You are invisible when you wear{L3}it! Watch your Magic Meter!{END}",
+      "tr": "Bu Büyü Pelerini!{L2}Giydiğinde görünmez olursun!{L3}Büyü göstergene dikkat et!{END}"
+    },
+    {
+      "id": 86,
+      "hexId": "0x056",
+      "en": "This is Magic Powder!{L2}Try to sprinkle it on enemies{L3}and many other things!{END}",
+      "tr": "Bu, Büyü Tozu!{L2}Düşmanların ve daha pek çok{L3}şeyin üzerine serpmeyi dene!{END}"
+    },
+    {
+      "id": 87,
+      "hexId": "0x057",
+      "en": "You bought Zora's Flippers!{L2}With these you should be able{L3}to swim even in deep water!{END}",
+      "tr": "Zora Yüzgeçleri'ni satın aldın!{L2}Artık derin sularda bile{L3}yüzebilirsin!{END}"
+    },
+    {
+      "id": 88,
+      "hexId": "0x058",
+      "en": "You got the Power Glove!{L2}You can feel strength in both{L3}hands!  You can pick up and{WAITKEY}{SCROLL}carry stones now!{END}",
+      "tr": "Güç Eldivenini aldın!{L2}İki elinde de güç hissediyorsun!{L3}Artık ağır taşları kaldırabilirsin!{END}"
+    },
+    {
+      "id": 89,
+      "hexId": "0x059",
+      "en": "You won the Pendant Of{L2}Courage!  Take it to{L3}Sahasrahla!{WAITKEY}{SCROLL}Two Pendants remain!{END}",
+      "tr": "Cesaret Kolyesi'ni kazandın!{L2}Onu hemen Sahasrahla'ya{L3}götür!{WAITKEY}{SCROLL}Geriye iki Kolye kaldı!{END}"
+    },
+    {
+      "id": 90,
+      "hexId": "0x05A",
+      "en": "You won the Pendant Of Power!{L2}Your goal of finding three{L3}Pendants is in sight!{WAITKEY}{SCROLL}Go for the last one!{END}",
+      "tr": "Güç Kolyesi'ni kazandın!{L2}Üç Kolyeyi de bulma hedefine{L3}çok yaklaştın!{WAITKEY}{SCROLL}Sonuncusu için yola koyul!{END}"
+    },
+    {
+      "id": 91,
+      "hexId": "0x05B",
+      "en": "You won the Pendant Of Wisdom!{L2}With this, you have collected{L3}all three Pendants!  Go now to{WAITKEY}{SCROLL}the Lost Woods to get{SCROLL}the Master Sword!{END}",
+      "tr": "Bilgelik Kolyesi'ni kazandın!{L2}Böylece üç Kolyenin hepsini{L3}topladın! Şimdi Usta Kılıç'ı{WAITKEY}{SCROLL}almak için Kayıp Orman'a git!{END}"
+    },
+    {
+      "id": 92,
+      "hexId": "0x05C",
+      "en": "This Mushroom smells like sweet{L2}rotten fruit[...]{L3}You can give this to anyone{WAITKEY}{SCROLL}who wants it (Select it and{SCROLL}press the [Y] Button).{END}",
+      "tr": "Bu Mantar, tatlı çürük meyve{L2}gibi kokuyor[...] Bunu isteyen{L3}birine verebilirsin (Seçip{WAITKEY}{SCROLL}[Y] Düğmesine bas).{END}"
+    },
+    {
+      "id": 93,
+      "hexId": "0x05D",
+      "en": "You found the Book of Mudora!{L2}You can use it to read the{L3}ancient language of the Hylia!{END}",
+      "tr": "Mudora Kitabı'nı buldun!{L2}Bununla kadim Hylia dilini{L3}okuyabilirsin!{END}"
+    },
+    {
+      "id": 94,
+      "hexId": "0x05E",
+      "en": "You found the Moon Pearl!{L2}This protects The Hero from{L3}the changing effects of the{WAITKEY}{SCROLL}Golden Power.{END}",
+      "tr": "Ay İncisi'ni buldun!{L2}Bu inci, Kahraman'ı Altın{L3}Güç'ün dönüştürücü{WAITKEY}{SCROLL}etkisinden korur.{END}"
+    },
+    {
+      "id": 95,
+      "hexId": "0x05F",
+      "en": "You found the Compass!{L2}Now you can pinpoint the{L3}lair of the dungeon's evil{WAITKEY}{SCROLL}master!{END}",
+      "tr": "Pusulayı buldun!{L2}Artık zindanın kötü efendisinin{L3}inini haritada görebilirsin!{END}"
+    },
+    {
+      "id": 96,
+      "hexId": "0x060",
+      "en": "You got the Map!{L2}You can use it to see your{L3}current position and the rest{WAITKEY}{SCROLL}of the dungeon (Press [X]).{END}",
+      "tr": "Haritayı aldın! Bulunduğun yeri{L2}ve zindanın kalanını görmek için{L3}[X] tuşuna basabilirsin.{END}"
+    },
+    {
+      "id": 97,
+      "hexId": "0x061",
+      "en": "You found the Ice Rod!{L2}Its chill magic blasts the air!{L3}But watch your Magic Meter!{END}",
+      "tr": "Buz Asasını buldun!{L2}Dondurucu büyü havayı yarar!{L3}Büyü göstergene dikkat et!{END}"
+    },
+    {
+      "id": 98,
+      "hexId": "0x062",
+      "en": "You found the Fire Rod!{L2}This rod commands the red fire!{L3}But watch your Magic Meter!{END}",
+      "tr": "Ateş Asası'nı buldun!{L2}Bu asa kızıl ateşe hükmeder!{L3}Ama Büyü Göstergene dikkat!{END}"
+    },
+    {
+      "id": 99,
+      "hexId": "0x063",
+      "en": "This is the Ether Medallion!{L2}Its magic controls the upper{L3}atmosphere and polar wind!{WAITKEY}{SCROLL}Watch your Magic Meter!{END}",
+      "tr": "Bu, Eter Madalyonu!{L2}Büyüsü gökleri ve kutup{L3}rüzgarlarını kontrol eder!{WAITKEY}{SCROLL}Büyü Göstergene dikkat et!{END}"
+    },
+    {
+      "id": 100,
+      "hexId": "0x064",
+      "en": "This is the Bombos Medallion!{L2}Its magic makes the ground{L3}explode with power!{WAITKEY}{SCROLL}Watch your Magic Meter!{END}",
+      "tr": "Bu, Bombos Madalyonu!{L2}Büyüsü yeryüzünü büyük{L3}bir güçle patlatır!{WAITKEY}{SCROLL}Büyü Göstergene dikkat et!{END}"
+    },
+    {
+      "id": 101,
+      "hexId": "0x065",
+      "en": "This is the Quake Medallion!{L2}Its magic causes the ground{L3}to shake and defeats{WAITKEY}{SCROLL}nearby enemies!{SCROLL}Watch your Magic Meter!{END}",
+      "tr": "Bu, Deprem Madalyonu!{L2}Büyüsü yeri sarsarak{L3}yakındaki düşmanları{WAITKEY}{SCROLL}alt eder!{SCROLL}Büyü Göstergene dikkat et!{END}"
+    },
+    {
+      "id": 102,
+      "hexId": "0x066",
+      "en": "You got the Magic Hammer!{L2}You can drive the wooden{L3}stakes down into the ground!{WAITKEY}{SCROLL}You can use it to pound on{SCROLL}other things too!{END}",
+      "tr": "Büyü Çekicini aldın!{L2}Ahşap kazıkları yere çakabilir,{L3}zırhlı düşmanları ezebilirsin!{END}"
+    },
+    {
+      "id": 103,
+      "hexId": "0x067",
+      "en": "Oh!  Here is the Flute!{L2}Its music surely has some{L3}mysterious power!{END}",
+      "tr": "Aa! İşte Flüt burada!{L2}Ezgisinde mutlaka gizemli{L3}bir güç olmalı!{END}"
+    },
+    {
+      "id": 104,
+      "hexId": "0x068",
+      "en": "You got the Cane Of Somaria!{L2}It will be very helpful if you{L3}make proper use of it!{WAITKEY}{SCROLL}What a mysterious cane!{END}",
+      "tr": "Somaria Asası'nı aldın!{L2}Doğru kullanırsan sana{L3}çok faydası dokunacaktır!{WAITKEY}{SCROLL}Ne gizemli bir asa!{END}"
+    },
+    {
+      "id": 105,
+      "hexId": "0x069",
+      "en": "BOING!  This is the Hook Shot!{L2}It extends and contracts and[...]{L3}BOING!  It can grapple many{WAITKEY}{SCROLL}things!{END}",
+      "tr": "ZINK! Bu Kanca Atıcı!{L2}Uzar ve geri çekilir[...]{L3}Uzak nesnelere tutunabilirsin!{END}"
+    },
+    {
+      "id": 106,
+      "hexId": "0x06A",
+      "en": "You got some Bombs!{L2}You can pick up and throw{L3}a Bomb you placed{WAITKEY}{SCROLL}(Press the [A] Button)!{END}",
+      "tr": "Biraz Bomba aldın!{L2}Yere koyduğun bombayı [A] tuşu{L3}ile alıp fırlatabilirsin!{END}"
+    },
+    {
+      "id": 107,
+      "hexId": "0x06B",
+      "en": "This is a Magic Bottle!{L2}You can store an item{L3}inside and then use it later!{END}",
+      "tr": "Bu bir Büyü Şişesi!{L2}İçine iksir veya peri koyup{L3}sonra kullanabilirsin!{END}"
+    },
+    {
+      "id": 108,
+      "hexId": "0x06C",
+      "en": "You got the Big Key!{L2}This is the master key of the{L3}dungeon.  It can open many{WAITKEY}{SCROLL}locks that small keys cannot.{END}",
+      "tr": "Büyük Anahtarı aldın!{L2}Bu zindanın baş anahtarıdır.{L3}Büyük sandığı ve kapıları açar!{END}"
+    },
+    {
+      "id": 109,
+      "hexId": "0x06D",
+      "en": "You got the Titan's Mitt!{L2}Now you can lift the heaviest{L3}stones that were once{WAITKEY}{SCROLL}impossible to budge.{END}",
+      "tr": "Titan Eldivenini aldın!{L2}Artık en ağır kayaları bile{L3}yerinden kaldırabilirsin.{END}"
+    },
+    {
+      "id": 110,
+      "hexId": "0x06E",
+      "en": "He gave you the Magic Mirror!{L2}This mirror is blue, clear and{L3}beautiful[...]{WAITKEY}{SCROLL}You feel like it is going to{SCROLL}absorb you into another world[...]{END}",
+      "tr": "Sana Büyü Aynası'nı verdi!{L2}Bu ayna mavi, berrak ve{L3}çok güzel[...]{WAITKEY}{SCROLL}Sanki seni başka bir dünyaya{SCROLL}çekecekmiş gibi geliyor[...]{END}"
+    },
+    {
+      "id": 111,
+      "hexId": "0x06F",
+      "en": "This is it!  The Master Sword!{L2}[...]  [...]  [...]{L3}No, this can't be it[...] Too bad.{END}",
+      "tr": "İşte bu! Usta Kılıç!{L2}[...]  [...]  [...]{L3}Hayır, bu olamaz[...] Ne yazık.{END}"
+    },
+    {
+      "id": 112,
+      "hexId": "0x070",
+      "en": "{WINDOW:02}{SPEED:03}Suddenly, Sahasrahla contacts{L2}you telepathically[...]{L3}[...]  [...]  [...]{WAITKEY}{SCROLL}{NAME}, it is extraordinary{SCROLL}that you won the Master Sword{SCROLL}that makes evil retreat[...]{WAITKEY}{SCROLL}With this shining sword, I{SCROLL}believe you can deflect the{SCROLL}wizard's evil powers.{WAITKEY}{SCROLL}{SCROLL}The destiny of this land{SCROLL}is in your hands.{WAITKEY}{SCROLL}Please, {NAME}[...]{END}",
+      "tr": "{WINDOW:02}{SPEED:03}Ansızın Sahasrahla seninle{L2}telepati yoluyla konuşur[...]{L3}[...]  [...]  [...]{WAITKEY}{SCROLL}{NAME}, kötülüğü geri{SCROLL}püskürten Usta Kılıç'ı alman{SCROLL}olağanüstü bir şey[...]{WAITKEY}{SCROLL}Bu parıldayan kılıçla,{SCROLL}büyücünün kara güçlerini{SCROLL}savuşturacağına inanıyorum.{WAITKEY}{SCROLL}{SCROLL}Bu diyarın kaderi artık{SCROLL}senin ellerinde.{WAITKEY}{SCROLL}Lütfen, {NAME}[...]{END}"
+    },
+    {
+      "id": 113,
+      "hexId": "0x071",
+      "en": "Heh heh heh[...]  Thank you!{L2}This is the Medicine of Life.{L3}Use it to regain your Life{WAITKEY}{SCROLL}power.{END}",
+      "tr": "Heh heh heh[...] Teşekkürler!{L2}Bu, Yaşam İksiri.{L3}Yaşam gücünü yenilemek için{WAITKEY}{SCROLL}kullan.{END}"
+    },
+    {
+      "id": 114,
+      "hexId": "0x072",
+      "en": "Heh heh heh[...]  Thank you!{L2}This is the Medicine of Magic.{L3}You can recharge your mystic{WAITKEY}{SCROLL}energy with it.{END}",
+      "tr": "Heh heh heh[...] Teşekkürler!{L2}Bu, Büyü İksiri.{L3}Bununla mistik enerjini{WAITKEY}{SCROLL}yenileyebilirsin.{END}"
+    },
+    {
+      "id": 115,
+      "hexId": "0x073",
+      "en": "Heh heh heh[...]  Thank you!{L2}This is the Medicine of Life and{L3}Magic!  You can recover both!{END}",
+      "tr": "Heh heh heh[...] Teşekkürler!{L2}Bu, Yaşam ve Büyü İksiri!{L3}İkisini birden yeniler!{END}"
+    },
+    {
+      "id": 116,
+      "hexId": "0x074",
+      "en": "You borrowed the Bug Catching{L2}Net!  There may be some other{L3}things you can catch with it,{WAITKEY}{SCROLL}too.{END}",
+      "tr": "Böcek Ağı'nı ödünç aldın!{L2}Bununla yakalayabileceğin{L3}başka şeyler de olabilir.{END}"
+    },
+    {
+      "id": 117,
+      "hexId": "0x075",
+      "en": "You found the Blue Mail!{L2}This armor reduces the damage{L3}that you take from enemies!{END}",
+      "tr": "Mavi Zırh'ı buldun!{L2}Bu zırh düşmanlardan aldığın{L3}hasarı azaltır!{END}"
+    },
+    {
+      "id": 118,
+      "hexId": "0x076",
+      "en": "You found the Red Mail!{L2}This provides even better{L3}protection than the Blue Mail!{END}",
+      "tr": "Kırmızı Zırh'ı buldun!{L2}Mavi Zırh'tan bile daha iyi{L3}koruma sağlar!{END}"
+    },
+    {
+      "id": 119,
+      "hexId": "0x077",
+      "en": "Great!  Your sword is stronger!{L2}You can feel the sheer power{L3}flowing through your body!{END}",
+      "tr": "Harika! Kılıcın güçlendi!{L2}Vücudundan akan saf gücü{L3}hissedebiliyorsun!{END}"
+    },
+    {
+      "id": 120,
+      "hexId": "0x078",
+      "en": "You found the Mirror Shield!{L2}You can now reflect beams{L3}that your old shield{WAITKEY}{SCROLL}couldn't block!{END}",
+      "tr": "Ayna Kalkan'ı buldun!{L2}Artık eski kalkanının{L3}engelleyemediği ışınları{WAITKEY}{SCROLL}yansıtabilirsin!{END}"
+    },
+    {
+      "id": 121,
+      "hexId": "0x079",
+      "en": "You got the Cane Of Byrna!{L2}If you swing it once, a ring of{L3}light will protect you!{END}",
+      "tr": "Byrna Asası'nı aldın!{L2}Bir kez salladığında, bir ışık{L3}halkası seni koruyacaktır!{END}"
+    },
+    {
+      "id": 122,
+      "hexId": "0x07A",
+      "en": "Eh?  It's locked!{L2}If you had the Big Key, you{L3}might be able to open it!{END}",
+      "tr": "Ha? Kilitli!{L2}Büyük Anahtar'ın olsaydı,{L3}bunu açabilirdin!{END}"
+    },
+    {
+      "id": 123,
+      "hexId": "0x07B",
+      "en": "You are short on Magic Power!{L2}You can't use this item now.{L3}Watch your Magic Meter!{END}",
+      "tr": "Büyü Gücün yetersiz!{L2}Bu eşyayı şimdi kullanamazsın.{L3}Büyü Göstergene dikkat et!{END}"
+    },
+    {
+      "id": 124,
+      "hexId": "0x07C",
+      "en": "He gives you the Pegasus{L2}Shoes!  Now you can execute a{L3}devastating dash attack!{WAITKEY}{SCROLL}(Hold the [A] Button{SCROLL}for a short time.){END}",
+      "tr": "Sana Pegasus Çizmelerini verdi!{L2}Artık yıkıcı bir koşu saldırısı{L3}yapabilirsin! ([A] basılı tut,{WAITKEY}{SCROLL}koşarken D-Pad ile yön dön!){END}"
+    },
+    {
+      "id": 125,
+      "hexId": "0x07D",
+      "en": "Wow!  I haven't seen a normal{L2}person in a few hundred years!{L3}Let me talk to you for a while.{END}",
+      "tr": "Vay canına! Birkaç yüz yıldır{L2}normal bir insan görmemiştim!{L3}Seninle biraz sohbet edeyim.{END}"
+    },
+    {
+      "id": 126,
+      "hexId": "0x07E",
+      "en": "Do you know about the{L2}Gargoyle statue in the village?{L3}People say they can hear a girl{WAITKEY}{SCROLL}calling for help from under the{SCROLL}statue.  Isn't that a strange{SCROLL}story[...]{END}",
+      "tr": "Köydeki Gargoyle heykelini{L2}biliyor musun? İnsanlar{L3}heykelin altından yardım{WAITKEY}{SCROLL}isteyen bir kız sesi{SCROLL}duyduklarını söylüyor.{SCROLL}Ne tuhaf bir hikaye[...]{END}"
+    },
+    {
+      "id": 127,
+      "hexId": "0x07F",
+      "en": "Surprisingly, the Triforce{L2}created this world to fulfill{L3}Ganon's wish.{WAITKEY}{SCROLL}What is Ganon's wish,{SCROLL}you ask?  It is to rule the{SCROLL}entire cosmos!  Don't you think{WAITKEY}{SCROLL}it might be possible with the{SCROLL}power of the Triforce{SCROLL}behind you?{END}",
+      "tr": "Şaşırtıcı ama Triforce,{L2}bu dünyayı Ganon'un dileğini{L3}gerçekleştirmek için yarattı.{WAITKEY}{SCROLL}Ganon'un dileği ne mi?{SCROLL}Tüm evrene hükmetmek!{SCROLL}Arkasında Triforce'un gücü{WAITKEY}{SCROLL}varken, sence de bu mümkün{SCROLL}olabilir mi?{END}"
+    },
+    {
+      "id": 128,
+      "hexId": "0x080",
+      "en": "I once lived in the Lost Woods,{L2}until the day I wandered into a{L3}magic transporter[...]{WAITKEY}{SCROLL}The power of the Dark World{SCROLL}quickly turned me into this{SCROLL}tree shape[...]{WAITKEY}{SCROLL}I guess the two forests are{SCROLL}connected with each other[...]{END}",
+      "tr": "Bir zamanlar Kayıp Orman'da{L2}yaşardım, ta ki büyülü bir{L3}geçide daldığım güne dek[...]{WAITKEY}{SCROLL}Karanlık Dünya'nın gücü{SCROLL}beni çabucak bu ağaç{SCROLL}biçimine dönüştürdü[...]{WAITKEY}{SCROLL}Sanırım bu iki orman{SCROLL}birbirine bağlı[...]{END}"
+    },
+    {
+      "id": 129,
+      "hexId": "0x081",
+      "en": "I heard that using Bombs is the{L2}best way to defeat the{L3}one-eyed giants.{WAITKEY}{SCROLL}That's all I know!{END}",
+      "tr": "Duyduğuma göre tek gözlü{L2}devleri yenmenin en iyi yolu{L3}Bomba kullanmakmış.{WAITKEY}{SCROLL}Bildiğim tek şey bu!{END}"
+    },
+    {
+      "id": 130,
+      "hexId": "0x082",
+      "en": "Quit bothering me!  And watch{L2}where you're going when you{L3}dash around!{END}",
+      "tr": "Beni rahatsız etmeyi bırak!{L2}Etrafta koştururken önüne{L3}bak biraz!{END}"
+    },
+    {
+      "id": 131,
+      "hexId": "0x083",
+      "en": "You got the Pendant Of Power!{L2}You have now collected all{L3}three Pendants!  Go forth now{WAITKEY}{SCROLL}to the Lost Woods for the{SCROLL}Master Sword!{END}",
+      "tr": "Güç Kolyesi'ni aldın!{L2}Artık üç kolyenin hepsini{L3}topladın! Şimdi Usta Kılıç{WAITKEY}{SCROLL}için Kayıp Orman'a doğru{SCROLL}yola çık!{END}"
+    },
+    {
+      "id": 132,
+      "hexId": "0x084",
+      "en": "You got the Pendant Of Wisdom!{L2}Again your power has increased!{L3}Now, go for the last one!{END}",
+      "tr": "Bilgelik Kolyesi'ni aldın!{L2}Gücün bir kez daha arttı!{L3}Şimdi sonuncusunun peşine düş!{END}"
+    },
+    {
+      "id": 133,
+      "hexId": "0x085",
+      "en": "Well howdy, Light Worlder!{L2}You look like a straight{L3}shooter[...]  Want to try your{WAITKEY}{SCROLL}skill in my shooting gallery?{SCROLL}I'll give you five shots for 20{SCROLL}Rupees.  If you're as sharp{WAITKEY}{SCROLL}as I think you are, you stand{SCROLL}to rake in the Rupees.{WAITKEY}{SCROLL}How about it, stranger?{SCROLL}    > Play{SCROLL}       No way{CHOOSE}{END}",
+      "tr": "Vay, merhaba Aydınlık Dünyalı!{L2}Keskin nişancıya benziyorsun[...]{L3}Atış poligonumda şansını{WAITKEY}{SCROLL}denemek ister misin?{SCROLL}20 Rupi karşılığında beş atış{SCROLL}hakkı veririm. Sandığım kadar{WAITKEY}{SCROLL}keskin nişancıysan, Rupileri{SCROLL}cebe indirirsin.{WAITKEY}{SCROLL}Ne dersin, yabancı?{SCROLL}    > Oynarım{SCROLL}       Hiç şansı yok{CHOOSE}{END}"
+    },
+    {
+      "id": 134,
+      "hexId": "0x086",
+      "en": "All right!  Aim carefully!{L2}Ready?  GO!{END}",
+      "tr": "Harika! Dikkatli nişan al!{L2}Hazır mısın? BAŞLA!{END}"
+    },
+    {
+      "id": 135,
+      "hexId": "0x087",
+      "en": "Well little partner, you can{L2}turn yourself right around and{L3}leave the same way you {WAITKEY}{SCROLL}came in.{SCROLL}See you later!  Have a nice day!{END}",
+      "tr": "Peki ufaklık, geldiğin gibi{L2}arkana dönüp gidebilirsin.{L3}Sonra görüşürüz! İyi günler!{END}"
+    },
+    {
+      "id": 136,
+      "hexId": "0x088",
+      "en": "Want to shoot again?{L2}    > Continue{L3}       Quit{CHOOSE}{END}",
+      "tr": "Tekrar atış yapmak ister misin?{L2}    > Devam et{L3}       Vazgeç{CHOOSE}{END}"
+    },
+    {
+      "id": 137,
+      "hexId": "0x089",
+      "en": "--POND OF HAPPINESS--{L2}Throw some Rupees in and your{L3}wishes will surely come true.{WAITKEY}{SCROLL}Do you want to throw Rupees?{SCROLL}    > Throw a few{SCROLL}       Don't feel like it{CHOOSE}{END}",
+      "tr": "--MUTLULUK GÖLETİ--{L2}İçine biraz Rupi atarsan{L3}dileklerin mutlaka gerçek olur.{WAITKEY}{SCROLL}Rupi atmak ister misin?{SCROLL}    > Biraz atayım{SCROLL}       İçimden gelmiyor{CHOOSE}{END}"
+    },
+    {
+      "id": 138,
+      "hexId": "0x08A",
+      "en": "Select an item using the{L2}Control Pad and throw it using{L3}the [Y] Button.{ITEM}{END}",
+      "tr": "Yön Tuşları ile bir eşya seç{L2}ve [Y] Tuşuna basarak{L3}onu at.{ITEM}{END}"
+    },
+    {
+      "id": 139,
+      "hexId": "0x08B",
+      "en": "Hello there.  Did you drop this?{L2}    > Yes{L3}       No, I didn't{CHOOSE}{END}",
+      "tr": "Merhaba. Bunu sen mi düşürdün?{L2}    > Evet{L3}       Hayır, ben değilim{CHOOSE}{END}"
+    },
+    {
+      "id": 140,
+      "hexId": "0x08C",
+      "en": "I like an honest person.{L2}I will give you something better{L3}in return.{END}",
+      "tr": "Dürüst insanları severim.{L2}Bunun karşılığında sana daha{L3}iyi bir şey vereceğim.{END}"
+    },
+    {
+      "id": 141,
+      "hexId": "0x08D",
+      "en": "Are you sure this is not yours?{L2}    > Really, it isn't{L3}       To tell the truth, it is{CHOOSE}{END}",
+      "tr": "Senin olmadığına emin misin?{L2}    > Gerçekten benim değil{L3}       Doğrusu benim{CHOOSE}{END}"
+    },
+    {
+      "id": 142,
+      "hexId": "0x08E",
+      "en": "Now,  now, don't tell me a lie.{L2}Please take it back.{END}",
+      "tr": "Hadi ama, bana yalan söyleme.{L2}Lütfen bunu geri al.{END}"
+    },
+    {
+      "id": 143,
+      "hexId": "0x08F",
+      "en": "You got the Magical Boomerang!{L2}You can throw this faster and{L3}farther than your old one!{END}",
+      "tr": "Büyülü Bumerangı aldın!{L2}Eskisinden çok daha hızlı ve{L3}uzağa fırlatabilirsin!{END}"
+    },
+    {
+      "id": 144,
+      "hexId": "0x090",
+      "en": "Your shield is improved!{L2}Now you can defend yourself{L3}against fireballs!{END}",
+      "tr": "Kalkanın gelişti!{L2}Artık kendini ateş toplarına{L3}karşı koruyabilirsin!{END}"
+    },
+    {
+      "id": 145,
+      "hexId": "0x091",
+      "en": "These are the Silver Arrows{L2}you need to defeat Ganon!{END}",
+      "tr": "Bunlar Ganon'u yenmek için{L2}gereken Gümüş Oklar!{END}"
+    },
+    {
+      "id": 146,
+      "hexId": "0x092",
+      "en": "She filled your bottle with the{L2}Medicine Of Magic.  To get such{L3}a potion free is quite{WAITKEY}{SCROLL}a bargain!{END}",
+      "tr": "Şişeni Büyü İksiri ile doldurdu.{L2}Böyle bir iksiri bedavaya{L3}almak gerçekten büyük şans!{END}"
+    },
+    {
+      "id": 147,
+      "hexId": "0x093",
+      "en": "Your sword is stronger!{L2}You can feel its power{L3}throbbing in your hand!{END}",
+      "tr": "Kılıcın daha da güçlendi!{L2}Gücünün elinde titreştiğini{L3}hissedebiliyorsun!{END}"
+    },
+    {
+      "id": 148,
+      "hexId": "0x094",
+      "en": "Happiness increased {NUMBER:03}{NUMBER:02} Rupees.{L2}In total, your Happiness is {NUMBER:01}{NUMBER:00}.{L3}You became happier by one{WAITKEY}{SCROLL}step.{END}",
+      "tr": "Mutluluğun {NUMBER:03}{NUMBER:02} Rupi arttı.{L2}Toplam Mutluluğun {NUMBER:01}{NUMBER:00} oldu.{L3}Bir adım daha mutlu oldun.{END}"
+    },
+    {
+      "id": 149,
+      "hexId": "0x095",
+      "en": "I will make your wish come true.{L2}  >I want to carry more Bombs{L3}    I want to carry more Arrows{SELCHG}{END}",
+      "tr": "Dileğini gerçekleştireceğim.{L2}  >Daha çok Bomba taşımak{L3}    Daha çok Ok taşımak{SELCHG}{END}"
+    },
+    {
+      "id": 150,
+      "hexId": "0x096",
+      "en": "Then I will increase your{L2}carrying ability so you can{L3}carry {NUMBER:01}{NUMBER:00} Bombs at maximum.{WAITKEY}{SCROLL}This is just a small happiness{SCROLL}I can give to you.{END}",
+      "tr": "O halde taşıma kapasiteni{L2}artırayım. Artık en fazla{L3}{NUMBER:01}{NUMBER:00} Bomba taşıyabilirsin.{WAITKEY}{SCROLL}Bu, sana verebileceğim{SCROLL}küçük bir mutluluk.{END}"
+    },
+    {
+      "id": 151,
+      "hexId": "0x097",
+      "en": "Then I will increase your{L2}carrying ability so you can{L3}carry {NUMBER:01}{NUMBER:00} Arrows at maximum.{WAITKEY}{SCROLL}This is just a small happiness{SCROLL}I can give to you.{END}",
+      "tr": "O halde taşıma kapasiteni{L2}artırayım. Artık en fazla{L3}{NUMBER:01}{NUMBER:00} Ok taşıyabilirsin.{WAITKEY}{SCROLL}Bu, sana verebileceğim{SCROLL}küçük bir mutluluk.{END}"
+    },
+    {
+      "id": 152,
+      "hexId": "0x098",
+      "en": "I cannot grant any more wishes{L2}for you, but a friend of mine{L3}might be able to[...]{WAITKEY}{SCROLL}She lives in the Waterfall Of{SCROLL}Wishing near Zora's lake.{SCROLL}I will return your Rupees to{WAITKEY}{SCROLL}you.  May you be happy[...]{END}",
+      "tr": "Senin için daha fazla dilek{L2}gerçekleştiremem, ama bir{L3}dostum yardım edebilir[...]{WAITKEY}{SCROLL}Zora'nın gölü yakınındaki{SCROLL}Dilek Şelalesi'nde yaşıyor.{SCROLL}Rupilerini sana iade ediyorum.{WAITKEY}{SCROLL}Mutlu olmanı dilerim[...]{END}"
+    },
+    {
+      "id": 153,
+      "hexId": "0x099",
+      "en": "Uhhh[...]  Watch your step.{L2}There are holes in the ground.{L3}Could you turn right here?{WAITKEY}{SCROLL}Young man, are you also going{SCROLL}to the mountain to look for the{SCROLL}Golden Power?{WAITKEY}{SCROLL}Just ahead is a mountain full{SCROLL}of monsters.  Many people have{SCROLL}vanished in this mountain while{WAITKEY}{SCROLL}looking for the Golden Power.{SCROLL}{SCROLL}{WAITKEY}{SCROLL}I don't want to steer you{SCROLL}wrong, so please don't get too{SCROLL}involved in such a mad quest.{END}",
+      "tr": "Ah[...] Adımına dikkat et.{L2}Yerde çukurlar var.{L3}Buradan sağa döner misin?{WAITKEY}{SCROLL}Delikanlı, yoksa sen de{SCROLL}Altın Güç'ü aramak için mi{SCROLL}dağa çıkıyorsun?{WAITKEY}{SCROLL}Hemen ileride canavarlarla{SCROLL}dolu bir dağ var. Birçok kişi{SCROLL}Altın Güç'ü ararken bu dağda{WAITKEY}{SCROLL}kaybolup gitti.{SCROLL}{SCROLL}{WAITKEY}{SCROLL}Seni yanlış yönlendirmek{SCROLL}istemem ama böyle çılgın bir{SCROLL}arayışa pek kapılma lütfen.{END}"
+    },
+    {
+      "id": 154,
+      "hexId": "0x09A",
+      "en": "Uhh[...]  There must be a Heart in{L2}the bottle.{END}",
+      "tr": "Ah[...] Şişenin içinde bir{L2}Kalp olmalı.{END}"
+    },
+    {
+      "id": 155,
+      "hexId": "0x09B",
+      "en": "Uhh[...]  Turn right here[...]   [...]{L2}You know, I have a{L3}granddaughter who is your{WAITKEY}{SCROLL}age[...]  The King took her to the{SCROLL}castle and she never returned.{SCROLL}Kidnapping those maidens must{WAITKEY}{SCROLL}be part of the wizard's plot!{SCROLL}I'm sure he is trying to{SCROLL}somehow use the power of the{WAITKEY}{SCROLL}descendants of the wise{SCROLL}men[...]{END}",
+      "tr": "Ah[...] Buradan sağa dön[...]  [...]{L2}Biliyor musun, senin yaşlarında{L3}bir kız torunum var[...]{WAITKEY}{SCROLL}Kral onu kaleye götürdü ve{SCROLL}bir daha geri dönmedi.{SCROLL}O Bakireleri kaçırmak mutlaka{WAITKEY}{SCROLL}büyücünün planının bir parçası!{SCROLL}Eminim Bilgelerin soyundan{SCROLL}gelenlerin gücünü bir şekilde{WAITKEY}{SCROLL}kullanmaya çalışıyor[...]{END}"
+    },
+    {
+      "id": 156,
+      "hexId": "0x09C",
+      "en": "I don't know who you are, but{L2}if you are going to go up{L3}the mountain, will you take me{WAITKEY}{SCROLL}with you?  I lost my lamp,{SCROLL}so[...]{END}",
+      "tr": "Kim olduğunu bilmiyorum ama{L2}dağa çıkacaksan beni de{L3}yanında götürür müsün?{WAITKEY}{SCROLL}Fenerimi kaybettim de[...]{END}"
+    },
+    {
+      "id": 157,
+      "hexId": "0x09D",
+      "en": "The missing maidens are still{L2}alive somewhere.  I believe that{L3}a Hero will rescue them[...]{WAITKEY}{SCROLL}I wait for that day[...]{SCROLL}Uhh[...]  These are dangerous{SCROLL}times[...]  I talked too much.{WAITKEY}{SCROLL}Anyway[...]  Thank you for your{SCROLL}kindness to an old man like me.{SCROLL}Uhh[...]  I wanted to give you{WAITKEY}{SCROLL}this.  If you wander into{SCROLL}a magical transporter, gaze{SCROLL}into this mirror.{END}",
+      "tr": "Kayıp Bakireler hala bir{L2}yerlerde hayattalar.{L3}Bir Kahraman'ın onları{WAITKEY}{SCROLL}kurtaracağına inanıyorum[...]{SCROLL}O günü bekliyorum[...]{SCROLL}Ah[...] Tehlikeli zamanlar[...]{WAITKEY}{SCROLL}Çok konuştum. Neyse[...]{SCROLL}Benim gibi yaşlı bir adama{SCROLL}gösterdiğin iyilik için sağ ol.{WAITKEY}{SCROLL}Ah[...] Sana şunu vermek{SCROLL}istedim. Büyülü bir geçide{SCROLL}düşersen, bu aynaya bak.{END}"
+    },
+    {
+      "id": 158,
+      "hexId": "0x09E",
+      "en": "The wizard has deceived the{L2}King, and now he is trying to{L3}open the way to the{WAITKEY}{SCROLL}Dark World.  To complete{SCROLL}your quest, you will need{SCROLL}the Moon Pearl, which is in the{WAITKEY}{SCROLL}tower on top of the mountain.{SCROLL}All I can do for you now is to{SCROLL}comfort your weariness[...]{WAITKEY}{SCROLL}Come back here any time.{END}",
+      "tr": "Büyücü, Kral'ı kandırdı ve{L2}şimdi Karanlık Dünya'ya giden{L3}yolu açmaya çalışıyor.{WAITKEY}{SCROLL}Görevini tamamlamak için{SCROLL}dağın zirvesindeki kulede{SCROLL}bulunan Ay İncisi'ne ihtiyacın{WAITKEY}{SCROLL}olacak. Senin için şu an{SCROLL}yapabileceğim tek şey,{SCROLL}yorgunluğunu dindirmek[...]{WAITKEY}{SCROLL}İstediğin zaman buraya gel.{END}"
+    },
+    {
+      "id": 159,
+      "hexId": "0x09F",
+      "en": "{L1}The Moon Pearl will protect its{L2}bearer from the magical air of{L3}the Golden Land, so you can{WAITKEY}{SCROLL}keep your human shape there.{SCROLL}All I can do for you now is{SCROLL}comfort your weariness[...] {WAITKEY}{SCROLL}Come back here any time.{END}",
+      "tr": "{L1}Ay İncisi, sahibini Altın{L2}Diyar'ın büyülü havasından{L3}korur. Böylece orada insan{WAITKEY}{SCROLL}biçimini koruyabilirsin.{SCROLL}Şimdi yapabileceğim tek şey,{SCROLL}yorgunluğunu dindirmek[...]{WAITKEY}{SCROLL}İstediğin zaman buraya gel.{END}"
+    },
+    {
+      "id": 160,
+      "hexId": "0x0A0",
+      "en": "{NAME}, I think the wizard{L2}connected the two worlds{L3}somewhere around the castle.{WAITKEY}{SCROLL}All I can do for you now is to{SCROLL}comfort your weariness[...]{SCROLL}Come back here any time.{END}",
+      "tr": "{NAME}, sanırım büyücü{L2}iki dünyayı kale civarında{L3}bir yerden birbirine bağladı.{WAITKEY}{SCROLL}Şimdi yapabileceğim tek şey,{SCROLL}yorgunluğunu dindirmek[...]{SCROLL}İstediğin zaman buraya gel.{END}"
+    },
+    {
+      "id": 161,
+      "hexId": "0x0A1",
+      "en": "[...]mumble mumble[...]  My son{L2}really liked to play the flute,{L3}but he went to look for the{WAITKEY}{SCROLL}Golden Power and has not{SCROLL}returned[...] [...] [...]{SCROLL}I wonder where he is and what{WAITKEY}{SCROLL}he is doing now?[...]{SCROLL}[...]  Zzzzzz  Zzzzzz{END}",
+      "tr": "[...]mırıl mırıl[...] Oğlum Flüt{L2}çalmayı çok severdi ama{L3}Altın Güç'ü aramaya gitti ve{WAITKEY}{SCROLL}bir daha dönmedi[...] [...] [...]{SCROLL}Acaba şimdi nerede ve ne{SCROLL}yapıyor?[...]{WAITKEY}{SCROLL}[...]  Zzzzzz  Zzzzzz{END}"
+    },
+    {
+      "id": 162,
+      "hexId": "0x0A2",
+      "en": "[...]mumble mumble[...]  Oh?  This{L2}is my son's flute[...]!{L3}Did you meet my son?{WAITKEY}{SCROLL}Where is he?  Is he all right?{SCROLL}[...] [...] [...] [...]{SCROLL}{WAITKEY}{SCROLL}Oh, I see[...]  Well, I can tell{SCROLL}what you want to say by the{SCROLL}look in your eyes[...]{END}",
+      "tr": "[...]mırıl mırıl[...] Aa? Bu{L2}oğlumun Flütü[...]!{L3}Oğlumla karşılaştın mı?{WAITKEY}{SCROLL}Nerede? İyi mi?{SCROLL}[...] [...] [...] [...]{SCROLL}{WAITKEY}{SCROLL}Ah, anlıyorum[...] Ne demek{SCROLL}istediğini gözlerindeki{SCROLL}bakıştan anlayabiliyorum[...]{END}"
+    },
+    {
+      "id": 163,
+      "hexId": "0x0A3",
+      "en": "Would you keep the flute?{L2}And will you play its sweet{L3}melody for the bird in the{WAITKEY}{SCROLL}village square?{SCROLL}I beg of you, please!{SCROLL}My son would probably want it{WAITKEY}{SCROLL}this way[...]{SCROLL}[...]But still, I wish I could{SCROLL}see him once more[...]{END}",
+      "tr": "Flütü saklar mısın?{L2}Ve tatlı ezgisini köy{L3}meydanındaki kuş için{WAITKEY}{SCROLL}çalar mısın?{SCROLL}Sana yalvarıyorum, lütfen!{SCROLL}Oğlum da muhtemelen böyle{WAITKEY}{SCROLL}olmasını isterdi[...]{SCROLL}[...]Yine de onu bir kez daha{SCROLL}görebilmeyi çok isterdim[...]{END}"
+    },
+    {
+      "id": 164,
+      "hexId": "0x0A4",
+      "en": "Zzzzzzz  Zzzzzzzz{L2}[...]  [...]  [...]{L3}Snore  Zzzzzz  Zzzzzz{END}",
+      "tr": "Zzzzzzz  Zzzzzzzz{L2}[...]  [...]  [...]{L3}Horrrr  Zzzzzz  Zzzzzz{END}"
+    },
+    {
+      "id": 165,
+      "hexId": "0x0A5",
+      "en": "Oh, {NAME}.  The rumors say{L2}you kidnapped the Princess,{L3}but I still trust you.{END}",
+      "tr": "Ah, {NAME}. Söylentilere{L2}göre Prenses'i sen kaçırmışsın{L3}ama ben sana hala güveniyorum.{END}"
+    },
+    {
+      "id": 166,
+      "hexId": "0x0A6",
+      "en": "I can't believe you caught me!{L2}With your speed it must have{L3}been easy to kidnap Zelda[...]{WAITKEY}{SCROLL}You don't look like such a bad{SCROLL}guy, though[...]{SCROLL}Anyway, because you have{WAITKEY}{SCROLL}such quick feet, it might be a{SCROLL}good idea to run and bash into{SCROLL}many things[...]{WAITKEY}{SCROLL}For example, the trees in this{SCROLL}village have many useful things{SCROLL}hanging in their branches[...]{WAITKEY}{SCROLL}Well, just try it, OK?!{END}",
+      "tr": "Beni yakaladığına inanamıyorum!{L2}Bu hızla Zelda'yı kaçırmak{L3}senin için kolay olmuştur[...]{WAITKEY}{SCROLL}Yine de pek kötü birine{SCROLL}benzemiyorsun[...]{SCROLL}Her neyse, madem ayakların{WAITKEY}{SCROLL}bu kadar hızlı, koşup bir{SCROLL}şeylere çarpmak iyi fikir{SCROLL}olabilir[...]{WAITKEY}{SCROLL}Mesela bu köydeki ağaçların{SCROLL}dallarında bir sürü yararlı{SCROLL}şey asılı duruyor[...]{WAITKEY}{SCROLL}Hadi bir dene, tamam mı?!{END}"
+    },
+    {
+      "id": 167,
+      "hexId": "0x0A7",
+      "en": "If you have enough time to{L2}read this sign, you should go{L3}to the goal immediately!{END}",
+      "tr": "Bu tabelayı okuyacak vaktin{L2}varsa, hemen hedefe doğru{L3}koşmalısın!{END}"
+    },
+    {
+      "id": 168,
+      "hexId": "0x0A8",
+      "en": "I'll give a piece of Heart to{L2}the person who wears the Cape.{END}",
+      "tr": "Pelerini giyene bir Kalp{L2}Parçası vereceğim.{END}"
+    },
+    {
+      "id": 169,
+      "hexId": "0x0A9",
+      "en": "Curses to anyone who throws{L2}something into my circle of{L3}stones.{END}",
+      "tr": "Taş çemberimin içine bir şey{L2}atan herkese lanet olsun.{END}"
+    },
+    {
+      "id": 170,
+      "hexId": "0x0AA",
+      "en": "This way [UP] Skeleton Forest{L3}This way [DOWN] Village Of Outcasts{END}",
+      "tr": "Bu yön [UP] İskelet Ormanı{L3}Bu yön [DOWN] Sürgünler Köyü{END}"
+    },
+    {
+      "id": 171,
+      "hexId": "0x0AB",
+      "en": "{L2}This way [RIGHT] Cave{END}",
+      "tr": "{L2}Bu yön [RIGHT] Mağara{END}"
+    },
+    {
+      "id": 172,
+      "hexId": "0x0AC",
+      "en": "{L2}This way [RIGHT] Palace Of Darkness{END}",
+      "tr": "{L2}Bu yön [RIGHT] Karanlık Saray{END}"
+    },
+    {
+      "id": 173,
+      "hexId": "0x0AD",
+      "en": "{L2}This way [LEFT] Bomb Shop{END}",
+      "tr": "{L2}Bu yön [LEFT] Bomba Dükkanı{END}"
+    },
+    {
+      "id": 174,
+      "hexId": "0x0AE",
+      "en": "[LEFT]  Swamp Of Evil{L2}         No Entrance{L3}         No Escape{END}",
+      "tr": "[LEFT]  Kötülük Bataklığı{L2}         Giriş Yok{L3}         Çıkış Yok{END}"
+    },
+    {
+      "id": 175,
+      "hexId": "0x0AF",
+      "en": "This is the Village Of Outcasts.{L2}People without Rupees are not{L3}welcome here.{END}",
+      "tr": "Burası Sürgünler Köyü.{L2}Rupisi olmayanlar burada{L3}istenmez.{END}"
+    },
+    {
+      "id": 176,
+      "hexId": "0x0B0",
+      "en": "The Waterfall Of Wishing is just{L2}around the corner.{END}",
+      "tr": "Dilek Şelalesi hemen{L2}köşeyi dönünce.{END}"
+    },
+    {
+      "id": 177,
+      "hexId": "0x0B1",
+      "en": "This way [RIGHT][UP]{L2}Lake Of Ill Omen{END}",
+      "tr": "Bu yön [RIGHT][UP]{L2}Uğursuz Göl{END}"
+    },
+    {
+      "id": 178,
+      "hexId": "0x0B2",
+      "en": "After Agahnim took over,{L2}everyone began to act{L3}strangely.{WAITKEY}{SCROLL}I suppose it's only{SCROLL}a matter of time before{SCROLL}I'm affected, too.{END}",
+      "tr": "Agahnim yönetimi ele alınca{L2}herkes tuhaf davranmaya{L3}başladı.{WAITKEY}{SCROLL}Sanırım benim de etkilenmem{SCROLL}an meselesi.{END}"
+    },
+    {
+      "id": 179,
+      "hexId": "0x0B3",
+      "en": "Hey hey!  You're not allowed in{L2}the castle, son!{L3}Go home and get some sleep!{END}",
+      "tr": "Hey hey! Kaleye girmen{L2}yasak evlat!{L3}Evine dön de biraz uyu!{END}"
+    },
+    {
+      "id": 180,
+      "hexId": "0x0B4",
+      "en": "{WINDOW:02}{NAME}, it is I, Sahasrahla.  I{L2}can talk to you telepathically{L3}when you touch these tiles.{WAITKEY}{SCROLL}Here is a hint.  You can use the{SCROLL}treasure hidden in this palace{SCROLL}to defeat armored foes.{END}",
+      "tr": "{WINDOW:02}{NAME}, ben Sahasrahla.{L2}Bu taşlara dokunduğunda{L3}seninle telepati kurabilirim.{WAITKEY}{SCROLL}İşte bir ipucu. Bu sarayda{SCROLL}gizli hazineyi, zırhlı{SCROLL}düşmanları yenmek için kullan.{END}"
+    },
+    {
+      "id": 181,
+      "hexId": "0x0B5",
+      "en": "{WINDOW:02}{NAME}, it is I, Sahasrahla the{L2}elder.  An orb known as the{L3}Moon Pearl is in this tower.{WAITKEY}{SCROLL}Whoever holds the Moon Pearl is{SCROLL}protected so that his form will{SCROLL}not change in the Dark World.{WAITKEY}{SCROLL}You must find it and escape{SCROLL}from the tower!{SCROLL}Don't forget the Moon Pearl[...]{END}",
+      "tr": "{WINDOW:02}{NAME}, ben bilge Sahasrahla.{L2}Ay İncisi denen küre bu{L3}kulenin içinde.{WAITKEY}{SCROLL}Ay İncisi'ni taşıyan kişi,{SCROLL}Karanlık Dünya'da biçiminin{SCROLL}değişmesinden korunur.{WAITKEY}{SCROLL}Onu bulup kuleden kaçmalısın!{SCROLL}Ay İncisi'ni sakın unutma[...]{END}"
+    },
+    {
+      "id": 182,
+      "hexId": "0x0B6",
+      "en": "[HYL1][HYL2][HYL1][HYL3][HYL1][HYL2][HYL1][HYL3][HYL1][HYL2][HYL2][HYL2][HYL2][HYL1][HYL3][HYL1][HYL2][HYL1][HYL3]{L2}[HYL1][HYL3][HYL1][HYL1][HYL2][HYL1][HYL3][HYL1][HYL2][HYL1][HYL3]{L3}[HYL1][HYL2][HYL1][HYL3][HYL1][HYL1][HYL2][HYL1][HYL3][HYL3][HYL2][HYL1][HYL1][HYL3]{END}",
+      "tr": "[HYL1][HYL2][HYL1][HYL3][HYL1][HYL2][HYL1][HYL3][HYL1][HYL2][HYL2][HYL2][HYL2][HYL1][HYL3][HYL1][HYL2][HYL1][HYL3]{L2}[HYL1][HYL3][HYL1][HYL1][HYL2][HYL1][HYL3][HYL1][HYL2][HYL1][HYL3]{L3}[HYL1][HYL2][HYL1][HYL3][HYL1][HYL1][HYL2][HYL1][HYL3][HYL3][HYL2][HYL1][HYL1][HYL3]{END}"
+    },
+    {
+      "id": 183,
+      "hexId": "0x0B7",
+      "en": "The Hero's triumph on{L2}Cataclysm's Eve{L3}Wins three symbols of virtue.{WAITKEY}{SCROLL}The Master Sword he will then{SCROLL}retrieve,{SCROLL}Keeping the Knight's line true.{END}",
+      "tr": "Felaket Arifesinde{L2}Kahramanın zaferi,{L3}Üç erdem nişanını getirir.{WAITKEY}{SCROLL}Usta Kılıç'ı kavrar eli,{SCROLL}Şövalye soyunu{SCROLL}sadakatle sürdürür.{END}"
+    },
+    {
+      "id": 184,
+      "hexId": "0x0B8",
+      "en": "{WINDOW:02}{NAME}, it is I, Sahasrahla.{L2}You must somehow make your{L3}way to the top of Spectacle{WAITKEY}{SCROLL}Rock.  From there you can{SCROLL}reach the Tower of Hera on{SCROLL}top of Death Mountain.{END}",
+      "tr": "{WINDOW:02}{NAME}, ben Sahasrahla.{L2}Bir yolunu bulup Gözlük{L3}Kayası'nın tepesine çık.{WAITKEY}{SCROLL}Oradan Ölüm Dağı'nın{SCROLL}zirvesindeki Hera Kulesi'ne{SCROLL}ulaşabilirsin.{END}"
+    },
+    {
+      "id": 185,
+      "hexId": "0x0B9",
+      "en": "{WINDOW:02}{NAME}, it is I, Sahasrahla.{L2}Objects exist simultaneously in{L3}both worlds with similar shapes.{WAITKEY}{SCROLL}If the form of a thing changes,{SCROLL}it will affect the shape of its{SCROLL}twin in the other world.{END}",
+      "tr": "{WINDOW:02}{NAME}, ben Sahasrahla.{L2}Nesneler her iki dünyada da{L3}benzer şekillerde var olur.{WAITKEY}{SCROLL}Bir şeyin biçimi değişirse,{SCROLL}öteki dünyadaki ikizinin{SCROLL}şekli de bundan etkilenir.{END}"
+    },
+    {
+      "id": 186,
+      "hexId": "0x0BA",
+      "en": "{WINDOW:02}{NAME}[...]  It's me, Zelda[...]{L2}Don't be deceived by the magic{L3}of Blind the Thief!  Be careful!{END}",
+      "tr": "{WINDOW:02}{NAME}[...] Benim, Zelda[...]{L2}Hırsız Blind'ın büyüsüne{L3}sakın kanma! Dikkatli ol!{END}"
+    },
+    {
+      "id": 187,
+      "hexId": "0x0BB",
+      "en": "{WINDOW:02}{NAME},  it is I, Sahasrahla{L2}the elder!  You must set fire{L3}to four torches to open{WAITKEY}{SCROLL}the way forward.{END}",
+      "tr": "{WINDOW:02}{NAME}, ben ihtiyar{L2}Sahasrahla! İleri giden yolu{L3}açmak için dört meşaleyi{WAITKEY}{SCROLL}yakmalısın.{END}"
+    },
+    {
+      "id": 188,
+      "hexId": "0x0BC",
+      "en": "[HYL1][HYL3][HYL1][HYL2][HYL1][HYL3][HYL1][HYL2][HYL1][HYL2][HYL1]{L2}[HYL1][HYL2][HYL1][HYL3][HYL1][HYL3][HYL1][HYL2][HYL1][HYL3]{L3}[HYL1][HYL2][HYL1][HYL3][HYL1][HYL3][HYL1][HYL2][HYL1][HYL3][HYL1]{END}",
+      "tr": "[HYL1][HYL3][HYL1][HYL2][HYL1][HYL3][HYL1][HYL2][HYL1][HYL2][HYL1]{L2}[HYL1][HYL2][HYL1][HYL3][HYL1][HYL3][HYL1][HYL2][HYL1][HYL3]{L3}[HYL1][HYL2][HYL1][HYL3][HYL1][HYL3][HYL1][HYL2][HYL1][HYL3][HYL1]{END}"
+    },
+    {
+      "id": 189,
+      "hexId": "0x0BD",
+      "en": "To open the way to go forward,{L2}Make your wish here{L3}And it will be granted.{END}",
+      "tr": "İleri giden yolu açmak için,{L2}Dileğini burada dile{L3}Ve dileğin kabul olsun.{END}"
+    },
+    {
+      "id": 190,
+      "hexId": "0x0BE",
+      "en": "{WINDOW:02}When Ganon is stunned, give{L2}him his last moment with a{L3}Silver Arrow!{WAITKEY}{SCROLL}Do you understand, {NAME}?{END}",
+      "tr": "{WINDOW:02}Ganon sersemlediğinde,{L2}işini bir Gümüş Ok ile{L3}bitir!{WAITKEY}{SCROLL}Anladın mı, {NAME}?{END}"
+    },
+    {
+      "id": 191,
+      "hexId": "0x0BF",
+      "en": "{WINDOW:02}{NAME}, can you hear me?{L2}It's me, Zelda.  I am locked in{L3}Turtle Rock on top of Death{WAITKEY}{SCROLL}Mountain.  I know you are doing{SCROLL}your best, but please hurry[...]{END}",
+      "tr": "{WINDOW:02}{NAME}, beni duyuyor musun?{L2}Benim, Zelda. Ölüm Dağı'nın{L3}tepesindeki Kaplumbağa{WAITKEY}{SCROLL}Kayası'nda tutsağım.{SCROLL}Elinden geleni yaptığını{SCROLL}biliyorum ama acele et[...]{END}"
+    },
+    {
+      "id": 192,
+      "hexId": "0x0C0",
+      "en": "{WINDOW:02}{NAME}, it is I, Sahasrahla.{L2}You must never fail to find all{L3}the treasures in each dungeon.{END}",
+      "tr": "{WINDOW:02}{NAME}, ben Sahasrahla.{L2}Her zindandaki tüm hazineleri{L3}bulmayı asla ihmal etme.{END}"
+    },
+    {
+      "id": 193,
+      "hexId": "0x0C1",
+      "en": "{WINDOW:02}Listen well, {NAME}.{L2}Even with the Master Sword,{L3}you cannot inflict physical{WAITKEY}{SCROLL}harm on the wizard.{SCROLL}You must find a way to return{SCROLL}his own evil magic power to him.{END}",
+      "tr": "{WINDOW:02}İyi dinle, {NAME}.{L2}Usta Kılıç ile bile büyücüye{L3}fiziksel zarar veremezsin.{WAITKEY}{SCROLL}Kendi kötü büyü gücünü ona{SCROLL}geri döndürmenin bir yolunu{SCROLL}bulmalısın.{END}"
+    },
+    {
+      "id": 194,
+      "hexId": "0x0C2",
+      "en": "{WINDOW:02}{NAME}, do not use all your{L2}magic power if you do not{L3}possess the Medicine Of Magic.{WAITKEY}{SCROLL}Now, get ready to go into the{SCROLL}depths of this dungeon.{END}",
+      "tr": "{WINDOW:02}{NAME}, yanında Büyü İksiri{L2}yoksa tüm büyü gücünü{L3}harcama.{WAITKEY}{SCROLL}Şimdi bu zindanın{SCROLL}derinliklerine inmeye{SCROLL}hazırlan.{END}"
+    },
+    {
+      "id": 195,
+      "hexId": "0x0C3",
+      "en": "{WINDOW:02}{NAME}, do you possess the{L2}Medicine of Magic?  If not, I{L3}recommend against going any{WAITKEY}{SCROLL}further.{END}",
+      "tr": "{WINDOW:02}{NAME}, yanında Büyü İksiri{L2}var mı? Yoksa daha ileri{L3}gitmeni tavsiye etmem.{END}"
+    },
+    {
+      "id": 196,
+      "hexId": "0x0C4",
+      "en": "{WINDOW:02}{NAME}, the magic flames will{L2}protect you inside this icy{L3}dungeon.{END}",
+      "tr": "{WINDOW:02}{NAME}, büyülü alevler bu{L2}buzlu zindanda seni{L3}koruyacaktır.{END}"
+    },
+    {
+      "id": 197,
+      "hexId": "0x0C5",
+      "en": "{WINDOW:02}You cannot destroy the{L2}Skeleton Knight with the sword{L3}alone.  When he collapses, he is{WAITKEY}{SCROLL}vulnerable to another weapon.{END}",
+      "tr": "{WINDOW:02}İskelet Şövalye'yi sadece{L2}kılıçla yok edemezsin.{L3}Yere yığıldığında başka bir{WAITKEY}{SCROLL}silaha karşı savunmasız kalır.{END}"
+    },
+    {
+      "id": 198,
+      "hexId": "0x0C6",
+      "en": "{WINDOW:02}{NAME}, it is I, Sahasrahla the{L2}elder.  I have some advice[...]{L3}In the dungeons, you can gaze{WAITKEY}{SCROLL}into the Magic Mirror to return{SCROLL}to the entrance at any time.{SCROLL}Do not forget this!{END}",
+      "tr": "{WINDOW:02}{NAME}, ben ihtiyar{L2}Sahasrahla. Sana bir öğüdüm{L3}var[...] Zindanlarda Büyü{WAITKEY}{SCROLL}Aynası'na bakarak istediğin{SCROLL}zaman girişe dönebilirsin.{SCROLL}Bunu sakın unutma!{END}"
+    },
+    {
+      "id": 199,
+      "hexId": "0x0C7",
+      "en": "My name is Chris Houlihan.{L2}This is my top secret room.{L3}Keep it between us, OK?{END}",
+      "tr": "Benim adım Chris Houlihan.{L2}Burası benim çok gizli odam.{L3}Aramızda kalsın, tamam mı?{END}"
+    },
+    {
+      "id": 200,
+      "hexId": "0x0C8",
+      "en": "You caught a bee!{WAITKEY}{L2}What will you do?{L3}    > Keep it in a bottle{SCROLL}       Set it free{CHOOSE}{END}",
+      "tr": "Bir arı yakaladın!{WAITKEY}{L2}Ne yapacaksın?{L3}    > Şişeye koy{SCROLL}       Serbest bırak{CHOOSE}{END}"
+    },
+    {
+      "id": 201,
+      "hexId": "0x0C9",
+      "en": "You caught a faerie!{WAITKEY}{L2}What will you do?{L3}    > Keep it in a bottle{SCROLL}       Set it free{CHOOSE}{END}",
+      "tr": "Bir peri yakaladın!{WAITKEY}{L2}Ne yapacaksın?{L3}    > Şişeye koy{SCROLL}       Serbest bırak{CHOOSE}{END}"
+    },
+    {
+      "id": 202,
+      "hexId": "0x0CA",
+      "en": "You don't have any empty{L2}bottles.  You have no choice[...]{L3}Just set it free.{END}",
+      "tr": "Hiç boş şişen yok.{L2}Başka çaren yok[...]{L3}Serbest bırak gitsin.{END}"
+    },
+    {
+      "id": 203,
+      "hexId": "0x0CB",
+      "en": "This try your time was{L2}{NUMBER:03}{NUMBER:02} minutes {NUMBER:01}{NUMBER:00} seconds.{END}",
+      "tr": "Bu denemedeki süren{L2}{NUMBER:03}{NUMBER:02} dakika {NUMBER:01}{NUMBER:00} saniye.{END}"
+    },
+    {
+      "id": 204,
+      "hexId": "0x0CC",
+      "en": "If you can reach the goal{L2}within 15 seconds, we will give{L3}you something good.{WAITKEY}{SCROLL}Ready, Set[...] [...]  GO!{END}",
+      "tr": "Hedefe 15 saniye içinde{L2}ulaşabilirsen, sana güzel{L3}bir şey vereceğiz.{WAITKEY}{SCROLL}Hazır, Dikkat[...] [...] BAŞLA!{END}"
+    },
+    {
+      "id": 205,
+      "hexId": "0x0CD",
+      "en": "You qualified!{L2}Congratulations!{L3}I present you with a piece of{WAITKEY}{SCROLL}Heart!{END}",
+      "tr": "Başardın!{L2}Tebrikler!{L3}Sana bir Kalp Parçası{WAITKEY}{SCROLL}hediye ediyorum!{END}"
+    },
+    {
+      "id": 206,
+      "hexId": "0x0CE",
+      "en": "You're not qualified.{L2}Too bad!{L3}Why don't you try again?{END}",
+      "tr": "Süreyi tutturamadın.{L2}Ne yazık!{L3}Tekrar denemek ister misin?{END}"
+    },
+    {
+      "id": 207,
+      "hexId": "0x0CF",
+      "en": "I don't have anything more to{L2}give you.{L3}I'm sorry!{END}",
+      "tr": "Sana verecek başka bir şeyim{L2}kalmadı.{L3}Üzgünüm!{END}"
+    },
+    {
+      "id": 208,
+      "hexId": "0x0D0",
+      "en": "You have to enter the maze{L2}from the proper entrance or I{L3}can't clock your time[...]{END}",
+      "tr": "Labirente doğru girişten{L2}girmezsen süreni{L3}ölçemem[...]{END}"
+    },
+    {
+      "id": 209,
+      "hexId": "0x0D1",
+      "en": "You, sir!  Have you been going{L2}through life without one of my{L3}hold-anything bottles?{WAITKEY}{SCROLL}Well step right up and make{SCROLL}your life complete!  I've got{SCROLL}one on sale now for the low,{WAITKEY}{SCROLL}low price of 100 Rupees!{WAITKEY}{SCROLL}What do you say?  Interested?{SCROLL}    > I'll take one{SCROLL}       Don't need it{CHOOSE}{END}",
+      "tr": "Hey, beyefendi! Hayatını{L2}her şeyi alan şişelerimden{L3}biri olmadan mı geçiriyorsun?{WAITKEY}{SCROLL}Yaklaş da hayatını tamamla!{SCROLL}Şimdi büyük indirimde,{SCROLL}inanılmaz düşük bir fiyatla,{WAITKEY}{SCROLL}sadece 100 Rupi!{WAITKEY}{SCROLL}Ne dersin? İlgilenir misin?{SCROLL}    > Bir tane alayım{SCROLL}       Gerek yok{CHOOSE}{END}"
+    },
+    {
+      "id": 210,
+      "hexId": "0x0D2",
+      "en": "Good buy!  Thanks a lot!{L2}Now, hold it above your head{L3}for the whole world to see, OK?{WAITKEY}{SCROLL}It's good for business!{END}",
+      "tr": "Harika seçim! Çok teşekkürler!{L2}Şimdi herkesin görmesi için{L3}başının üstüne kaldır, olur mu?{WAITKEY}{SCROLL}İşler açılsın!{END}"
+    },
+    {
+      "id": 211,
+      "hexId": "0x0D3",
+      "en": "So you're broke, eh?  Too bad[...]{L2}Come back after you earn more{L3}Rupees.  It might still be here.{END}",
+      "tr": "Demek beş parasızsın, ha?{L2}Yazık[...] Daha çok Rupi{L3}kazanınca gel. Belki kalır.{END}"
+    },
+    {
+      "id": 212,
+      "hexId": "0x0D4",
+      "en": "I'm all sold out of bottles.{L2}Come back later, OK? {L3} [...] [...] [...]{END}",
+      "tr": "Bütün şişelerim tükendi.{L2}Sonra tekrar gel, tamam mı?{L3}[...] [...] [...]{END}"
+    },
+    {
+      "id": 213,
+      "hexId": "0x0D5",
+      "en": "Wow!  I've never seen such a{L2}rare bug!  I'll buy it for{L3}100 Rupees, OK?  Done!{END}",
+      "tr": "Vay canına! Bu kadar nadir{L2}bir böcek hiç görmemiştim!{L3}100 Rupi'ye alırım, anlaştık!{END}"
+    },
+    {
+      "id": 214,
+      "hexId": "0x0D6",
+      "en": "Hey!  They say eating fish{L2}makes you smart.  You have to{L3}give me this fish for this{WAITKEY}{SCROLL}stuff, OK?  Done!{END}",
+      "tr": "Hey! Balık yemek insanı zeki{L2}yaparmış. Bu balığı bana{L3}bunlar karşılığında ver,{WAITKEY}{SCROLL}tamam mı? Anlaştık!{END}"
+    },
+    {
+      "id": 215,
+      "hexId": "0x0D7",
+      "en": "Yo!  {NAME}! You seem to be in{L2}a heap of trouble, but this is{L3}all I can give you.{END}",
+      "tr": "Selam {NAME}! Başın epey{L2}dertte gibi görünüyor, ama{L3}sana ancak bunu verebilirim.{END}"
+    },
+    {
+      "id": 216,
+      "hexId": "0x0D8",
+      "en": "Hey you!{L2}Welcome!{L3}{WAITKEY}{SCROLL}Ask us to do anything!{SCROLL}    > Temper my sword{SCROLL}       I just dropped by{CHOOSE}{END}",
+      "tr": "Hey sen!{L2}Hoş geldin!{L3}{WAITKEY}{SCROLL}Bizden ne istersen iste!{SCROLL}    > Kılıcımı dövdür{SCROLL}       Sadece uğradım{CHOOSE}{END}"
+    },
+    {
+      "id": 217,
+      "hexId": "0x0D9",
+      "en": "I'll give you a big discount!{L2}    >Sword Tempered[...] 10 Rupees{L3}      Wait a minute{CHOOSE}{END}",
+      "tr": "Sana büyük indirim yapacağım!{L2}    >Kılıç Dövme[...] 10 Rupi{L3}      Bir dakika bekle{CHOOSE}{END}"
+    },
+    {
+      "id": 218,
+      "hexId": "0x0DA",
+      "en": "Tempered, eh?  Are you sure?{L2}    > Yes{L3}       I changed my mind{CHOOSE}{END}",
+      "tr": "Dövülsün, ha? Emin misin?{L2}    > Evet{L3}       Vazgeçtim{CHOOSE}{END}"
+    },
+    {
+      "id": 219,
+      "hexId": "0x0DB",
+      "en": "Well, we can't make it any{L2}stronger than that[...] Sorry!{END}",
+      "tr": "Şey, onu bundan daha güçlü{L2}yapamayız[...] Üzgünüm!{END}"
+    },
+    {
+      "id": 220,
+      "hexId": "0x0DC",
+      "en": "Drop by again anytime you{L2}want to.  Hi ho!  Hi ho!{L3}We're off to work!{END}",
+      "tr": "İstediğin zaman yine uğra.{L2}Hey ho! Hey ho!{L3}İşe gitme zamanı!{END}"
+    },
+    {
+      "id": 221,
+      "hexId": "0x0DD",
+      "en": "All right, no problem.{L2}We'll have to keep your sword{L3}for a while.{END}",
+      "tr": "Tamam, sorun değil.{L2}Kılıcını bir süre bizde{L3}tutmamız gerekecek.{END}"
+    },
+    {
+      "id": 222,
+      "hexId": "0x0DE",
+      "en": "Your sword is tempered-up!{L2}Now hold it!{END}",
+      "tr": "Kılıcın dövülüp güçlendi!{L2}Hadi, tut bakalım!{END}"
+    },
+    {
+      "id": 223,
+      "hexId": "0x0DF",
+      "en": "If my lost partner returns,{L2}we can temper your sword,{L3}but now, I can't do{WAITKEY}{SCROLL}anything for you.{END}",
+      "tr": "Kayıp ortağım geri dönerse{L2}kılıcını dövebiliriz, ama{L3}şimdilik senin için hiçbir{WAITKEY}{SCROLL}şey yapamam.{END}"
+    },
+    {
+      "id": 224,
+      "hexId": "0x0E0",
+      "en": "Oh!  Happy days are here again!{L2}You found my partner!{L3}[...]  We are very happy now[...]{WAITKEY}{SCROLL}Drop by here again!{SCROLL}At that time, we will temper{SCROLL}your sword perfectly!{END}",
+      "tr": "Oh! Mutlu günler geri döndü!{L2}Ortağımı buldun!{L3}[...] Şimdi çok mutluyuz[...]{WAITKEY}{SCROLL}Buraya tekrar uğra!{SCROLL}O zaman kılıcını kusursuzca{SCROLL}dövüp güçlendireceğiz!{END}"
+    },
+    {
+      "id": 225,
+      "hexId": "0x0E1",
+      "en": "Ribbit ribbit[...]  Your body did{L2}not change!  You are not just{L3}an ordinary guy, are you?{WAITKEY}{SCROLL}I used to live in Kakariko Town.{SCROLL}I wonder what my partner is{SCROLL}doing there without me[...]{WAITKEY}{SCROLL}Ribbit!  I have a request of{SCROLL}you.{SCROLL}Please take me to my partner!{WAITKEY}{SCROLL}Please!  Ribbit!  Please!{END}",
+      "tr": "Vrak vrak[...] Senin bedenin{L2}değişmemiş! Sıradan biri{L3}değilsin, değil mi?{WAITKEY}{SCROLL}Eskiden Kakariko'da yaşardım.{SCROLL}Ortağım orada bensiz ne{SCROLL}yapıyordur acaba[...]{WAITKEY}{SCROLL}Vrak! Senden bir ricam var.{SCROLL}Lütfen beni ortağımın yanına{SCROLL}götür!{WAITKEY}{SCROLL}Lütfen! Vrak! Lütfen!{END}"
+    },
+    {
+      "id": 226,
+      "hexId": "0x0E2",
+      "en": "I'm sorry, we're not done yet.{L2}Come back after a while.{END}",
+      "tr": "Üzgünüm, işimiz henüz bitmedi.{L2}Biraz sonra tekrar gel.{END}"
+    },
+    {
+      "id": 227,
+      "hexId": "0x0E3",
+      "en": "Thank you!{L2}{L3}Thank you!{END}",
+      "tr": "Teşekkürler!{L2}{L3}Teşekkürler!{END}"
+    },
+    {
+      "id": 228,
+      "hexId": "0x0E4",
+      "en": "Hey hey, amateurs shouldn't{L2}try to do this.  You're just{L3}getting in the way!{END}",
+      "tr": "Hey hey, acemiler buna{L2}kalkışmamalı. Sadece ayak{L3}bağı oluyorsun!{END}"
+    },
+    {
+      "id": 229,
+      "hexId": "0x0E5",
+      "en": "After wandering into this world{L2}I turned into this shape.{L3}[...]  [...]  [...]{WAITKEY}{SCROLL}I enjoyed playing the flute in{SCROLL}the original world[...]{SCROLL}[...]  [...]  [...]{WAITKEY}{SCROLL}There was a small grove where{SCROLL}many animals gathered.  I want{SCROLL}to see that place again[...]{WAITKEY}{SCROLL}I buried my flute there with{SCROLL}some flower seeds.{SCROLL}{WAITKEY}{SCROLL}Will you try to find it for me?{SCROLL}    > Yes{SCROLL}       No way{CHOOSE}{END}",
+      "tr": "Bu dünyaya düşüp kaybolunca{L2}bu hale dönüştüm.{L3}[...] [...] [...]{WAITKEY}{SCROLL}Eski dünyada flüt çalmayı{SCROLL}çok severdim[...]{SCROLL}[...] [...] [...]{WAITKEY}{SCROLL}Birçok hayvanın toplandığı{SCROLL}küçük bir koru vardı. Orayı{SCROLL}tekrar görmek istiyorum[...]{WAITKEY}{SCROLL}Flütümü oraya çiçek{SCROLL}tohumlarıyla birlikte gömdüm.{SCROLL}{WAITKEY}{SCROLL}Onu benim için arar mısın?{SCROLL}    > Evet{SCROLL}       Asla{CHOOSE}{END}"
+    },
+    {
+      "id": 230,
+      "hexId": "0x0E6",
+      "en": "Then I will lend you my shovel.{L2}Good luck!{END}",
+      "tr": "O zaman küreğimi sana ödünç{L2}vereceğim. İyi şanslar!{END}"
+    },
+    {
+      "id": 231,
+      "hexId": "0x0E7",
+      "en": "[...]  [...]  [...]{L2}I see.  I won't ask you again[...]{L3}Good bye.{END}",
+      "tr": "[...] [...] [...]{L2}Anlıyorum. Bir daha sormam[...]{L3}Hoşça kal.{END}"
+    },
+    {
+      "id": 232,
+      "hexId": "0x0E8",
+      "en": "Did you find my flute?{L2}[...]  [...]  [...]{L3}Please keep looking for it[...]{END}",
+      "tr": "Flütümü bulabildin mi?{L2}[...] [...] [...]{L3}Lütfen aramaya devam et[...]{END}"
+    },
+    {
+      "id": 233,
+      "hexId": "0x0E9",
+      "en": "Thank you, {NAME}.  But it{L2}looks like I can't play my flute{L3}any more.  Please take it.{WAITKEY}{SCROLL}If by chance you go to the{SCROLL}village I lived in, please give{SCROLL}it to a tired old man you will{WAITKEY}{SCROLL}find there.{SCROLL}[...]  [...]  [...]{SCROLL}Well,  my mind is getting{WAITKEY}{SCROLL}hazy[...]{SCROLL}Please let me hear the sound of{SCROLL}the flute one last time[...]{END}",
+      "tr": "Teşekkürler, {NAME}. Ama{L2}görünüşe göre artık flütümü{L3}çalamayacağım. Lütfen onu al.{WAITKEY}{SCROLL}Eğer yolun yaşadığım köye{SCROLL}düşerse, lütfen onu orada{SCROLL}bulacağın yorgun yaşlı bir{WAITKEY}{SCROLL}adama ver.{SCROLL}[...] [...] [...]{SCROLL}Şey, zihnim bulanıklaşmaya{WAITKEY}{SCROLL}başladı[...]{SCROLL}Lütfen bana son bir kez{SCROLL}flütün sesini dinlet[...]{END}"
+    },
+    {
+      "id": 234,
+      "hexId": "0x0EA",
+      "en": "{POS:01}Hocus pocus!{L2}You will find the elder{L3}Sahasrahla[...]{END}",
+      "tr": "{POS:01}Hokus pokus!{L2}İhtiyar Sahasrahla'yı{L3}bulacaksın[...]{END}"
+    },
+    {
+      "id": 235,
+      "hexId": "0x0EB",
+      "en": "{POS:01}Abracadabra alakazam!{L2}You will open a desert lock with{L3}the Book of Mudora.{END}",
+      "tr": "{POS:01}Abrakadabra alakazam!{L2}Çöldeki kilidi Mudora Kitabı{L3}ile açacaksın.{END}"
+    },
+    {
+      "id": 236,
+      "hexId": "0x0EC",
+      "en": "{POS:01}Hocus pocus!{L2}You will find a member of the{L3}wise men's line in the desert.{END}",
+      "tr": "{POS:01}Hokus pokus!{L2}Çölde Bilgeler soyundan{L3}birini bulacaksın.{END}"
+    },
+    {
+      "id": 237,
+      "hexId": "0x0ED",
+      "en": "{POS:01}Abracadabra alakazam!{L2}You will find a mushroom lover{L3}at the Magic Shop[...]{END}",
+      "tr": "{POS:01}Abrakadabra alakazam!{L2}Büyü Dükkanı'nda bir mantar{L3}sevdalısı bulacaksın[...]{END}"
+    },
+    {
+      "id": 238,
+      "hexId": "0x0EE",
+      "en": "{POS:01}Hocus pocus!{L2}You will meet Zora living in a{L3}lake at the river's source[...]{END}",
+      "tr": "{POS:01}Hokus pokus!{L2}Nehrin kaynağındaki gölde{L3}yaşayan Zora ile tanışacaksın.{END}"
+    },
+    {
+      "id": 239,
+      "hexId": "0x0EF",
+      "en": "{POS:01}Abracadabra alakazam!{L2}The true Hero will find the{L3}Moon Pearl in the{WAITKEY}{SCROLL}mountain tower.{END}",
+      "tr": "{POS:01}Abrakadabra alakazam!{L2}Gerçek Kahraman, dağdaki{L3}kulede Ay İncisi'ni{WAITKEY}{SCROLL}bulacak.{END}"
+    },
+    {
+      "id": 240,
+      "hexId": "0x0F0",
+      "en": "{POS:01}Hocus pocus!{L2}Even the mighty Master Sword{L3}cannot harm the wizard's body.{END}",
+      "tr": "{POS:01}Hokus pokus!{L2}Kudretli Usta Kılıç bile{L3}büyücünün bedenine zarar{WAITKEY}{SCROLL}veremez.{END}"
+    },
+    {
+      "id": 241,
+      "hexId": "0x0F1",
+      "en": "{POS:01}Abracadabra alakazam!{L2}The true Hero will jump into the{L3}well near the smithy's shop.{END}",
+      "tr": "{POS:01}Abrakadabra alakazam!{L2}Gerçek Kahraman, demirci{L3}dükkanının yanındaki kuyuya{WAITKEY}{SCROLL}atlayacak.{END}"
+    },
+    {
+      "id": 242,
+      "hexId": "0x0F2",
+      "en": "{POS:01}Well, I have to say my condition{L2}isn't very good today.  But I{L3}want you to come back again[...]{END}",
+      "tr": "{POS:01}Şey, bugün pek formumda{L2}değilim doğrusu. Ama yine de{L3}tekrar gelmeni isterim[...]{END}"
+    },
+    {
+      "id": 243,
+      "hexId": "0x0F3",
+      "en": "{POS:01}Hmmm[...]  You look like you might{L2}have an interesting destiny[...]{L3}May I tell your fortune?{WAITKEY}{SCROLL}I'll make it cheap[...]{SCROLL}    > Ask him to tell it{SCROLL}       Not interested{CHOOSE}{END}",
+      "tr": "{POS:01}Hmmm[...] İlginç bir kaderin{L2}var gibi görünüyor[...]{L3}Falına bakabilir miyim?{WAITKEY}{SCROLL}Ucuza yaparım[...]{SCROLL}    > Falına baktır{SCROLL}       İlgilenmiyorum{CHOOSE}{END}"
+    },
+    {
+      "id": 244,
+      "hexId": "0x0F4",
+      "en": "{POS:01}Now I will take {NUMBER:00}{NUMBER:01} Rupees.{L2}I hope you will be healthy.{L3}Yeehah ha hah!{END}",
+      "tr": "{POS:01}Şimdi {NUMBER:00}{NUMBER:01} Rupi alacağım.{L2}Umarım sağlığın yerinde olur.{L3}Yihaha ha hah!{END}"
+    },
+    {
+      "id": 245,
+      "hexId": "0x0F5",
+      "en": "{POS:01}It is indeed a poor man who is{L2}not interested in his future[...]{L3}I'll be waiting for your return.{END}",
+      "tr": "{POS:01}Geleceğiyle ilgilenmeyen{L2}insan cidden zavallıdır[...]{L3}Dönüşünü bekliyor olacağım.{END}"
+    },
+    {
+      "id": 246,
+      "hexId": "0x0F6",
+      "en": "{POS:01}Hocus pocus!{L2}You will meet a strange man{L3}standing in the desert[...]{END}",
+      "tr": "{POS:01}Hokus pokus!{L2}Çölde duran tuhaf bir adamla{L3}tanışacaksın[...]{END}"
+    },
+    {
+      "id": 247,
+      "hexId": "0x0F7",
+      "en": "{POS:01}Abracadabra alakazam!{L2}The gossip shop in the Dark{L3}World has treasure for the{WAITKEY}{SCROLL}asking[...]{END}",
+      "tr": "{POS:01}Abrakadabra alakazam!{L2}Karanlık Dünya'daki dedikodu{L3}dükkanında isteyene hazine{WAITKEY}{SCROLL}var[...]{END}"
+    },
+    {
+      "id": 248,
+      "hexId": "0x0F8",
+      "en": "{POS:01}Hocus pocus!{L2}You will find the smith's{L3}partner in the{WAITKEY}{SCROLL}Village Of Outcasts.{END}",
+      "tr": "{POS:01}Hokus pokus!{L2}Demircinin ortağını{L3}Sürgünler Köyü'nde{WAITKEY}{SCROLL}bulacaksın.{END}"
+    },
+    {
+      "id": 249,
+      "hexId": "0x0F9",
+      "en": "{POS:01}Abracadabra alakazam!{L2}You will find a treasure resting{L3}in peace in the graveyard.{END}",
+      "tr": "{POS:01}Abrakadabra alakazam!{L2}Mezarlıkta huzur içinde yatan{L3}bir hazine bulacaksın.{END}"
+    },
+    {
+      "id": 250,
+      "hexId": "0x0FA",
+      "en": "{POS:01}Hocus pocus!{L2}You will buy a new kind of bomb{L3}in the Bomb Shop.{END}",
+      "tr": "{POS:01}Hokus pokus!{L2}Bomba Dükkanı'ndan yeni tür{L3}bir bomba alacaksın.{END}"
+    },
+    {
+      "id": 251,
+      "hexId": "0x0FB",
+      "en": "{POS:01}Abracadabra alakazam!{L2}You will find something inside{L3}the pyramid of the Dark World.{END}",
+      "tr": "{POS:01}Abrakadabra alakazam!{L2}Karanlık Dünya'daki piramidin{L3}içinde bir şey bulacaksın.{END}"
+    },
+    {
+      "id": 252,
+      "hexId": "0x0FC",
+      "en": "{POS:01}Hocus pocus!{L2}You will run into a barrier if{L3}you try to enter{WAITKEY}{SCROLL}Ganon's tower.{END}",
+      "tr": "{POS:01}Hokus pokus!{L2}Ganon'un kulesine girmeye{L3}çalışırsan bir engelle{WAITKEY}{SCROLL}karşılaşacaksın.{END}"
+    },
+    {
+      "id": 253,
+      "hexId": "0x0FD",
+      "en": "{POS:01}Abracadabra alakazam!{L2}You will need Silver Arrows to{L3}give Ganon his last moment.{END}",
+      "tr": "{POS:01}Abrakadabra alakazam!{L2}Ganon'un işini bitirmek için{L3}Gümüş Oklar'a ihtiyacın var.{END}"
+    },
+    {
+      "id": 254,
+      "hexId": "0x0FE",
+      "en": "Hey!  I'll tell you a profitable{L2}story if you pay me 20 Rupees.{WAITKEY}{SCROLL}How about it?{SCROLL}    > Pay Rupees{SCROLL}       Don't want to hear it{CHOOSE}{END}",
+      "tr": "Hey! Bana 20 Rupi ödersen{L2}sana kazançlı bir hikaye{L3}anlatırım.{WAITKEY}{SCROLL}Ne dersin?{SCROLL}    > Rupi öde{SCROLL}       Dinlemek istemiyorum{CHOOSE}{END}"
+    },
+    {
+      "id": 255,
+      "hexId": "0x0FF",
+      "en": "Hah!  Thank you.  They say{L2}there is a tiny circle of rocks{L3}in the lake at the source of{WAITKEY}{SCROLL}the river.  I don't know what{SCROLL}will happen, but it might be fun{SCROLL}to throw something into it[...]{WAITKEY}{SCROLL}Heh heh.  See you[...]{END}",
+      "tr": "Hah! Teşekkürler. Nehrin{L2}kaynağındaki gölde küçük bir{L3}taş çemberi varmış.{WAITKEY}{SCROLL}Ne olur bilmem ama içine bir{SCROLL}şey atmak eğlenceli olabilir.{SCROLL}Heh heh. Görüşürüz[...]{END}"
+    },
+    {
+      "id": 256,
+      "hexId": "0x100",
+      "en": "Heh heh.  I see.  I'm not{L2}interested in talking to people{L3}who don't have Rupees[...]{END}",
+      "tr": "Heh heh. Anlaşıldı. Rupisi{L2}olmayan insanlarla konuşmakla{L3}ilgilenmiyorum[...]{END}"
+    },
+    {
+      "id": 257,
+      "hexId": "0x101",
+      "en": "Heh heh.  Thank you.  To tell{L2}you the truth, I used to be a{L3}thief in the Light World[...]{WAITKEY}{SCROLL}some of my fellow thieves went{SCROLL}into hiding because they were{SCROLL}afraid of being caught.{WAITKEY}{SCROLL}One of them was a master{SCROLL}locksmith, but now he is hiding{SCROLL}the fact that he was a thief[...]{WAITKEY}{SCROLL}[...]by pretending to be a{SCROLL}strange middle-aged guy!{SCROLL}Ha ha ha[...]{END}",
+      "tr": "Heh heh. Teşekkürler. Doğruyu{L2}söylemek gerekirse, eskiden{L3}Aydınlık Dünya'da hırsızdım[...]{WAITKEY}{SCROLL}Hırsız arkadaşlarımdan bazıları{SCROLL}yakalanmaktan korktukları için{SCROLL}saklanmaya başladı.{WAITKEY}{SCROLL}İçlerinden biri usta bir{SCROLL}çilingirdi, ama şimdi hırsız{SCROLL}olduğunu saklıyor[...]{WAITKEY}{SCROLL}[...]tuhaf bir orta yaşlı adam{SCROLL}numarası yaparak!{SCROLL}Ha ha ha[...]{END}"
+    },
+    {
+      "id": 258,
+      "hexId": "0x102",
+      "en": "Hah!  Thank you.  To tell you{L2}the truth, I found incredible{L3}beauty inside the pyramid,{WAITKEY}{SCROLL}but someone sealed the door.{SCROLL}You can't do anything with a{SCROLL}standard bomb, they say[...]{END}",
+      "tr": "Hah! Teşekkürler. Doğruyu{L2}söylemek gerekirse, piramidin{L3}içinde eşsiz bir güzellik{WAITKEY}{SCROLL}buldum ama biri kapıyı{SCROLL}mühürlemiş. Sıradan bir{SCROLL}bombayla açılmıyormuş[...]{END}"
+    },
+    {
+      "id": 259,
+      "hexId": "0x103",
+      "en": "Heh heh.  Thank you.  As a{L2}matter of fact, monster magic{L3}is making it rain in the swamp.{WAITKEY}{SCROLL}If you can move the air with{SCROLL}more force than the monsters,{SCROLL}the rain may stop.{END}",
+      "tr": "Heh heh. Teşekkürler. Aslına{L2}bakarsan, bataklıkta yağmur{L3}yağdıran şey canavar büyüsü.{WAITKEY}{SCROLL}Havayı canavarlardan daha{SCROLL}güçlü hareket ettirebilirsen,{SCROLL}yağmur durabilir.{END}"
+    },
+    {
+      "id": 260,
+      "hexId": "0x104",
+      "en": "Sniffle[...] Hey brother {NAME}!{L2}Do you have a bottle to keep{L3}a bug in?{WAITKEY}{SCROLL}[...]{SCROLL}I see.  You don't have one[...]{SCROLL}Cough cough[...]{END}",
+      "tr": "Hımk[...] Hey {NAME} abi!{L2}İçine böcek koyacağın bir{L3}şişen var mı?{WAITKEY}{SCROLL}[...]{SCROLL}Anladım. Yokmuş[...]{SCROLL}Öhö öhö[...]{END}"
+    },
+    {
+      "id": 261,
+      "hexId": "0x105",
+      "en": "I can't go out 'cause I'm sick[...]{L2}Cough cough[...]{L3}People say I caught this cold{WAITKEY}{SCROLL}from the evil air that is coming{SCROLL}down off the mountain[...]{SCROLL}Sniff sniff[...]{WAITKEY}{SCROLL}This is my bug-catching net.{SCROLL}I'll use it when I'm better, but{SCROLL}for now, I'll lend it to you.{END}",
+      "tr": "Hasta olduğum için dışarı{L2}çıkamıyorum[...] Öhö öhö[...]{L3}Bu soğuk algınlığını dağdan{WAITKEY}{SCROLL}inen kötü havadan kaptığımı{SCROLL}söylüyorlar[...] Hımk hımk[...]{SCROLL}Bu benim Böcek Ağım.{WAITKEY}{SCROLL}İyileşince kullanacağım ama{SCROLL}şimdilik sana ödünç{SCROLL}veriyorum.{END}"
+    },
+    {
+      "id": 262,
+      "hexId": "0x106",
+      "en": "Sniffle[...] I hope I get well{L2}soon[...]{L3}Cough cough[...]{END}",
+      "tr": "Hımk[...] Umarım yakında{L2}iyileşirim[...]{L3}Öhö öhö[...]{END}"
+    },
+    {
+      "id": 263,
+      "hexId": "0x107",
+      "en": "[...]  [...]  [...]  [...]  [...]  [...]{L2}[...]  [...]  [...]{END}",
+      "tr": "[...]  [...]  [...]  [...]  [...]  [...]{L2}[...]  [...]  [...]{END}"
+    },
+    {
+      "id": 264,
+      "hexId": "0x108",
+      "en": "Why did you take my sign?  It{L2}says plain as day to just leave{L3}me alone!  Sheeesh!{END}",
+      "tr": "Tabelamı neden aldın? Orada{L2}beni rahat bırak diye açıkça{L3}yazıyor! Pes doğrusu!{END}"
+    },
+    {
+      "id": 265,
+      "hexId": "0x109",
+      "en": "I heard that you know I used to{L2}be a thief, right?{L3}{WAITKEY}{SCROLL}Well, I'll open a chest for you.{SCROLL}Will you keep it secret from{SCROLL}everyone else?{WAITKEY}{SCROLL}Would you please promise ?{SCROLL}    > Promise not to tell{SCROLL}       Tell it to everyone{CHOOSE}{END}",
+      "tr": "Eskiden hırsız olduğumu{L2}bildiğini duydum, doğru mu?{L3}{WAITKEY}{SCROLL}Pekala, senin için bir sandık{SCROLL}açarım. Bunu herkesten sır{SCROLL}olarak saklayacak mısın?{WAITKEY}{SCROLL}Lütfen söz verir misin?{SCROLL}    > Söylemeyeceğine söz ver{SCROLL}       Herkese anlat{CHOOSE}{END}"
+    },
+    {
+      "id": 266,
+      "hexId": "0x10A",
+      "en": "OK, if that's the way you want{L2}it, I hope you drag that chest{L3}around forever!{END}",
+      "tr": "Tamam, madem öyle istiyorsun,{L2}umarım o sandığı sonsuza dek{L3}peşinde sürüklersin!{END}"
+    },
+    {
+      "id": 267,
+      "hexId": "0x10B",
+      "en": "Remember, you promised[...]{L2}Don't tell anyone.{END}",
+      "tr": "Unutma, söz verdin[...]{L2}Kimseye söyleme.{END}"
+    },
+    {
+      "id": 268,
+      "hexId": "0x10C",
+      "en": "All right, bring that chest over{L2}here[...]  Seriously, keep this a{L3}secret from everyone.{END}",
+      "tr": "Pekala, o sandığı buraya{L2}getir[...] Cidden, bunu{L3}herkesten sır gibi sakla.{END}"
+    },
+    {
+      "id": 269,
+      "hexId": "0x10D",
+      "en": "[HYL2][HYL3][HYL2][HYL3][HYL2][HYL3][HYL2][HYL3][HYL2][HYL3][HYL2][HYL2][HYL2][HYL3]{L2}[HYL2][HYL1][HYL3][HYL3][HYL1][HYL2][HYL1][HYL3][HYL2][HYL1][HYL3][HYL2][HYL1][HYL3][HYL2][HYL1]{L3}[HYL2][HYL3][HYL2][HYL3][HYL2][HYL3][HYL2][HYL1][HYL2][HYL1]{END}",
+      "tr": "[HYL2][HYL3][HYL2][HYL3][HYL2][HYL3][HYL2][HYL3][HYL2][HYL3][HYL2][HYL2][HYL2][HYL3]{L2}[HYL2][HYL1][HYL3][HYL3][HYL1][HYL2][HYL1][HYL3][HYL2][HYL1][HYL3][HYL2][HYL1][HYL3][HYL2][HYL1]{L3}[HYL2][HYL3][HYL2][HYL3][HYL2][HYL3][HYL2][HYL1][HYL2][HYL1]{END}"
+    },
+    {
+      "id": 270,
+      "hexId": "0x10E",
+      "en": "Hold up the Master Sword and{L2}you will get the magic of{L3}Ether.{END}",
+      "tr": "Usta Kılıç'ı havaya kaldır,{L2}Ether büyüsünü{L3}kazanacaksın.{END}"
+    },
+    {
+      "id": 271,
+      "hexId": "0x10F",
+      "en": "Hold up the Master Sword and{L2}you will get the magic of{L3}Bombos.{END}",
+      "tr": "Usta Kılıç'ı havaya kaldır,{L2}Bombos büyüsünü{L3}kazanacaksın.{END}"
+    },
+    {
+      "id": 272,
+      "hexId": "0x110",
+      "en": "Hey!  Blast you for waking me{L2}from my deep, dark sleep!{L3}[...]I mean, thanks a lot, sir!{WAITKEY}{SCROLL}But now I will get my revenge{SCROLL}on you.  Get ready for it!{SCROLL}[...]Err, is that OK with you,{WAITKEY}{SCROLL}sir?{END}",
+      "tr": "Hey! Beni derin ve karanlık{L2}uykumdan uyandırdığın için{L3}lanet olsun sana!{WAITKEY}{SCROLL}[...]Yani, çok teşekkürler,{SCROLL}efendim! Ama şimdi senden{SCROLL}intikamımı alacağım.{WAITKEY}{SCROLL}Buna hazır ol!{SCROLL}[...]Şey, sizin için sakıncası{SCROLL}yoktur umarım, efendim?{END}"
+    },
+    {
+      "id": 273,
+      "hexId": "0x111",
+      "en": "Heh heh heh!  I laugh at your{L2}misfortune!  Now your magic{L3}power will drop by one half!{WAITKEY}{SCROLL}Congratulations!{SCROLL}Now, do your best, even though{SCROLL}I'm sure it won't be enough!{WAITKEY}{SCROLL}Have a nice day!  See you!{END}",
+      "tr": "Heh heh heh! Talihsizliğine{L2}gülüyorum! Artık büyü gücün{L3}yarıya inecek!{WAITKEY}{SCROLL}Tebrikler!{SCROLL}Şimdi elinden geleni yap,{SCROLL}gerçi yeteceğini sanmam!{WAITKEY}{SCROLL}İyi günler! Görüşürüz!{END}"
+    },
+    {
+      "id": 274,
+      "hexId": "0x112",
+      "en": "{SCROLLSP:00}{COLOR:07}{SPEED:03}{WINDOW:02}{NEXTPIC}Long ago, in the beautiful{L2}kingdom of Hyrule surrounded{L3}by mountains and forests[...]{WAIT:09}{SCROLL}legends told of an omnipotent{SCROLL}and omniscient Golden Power{SCROLL}that resided in a hidden land.{WAIT:09}{NEXTPIC}{NEXTPIC}{SCROLL}Many people aggressively{SCROLL}sought to enter the hidden{SCROLL}Golden Land[...]{WAIT:07}{SCROLL}But no one ever returned.{SCROLL}One day evil power began to{SCROLL}flow from the Golden Land[...]{WAIT:07}{SCROLL}So the King commanded seven{SCROLL}wise men to seal the gate to{SCROLL}the Land of the Golden Power.{WAIT:09}{NEXTPIC}{NEXTPIC}{SCROLL}That seal should have remained{SCROLL}for all time[...]{SCROLL}{WAIT:09}{NEXTPIC}{NEXTPIC}{SCROLL}[...]  [...]But, when these events{SCROLL}were obscured by the mists of{SCROLL}time and became legend[...]{END}",
+      "tr": "{SCROLLSP:00}{COLOR:07}{SPEED:03}{WINDOW:02}{NEXTPIC}Çok uzun zaman önce, dağlar ve{L2}ormanlarla çevrili güzel Hyrule{L3}Krallığı'nda[...]{WAIT:09}{SCROLL}efsaneler, gizli bir diyarda{SCROLL}bulunan her şeye kadir Altın{SCROLL}Güç'ten söz ederdi.{WAIT:09}{NEXTPIC}{NEXTPIC}{SCROLL}Pek çok kişi gizli Altın Diyar'a{SCROLL}girmek için büyük bir hırsla{SCROLL}yola çıktı[...]{WAIT:07}{SCROLL}Fakat hiçbiri geri dönmedi.{SCROLL}Bir gün Altın Diyar'dan karanlık{SCROLL}bir güç taşmaya başladı[...]{WAIT:07}{SCROLL}Öyle ki Kral, Yedi Bilge'ye{SCROLL}Altın Güç Diyarı'nın kapısını{SCROLL}mühürlemelerini emretti.{WAIT:09}{NEXTPIC}{NEXTPIC}{SCROLL}O mühür sonsuza dek kapalı{SCROLL}kalmalıydı[...]{SCROLL}{WAIT:09}{NEXTPIC}{NEXTPIC}{SCROLL}[...] Fakat zamanın sisi bunları{SCROLL}örtüp efsaneye dönüştürünce[...]{END}"
+    },
+    {
+      "id": 275,
+      "hexId": "0x113",
+      "en": "{WINDOW:02}{COLOR:07}{SPEED:03}{L1}A mysterious wizard known as{L2}Agahnim came to Hyrule to{L3}release the seal.  He eliminated{WAIT:05}{SCROLL}the good King of Hyrule[...]{WAIT:05}{END}",
+      "tr": "{WINDOW:02}{COLOR:07}{SPEED:03}{L1}Agahnim adlı gizemli bir büyücü,{L2}mührü kırmak için Hyrule'a geldi.{L3}İyi kalpli Hyrule Kralı'nı{WAIT:05}{SCROLL}ortadan kaldırdı[...]{WAIT:05}{END}"
+    },
+    {
+      "id": 276,
+      "hexId": "0x114",
+      "en": "{WINDOW:02}{COLOR:07}{SPEED:03}{L1}Through evil magic, he began{L2}to make descendants of the{L3}seven wise men vanish, one{WAIT:05}{SCROLL}after another.{WAIT:05}{END}",
+      "tr": "{WINDOW:02}{COLOR:07}{SPEED:03}{L1}Karanlık büyüsüyle Yedi Bilge{L2}soyundan gelenleri birer birer{L3}ortadan kaldırmaya başladı.{WAIT:05}{END}"
+    },
+    {
+      "id": 277,
+      "hexId": "0x115",
+      "en": "{WINDOW:02}{COLOR:07}{SPEED:03}{L1}And the time of destiny for{L2}Princess Zelda is drawing{L3}near.{WAIT:05}{END}",
+      "tr": "{WINDOW:02}{COLOR:07}{SPEED:03}{L1}Ve artık Prenses Zelda için{L2}kader vakti yaklaşıyordu.{WAIT:05}{END}"
+    },
+    {
+      "id": 278,
+      "hexId": "0x116",
+      "en": "Because the key is locked{L2}inside this chest, you can{L3}never open it.{WAITKEY}{SCROLL}Just take it with you.{END}",
+      "tr": "Anahtar bu sandığın içinde{L2}kilitli olduğundan, onu asla{L3}açamazsın.{WAITKEY}{SCROLL}Yanında götür gitsin.{END}"
+    },
+    {
+      "id": 279,
+      "hexId": "0x117",
+      "en": "100 Rupees for 30 Bombs!  30{L2}Bombs for just 100 Rupees!{L3}Please buy 'em, mister!{END}",
+      "tr": "30 Bomba 100 Rupi! Sadece{L2}100 Rupiye tam 30 Bomba!{L3}Lütfen al, bayım!{END}"
+    },
+    {
+      "id": 280,
+      "hexId": "0x118",
+      "en": "100 Rupees for 30 Bombs!  I also{L2}have a new Super Bomb in stock{L3}for only 100 Rupees!  Please{WAITKEY}{SCROLL}buy it too, mister!{END}",
+      "tr": "30 Bomba 100 Rupi! Ayrıca{L2}sadece 100 Rupiye yepyeni bir{L3}Süper Bomba da var! Lütfen{WAITKEY}{SCROLL}onu da al, bayım!{END}"
+    },
+    {
+      "id": 281,
+      "hexId": "0x119",
+      "en": "Thank you very much.{L2}Thank you very much.{END}",
+      "tr": "Çok teşekkür ederim.{L2}Çok teşekkür ederim.{END}"
+    },
+    {
+      "id": 282,
+      "hexId": "0x11A",
+      "en": "Thank you very much.  You can{L2}drop this Bomb off anywhere.{L3}(Press the [A] Button.){WAITKEY}{SCROLL}Please don't forget it.{END}",
+      "tr": "Çok teşekkür ederim. Bu{L2}Bombayı istediğin yere{L3}bırakabilirsin.{WAITKEY}{SCROLL}([A] tuşuna bas.){SCROLL}Lütfen onu unutma.{END}"
+    },
+    {
+      "id": 283,
+      "hexId": "0x11B",
+      "en": "Ki ki ki!  If you give me 100{L2}Rupees,  I will open the{L3}entrance for you.  Ki ki ki!{WAITKEY}{SCROLL}  What will you do?{SCROLL}    > Ask him to open it{SCROLL}       Try to open it yourself{CHOOSE}{END}",
+      "tr": "Ki ki ki! Bana 100 Rupi{L2}verirsen senin için girişi{L3}açarım. Ki ki ki!{WAITKEY}{SCROLL}  Ne yapacaksın?{SCROLL}    > Açmasını iste{SCROLL}       Kendin açmayı dene{CHOOSE}{END}"
+    },
+    {
+      "id": 284,
+      "hexId": "0x11C",
+      "en": "Ki ki ki!  Hmph!{L2}Do it yourself, then!{L3}Kik ki ki!{END}",
+      "tr": "Ki ki ki! Hıh!{L2}Öyleyse kendin yap!{L3}Kik ki ki!{END}"
+    },
+    {
+      "id": 285,
+      "hexId": "0x11D",
+      "en": "Ki ki!  Good choice!  Then I get{L2}100 of your Rupees.  Kik ki ki!{END}",
+      "tr": "Ki ki! İyi seçim! Öyleyse{L2}100 Rupini alıyorum. Kik ki ki!{END}"
+    },
+    {
+      "id": 286,
+      "hexId": "0x11E",
+      "en": "I'm Kiki the monkey ki ki!{L2}I love Rupees more than{L3}anything.  Can you spare me{WAITKEY}{SCROLL}10 Rupees?{WAITKEY}{SCROLL} What will you do?{SCROLL}    > Give him 10 Rupees{SCROLL}       Never give him anything{CHOOSE}{END}",
+      "tr": "Ben maymun Kiki, ki ki!{L2}Rupileri her şeyden çok{L3}severim. Bana 10 Rupi{WAITKEY}{SCROLL}verebilir misin?{WAITKEY}{SCROLL} Ne yapacaksın?{SCROLL}    > 10 Rupi ver{SCROLL}       Hiçbir şey verme{CHOOSE}{END}"
+    },
+    {
+      "id": 287,
+      "hexId": "0x11F",
+      "en": "Ki ki ki ki!  Good choice!  I{L2}will accompany you for a while.{L3}Kik kiki!{END}",
+      "tr": "Ki ki ki ki! İyi seçim! Bir{L2}süre sana eşlik edeceğim.{L3}Kik kiki!{END}"
+    },
+    {
+      "id": 288,
+      "hexId": "0x120",
+      "en": "Ki ki!  Harumph!  I have no{L2}reason to talk to you, then.{L3}Bye bye!  Kik ki ki!{END}",
+      "tr": "Ki ki! Hıh! Öyleyse seninle{L2}konuşmam için bir sebep yok.{L3}Bay bay! Kik ki ki!{END}"
+    },
+    {
+      "id": 289,
+      "hexId": "0x121",
+      "en": "Ki ki?  What are you doing?{L2}I don't want to go there!{END}",
+      "tr": "Ki ki? Ne yapıyorsun?{L2}Oraya gitmek istemiyorum!{END}"
+    },
+    {
+      "id": 290,
+      "hexId": "0x122",
+      "en": "Ohh, thank you very much!{L2}You saved my life.  Please take{L3}me outside.{END}",
+      "tr": "Ah, çok teşekkür ederim!{L2}Hayatımı kurtardın. Lütfen{L3}beni dışarı çıkar.{END}"
+    },
+    {
+      "id": 291,
+      "hexId": "0x123",
+      "en": "Gyaaah!{L2}Too bright!{END}",
+      "tr": "Gyaaah!{L2}Çok parlak!{END}"
+    },
+    {
+      "id": 292,
+      "hexId": "0x124",
+      "en": "Err[...]  Wait a minute[...]{L2}Please don't go this way.{END}",
+      "tr": "Şey[...] Bir dakika[...]{L2}Lütfen bu tarafa gitme.{END}"
+    },
+    {
+      "id": 293,
+      "hexId": "0x125",
+      "en": "I am Aginah.  I sense something{L2}is happening in the Golden Land{L3}the seven wise men sealed[...]{WAITKEY}{SCROLL}This must be an omen of the{SCROLL}Great Cataclysm foretold by{SCROLL}the people of Hylian blood[...]{WAITKEY}{SCROLL}[...] [...] [...]{SCROLL}The prophecy says, \"The Hero{SCROLL}will stand in the desert holding{WAITKEY}{SCROLL}the Book Of Mudora.\"{SCROLL}If you have the Book Of Mudora{SCROLL}you can read the language of{WAITKEY}{SCROLL}the Hylia People.{SCROLL}It should be in the house of{SCROLL}books in the village[...]{WAITKEY}{SCROLL}You must get it!{SCROLL}If you are the person who will{SCROLL}be The Hero[...]{END}",
+      "tr": "Ben Aginah. Yedi Bilge'nin{L2}mühürlediği Altın Diyar'da bir{L3}şeyler olduğunu seziyorum[...]{WAITKEY}{SCROLL}Bu, Hylia kanı taşıyanların{SCROLL}kehanetindeki Büyük Felaket'in{SCROLL}habercisi olmalı[...]{WAITKEY}{SCROLL}[...] [...] [...]{SCROLL}Kehanet der ki, \"Kahraman,{SCROLL}elinde Mudora Kitabı ile{WAITKEY}{SCROLL}çölde duracak.\"{SCROLL}Mudora Kitabı sende olursa,{SCROLL}Hylia halkının dilini{WAITKEY}{SCROLL}okuyabilirsin.{SCROLL}Kitap, köydeki kitap evinde{SCROLL}olmalı[...]{WAITKEY}{SCROLL}Onu mutlaka almalısın!{SCROLL}Eğer Kahraman olacak kişi{SCROLL}sensen[...]{END}"
+    },
+    {
+      "id": 294,
+      "hexId": "0x126",
+      "en": "You have collected the three{L2}Pendants.{L3}If you are indeed the Hero who{WAITKEY}{SCROLL}has Wisdom, Courage and Power,{SCROLL}the Master Sword sleeping in{SCROLL}the forest will be yours.{END}",
+      "tr": "Üç Kolyeyi de topladın.{L2}Eğer gerçekten Bilgelik,{L3}Cesaret ve Güç sahibi{WAITKEY}{SCROLL}Kahraman sensen, ormanda{SCROLL}uyuyan Usta Kılıç senin{SCROLL}olacaktır.{END}"
+    },
+    {
+      "id": 295,
+      "hexId": "0x127",
+      "en": "Aha!  It is the Book Of Mudora.{L2}With it, you can read the{L3}language of the Hylia people.{END}",
+      "tr": "Aha! Bu Mudora Kitabı.{L2}Onunla Hylia halkının dilini{L3}okuyabilirsin.{END}"
+    },
+    {
+      "id": 296,
+      "hexId": "0x128",
+      "en": "You are the true Hero[...]{L2}I believe that you will return{L3}peace to this land again.{END}",
+      "tr": "Gerçek Kahraman sensin[...]{L2}Bu diyara yeniden barış{L3}getireceğine inanıyorum.{END}"
+    },
+    {
+      "id": 297,
+      "hexId": "0x129",
+      "en": "Your trial in the desert has{L2}made you stronger.  The blood{L3}of the Hero must be in your{WAITKEY}{SCROLL}veins[...]{END}",
+      "tr": "Çöldeki sınavın seni daha da{L2}güçlendirdi. Damarlarında{L3}Kahraman'ın kanı akıyor{WAITKEY}{SCROLL}olmalı[...]{END}"
+    },
+    {
+      "id": 298,
+      "hexId": "0x12A",
+      "en": "Was it you who disturbed my{L2}peaceful nap?  I will give this{L3}to you if you go away!{END}",
+      "tr": "Huzurlu uykumu bölen sen{L2}miydin? Gidip beni rahat{L3}bırakırsan bunu sana veririm!{END}"
+    },
+    {
+      "id": 299,
+      "hexId": "0x12B",
+      "en": "I don't have any more good{L2}presents for you.  Take this{L3}instead, pest!{END}",
+      "tr": "Sana verecek başka güzel{L2}hediyem yok. Onun yerine{L3}bunu al, baş belası!{END}"
+    },
+    {
+      "id": 300,
+      "hexId": "0x12C",
+      "en": "Yo {NAME}!  A mysterious fog{L2}has recently fallen over the{L3}forest.  We have to be careful!{END}",
+      "tr": "Hey {NAME}! Son zamanlarda{L2}ormana gizemli bir sis çöktü.{L3}Dikkatli olmalıyız!{END}"
+    },
+    {
+      "id": 301,
+      "hexId": "0x12D",
+      "en": "Maybe it's nothing, but this{L2}tree feels kind of strange as{L3}we cut it[...]{END}",
+      "tr": "Belki bir şey yoktur ama bu{L2}ağacı keserken biraz tuhaf{L3}hissettiriyor[...]{END}"
+    },
+    {
+      "id": 302,
+      "hexId": "0x12E",
+      "en": "Yo!  The fog in the forest is{L2}clearing.  Thank you!  We can{L3}go there again!  Hey brother!{END}",
+      "tr": "Hey! Ormandaki sis dağılıyor.{L2}Teşekkürler! Oraya yeniden{L3}gidebiliriz! Hey kardeşim!{END}"
+    },
+    {
+      "id": 303,
+      "hexId": "0x12F",
+      "en": "Yeah {NAME}, now I'm{L2}quarreling with my younger{L3}brother.  I sealed the door to{WAITKEY}{SCROLL}his room.{END}",
+      "tr": "Evet {NAME}, şu an küçük{L2}kardeşimle kavgalıyım. Onun{L3}odasına açılan kapıyı{WAITKEY}{SCROLL}mühürledim.{END}"
+    },
+    {
+      "id": 304,
+      "hexId": "0x130",
+      "en": "So the doorway is open again[...]{L2}OK OK, maybe I should make up{L3}with my brother[...]{END}",
+      "tr": "Demek kapı yine açıldı[...]{L2}Tamam tamam, belki kardeşimle{L3}barışmalıyım[...]{END}"
+    },
+    {
+      "id": 305,
+      "hexId": "0x131",
+      "en": "Hey {NAME}, did you come from{L2}my older brother's room?  Is he{L3}still angry?{END}",
+      "tr": "Hey {NAME}, abimin odasından{L2}mı geldin? Hala kızgın mı?{END}"
+    },
+    {
+      "id": 306,
+      "hexId": "0x132",
+      "en": "{SPEED:02}{POS:01}{WINDOW:02}{NAME}, because of you,  I can{L2}escape from the clutches of{L3}the evil monsters.  Thank you!{WAITKEY}{SCROLL}[...]This world used to be the{SCROLL}Golden Land where the Triforce{SCROLL}was hidden.{WAITKEY}{SCROLL}But because Ganon, the boss{SCROLL}of thieves, wished it the world{SCROLL}was transformed[...]{WAITKEY}{SCROLL}I'm sure he's intending to{SCROLL}conquer even our Light World{SCROLL}after building his power here.{WAITKEY}{SCROLL}He is trying to open a larger{SCROLL}gate between worlds near the{SCROLL}castle using our powers.{WAITKEY}{SCROLL}But the gate is not open{SCROLL}completely yet[...]{SCROLL}If we seven maidens come{WAITKEY}{SCROLL}together, we can break the{SCROLL}barrier around Ganon's hiding{SCROLL}place.{WAITKEY}{SCROLL}I will tell you where the other{SCROLL}girls are held.  I believe you{SCROLL}will destroy Ganon.{WAITKEY}{SCROLL}I will return to my original{SCROLL}form at that time.{SCROLL} [...] [...] [...] [...] [...]{SFX:2D}{END}",
+      "tr": "{SPEED:02}{POS:01}{WINDOW:02}{NAME}, sayende bu kötü{L2}canavarların pençesinden{L3}kurtulabildim. Teşekkürler!{WAITKEY}{SCROLL}[...]Bu dünya eskiden{SCROLL}Triforce'un saklı olduğu{SCROLL}Altın Diyar'dı.{WAITKEY}{SCROLL}Ama hırsızların başı Ganon{SCROLL}bunu dilediği için dünya{SCROLL}değişime uğradı[...]{WAITKEY}{SCROLL}Eminim burada güç kazandıktan{SCROLL}sonra Aydınlık Dünyamızı bile{SCROLL}fethetmeyi planlıyor.{WAITKEY}{SCROLL}Gücümüzü kullanarak kalenin{SCROLL}yanında dünyalar arası daha{SCROLL}büyük bir kapı açmaya{WAITKEY}{SCROLL}çalışıyor. Ama kapı henüz{SCROLL}tamamen açılmadı[...] Biz yedi{SCROLL}bakire bir araya gelirsek,{WAITKEY}{SCROLL}Ganon'un saklandığı yerin{SCROLL}etrafındaki engeli kırabiliriz.{WAITKEY}{SCROLL}Sana diğer kızların nerede{SCROLL}tutulduğunu göstereceğim.{SCROLL}Ganon'u yok edeceğine{WAITKEY}{SCROLL}inanıyorum. O zaman ben de{SCROLL}eski halime döneceğim.{SCROLL} [...] [...] [...] [...] [...]{SFX:2D}{END}"
+    },
+    {
+      "id": 307,
+      "hexId": "0x133",
+      "en": "{SPEED:02}{POS:01}{WINDOW:02}{NAME}, because of you, I can{L2}escape from the clutches of{L3}the evil monsters.  Thank you!{WAITKEY}{SCROLL}[...]The Triforce will grant the{SCROLL}wishes of whoever touches it,{SCROLL}as long as that person lives[...]{WAITKEY}{SCROLL}That is why it was hidden in{SCROLL}the Golden Land.  Only a select{SCROLL}few knew of its location,{WAITKEY}{SCROLL}but at some point that{SCROLL}knowledge was lost[...]{SCROLL}The person who rediscovered{WAITKEY}{SCROLL}the Golden Land was{SCROLL}Ganondorf the evil thief.{SCROLL}Luckily, he couldn't figure out{WAITKEY}{SCROLL}how to return to the Light{SCROLL}World[...]{SCROLL}[...]Well, remember that you{WAITKEY}{SCROLL}have magical powers, which only{SCROLL}The Hero can make the most of!{SCROLL}There are some other magical{WAITKEY}{SCROLL}warping points like the one you{SCROLL}saw on Death Mountain.{SCROLL}By using them you can go{WAITKEY}{SCROLL}between the two worlds and{SCROLL}find the evils hidden in the{SCROLL}Dark World.  You are the only{WAITKEY}{SCROLL}one who can destroy{SCROLL}Ganondorf, the thief-no,{SCROLL}Ganon, the evil King Of{WAITKEY}{SCROLL}Darkness!{END}",
+      "tr": "{SPEED:02}{POS:01}{WINDOW:02}{NAME}, sayende bu kötü{L2}canavarların pençesinden{L3}kurtulabildim. Teşekkürler!{WAITKEY}{SCROLL}[...]Triforce, ona dokunan{SCROLL}kişinin dileklerini o kişi{SCROLL}yaşadığı sürece gerçekleştirir.{WAITKEY}{SCROLL}Bu yüzden Altın Diyar'da{SCROLL}saklanmıştı. Yerini yalnızca{SCROLL}seçkin birkaç kişi biliyordu,{WAITKEY}{SCROLL}ama bir noktada bu bilgi{SCROLL}kayboldu[...]{SCROLL}Altın Diyar'ı yeniden bulan{WAITKEY}{SCROLL}kişi, kötü hırsız Ganondorf{SCROLL}oldu. Neyse ki Aydınlık{SCROLL}Dünya'ya nasıl döneceğini{WAITKEY}{SCROLL}çözemedi[...]{SCROLL}[...]Unutma, yalnızca{SCROLL}Kahraman'ın en iyi şekilde{WAITKEY}{SCROLL}kullanabileceği büyülü güçlere{SCROLL}sahipsin! Ölüm Dağı'nda{SCROLL}gördüğün gibi başka büyülü{WAITKEY}{SCROLL}geçiş noktaları da var.{SCROLL}Onları kullanarak iki dünya{SCROLL}arasında gidip gelebilir,{WAITKEY}{SCROLL}Karanlık Dünya'da gizlenen{SCROLL}kötülükleri bulabilirsin.{SCROLL}Hırsız Ganondorf'u, hayır,{WAITKEY}{SCROLL}Karanlığın Kötü Kralı Ganon'u{SCROLL}yok edebilecek tek kişi sensin!{END}"
+    },
+    {
+      "id": 308,
+      "hexId": "0x134",
+      "en": "{SPEED:02}{POS:01}{WINDOW:02}{NAME}, because of you, I can{L2}escape from the clutches of{L3}the evil monsters.  Thank you!{WAITKEY}{SCROLL}[...]Do you know the prophecy of{SCROLL}the Great Cataclysm?{SCROLL}This is the way I heard it[...]{WAITKEY}{SCROLL}If a person who has an evil{SCROLL}heart gets the Triforce, a Hero{SCROLL}is destined to appear[...]{WAITKEY}{SCROLL}[...]and he alone must face the{SCROLL}person who began the Great{SCROLL}Cataclysm.{WAITKEY}{SCROLL}If the evil one destroys the{SCROLL}Hero, nothing can save the{SCROLL}world from his wicked reign.{WAITKEY}{SCROLL}Only a person of the Knights Of{SCROLL}Hyrule, who protected the{SCROLL}royalty of Hylia, can become{WAITKEY}{SCROLL}the Hero[...]  You are of their{SCROLL}blood-line, aren't you?  Then{SCROLL}you must rescue{WAITKEY}{SCROLL}Zelda without fail.{END}",
+      "tr": "{SPEED:02}{POS:01}{WINDOW:02}{NAME}, sayende bu kötü{L2}canavarların pençesinden{L3}kurtulabildim. Teşekkürler!{WAITKEY}{SCROLL}[...]Büyük Felaket kehanetini{SCROLL}biliyor musun?{SCROLL}Ben şöyle duydum[...]{WAITKEY}{SCROLL}Kötü kalpli biri Triforce'u{SCROLL}ele geçirirse, bir Kahraman'ın{SCROLL}ortaya çıkması mukadderdir[...]{WAITKEY}{SCROLL}[...]ve Büyük Felaket'i başlatan{SCROLL}kişinin karşısına tek başına{SCROLL}o çıkmalıdır.{WAITKEY}{SCROLL}Eğer o kötü kişi Kahraman'ı{SCROLL}yok ederse, hiçbir şey dünyayı{SCROLL}zalim hükmünden kurtaramaz.{WAITKEY}{SCROLL}Yalnızca Hylia kraliyetini{SCROLL}koruyan Hyrule Şövalyeleri{SCROLL}soyundan biri Kahraman{WAITKEY}{SCROLL}olabilir[...] Sen de onların{SCROLL}soyundansın, değil mi? Öyleyse{SCROLL}Zelda'yı mutlaka kurtarmalısın.{END}"
+    },
+    {
+      "id": 309,
+      "hexId": "0x135",
+      "en": "{SPEED:02}{POS:01}{WINDOW:02}{NAME}, because of you, I can{L2}escape from the clutches of{L3}the evil monsters.  Thank you!{WAITKEY}{SCROLL}As the wise men sealed the way{SCROLL}to the Dark World, the Knights{SCROLL}Of Hyrule defended them from{WAITKEY}{SCROLL}the attacks of evil monsters.{WAITKEY}{SCROLL}I heard that the Knights Of{SCROLL}Hyrule were nearly wiped out in{SCROLL}that battle[...]{WAITKEY}{SCROLL}You are perhaps the last one{SCROLL}to carry on the blood-line of{SCROLL}the Knights[...]{WAITKEY}{SCROLL}It is ironic that the last one in{SCROLL}the line has the potential to{SCROLL}become the Hero of legend.{WAITKEY}{SCROLL}Surely you can destroy Ganon!{END}",
+      "tr": "{SPEED:02}{POS:01}{WINDOW:02}{NAME}, sayende bu kötü{L2}canavarların pençesinden{L3}kurtulabildim. Teşekkürler!{WAITKEY}{SCROLL}Bilgeler Karanlık Dünya'ya{SCROLL}giden yolu mühürlerken, Hyrule{SCROLL}Şövalyeleri onları kötü{WAITKEY}{SCROLL}canavarların saldırılarından{SCROLL}korudu.{WAITKEY}{SCROLL}Duyduğuma göre o savaşta{SCROLL}Hyrule Şövalyeleri neredeyse{SCROLL}tamamen yok olmuş[...]{WAITKEY}{SCROLL}Şövalyelerin soyunu sürdüren{SCROLL}son kişi belki de sensin[...]{WAITKEY}{SCROLL}Soyun son temsilcisinin{SCROLL}efsanevi Kahraman olma gücünü{SCROLL}taşıması ne garip bir kader.{WAITKEY}{SCROLL}Ganon'u mutlaka yok edebilirsin!{END}"
+    },
+    {
+      "id": 310,
+      "hexId": "0x136",
+      "en": "{SPEED:02}{POS:01}{WINDOW:02}{NAME}, because of you, I can{L2}escape from the clutches of{L3}the evil monsters.  Thank you!{WAITKEY}{SCROLL}They say the Hylia people{SCROLL}controlled mysterious powers,{SCROLL}as did the seven wise men.{WAITKEY}{SCROLL}But the blood of the Hylia has{SCROLL}become thin over time.  We who{SCROLL}carry the blood of the seven{WAITKEY}{SCROLL}wise men do not possess strong{SCROLL}power any more, either.{WAITKEY}{SCROLL}Our powers will increase if we{SCROLL}mix the courage of the Knights{SCROLL}with the wisdom of the wise{WAITKEY}{SCROLL}men.  Only a short time remains{SCROLL}until the gate at the castle{SCROLL}linking the worlds opens{WAITKEY}{SCROLL}completely.  If you defeat{SCROLL}Ganon, this world will vanish{SCROLL}and the Triforce will wait for{WAITKEY}{SCROLL}a new holder.{SCROLL}I believe in you[...]{SCROLL}Good luck!{END}",
+      "tr": "{SPEED:02}{POS:01}{WINDOW:02}{NAME}, sayende bu kötü{L2}canavarların pençesinden{L3}kurtulabildim. Teşekkürler!{WAITKEY}{SCROLL}Hylia halkının da tıpkı Yedi{SCROLL}Bilge gibi gizemli güçlere{SCROLL}hükmettiği söylenir.{WAITKEY}{SCROLL}Fakat Hylia kanı zamanla{SCROLL}zayıfladı. Yedi Bilge'nin{SCROLL}kanını taşıyan bizler de artık{WAITKEY}{SCROLL}eskisi kadar güçlü değiliz.{WAITKEY}{SCROLL}Şövalyelerin cesaretiyle{SCROLL}bilgelerin bilgeliğini{SCROLL}birleştirirsek gücümüz artar.{WAITKEY}{SCROLL}Kalede dünyaları birleştiren{SCROLL}kapının tamamen açılmasına{SCROLL}çok az zaman kaldı.{WAITKEY}{SCROLL}Ganon'u yenersen bu dünya yok{SCROLL}olacak ve Triforce yeni{SCROLL}sahibini bekleyecek.{WAITKEY}{SCROLL}Sana inanıyorum[...]{SCROLL}İyi şanslar!{END}"
+    },
+    {
+      "id": 311,
+      "hexId": "0x137",
+      "en": "{SPEED:02}{POS:01}{WINDOW:02}{NAME}, because of you, I can{L2}escape from the clutches of{L3}the evil monsters.  Thank you!{WAITKEY}{SCROLL}Ganon captured us because he{SCROLL}couldn't break the seal of the{SCROLL}wise men with his power alone.{WAITKEY}{SCROLL}And then, using the wizard{SCROLL}Agahnim as his pawn, he drew us{SCROLL}to the Dark World.{WAITKEY}{SCROLL}After cracking the seal with{SCROLL}our powers, he sealed us inside{SCROLL}of these crystals.{WAITKEY}{SCROLL}He then gave us to his loyal{SCROLL}monsters.  But Ganon didn't{SCROLL}plan on your getting this far.{WAITKEY}{SCROLL}Now, Princess Zelda is waiting{SCROLL}for you inside of Turtle Rock.{SCROLL}Please hurry!{END}",
+      "tr": "{SPEED:02}{POS:01}{WINDOW:02}{NAME}, sayende bu kötü{L2}canavarların pençesinden{L3}kurtulabildim. Teşekkürler!{WAITKEY}{SCROLL}Ganon, bilgelerin mührünü tek{SCROLL}başına kıramadığı için bizi{SCROLL}esir aldı.{WAITKEY}{SCROLL}Ardından büyücü Agahnim'i{SCROLL}piyon olarak kullanıp bizi{SCROLL}Karanlık Dünya'ya çekti.{WAITKEY}{SCROLL}Güçlerimizle mührü çatlattıktan{SCROLL}sonra da bizi bu kristallerin{SCROLL}içine hapsetti.{WAITKEY}{SCROLL}Sonra bizi sadık canavarlarına{SCROLL}teslim etti. Ama Ganon senin{SCROLL}buraya kadar geleceğini{WAITKEY}{SCROLL}hesaplamamıştı.{SCROLL}Prenses Zelda seni Kaplumbağa{SCROLL}Kayası'nda bekliyor. Acele et!{END}"
+    },
+    {
+      "id": 312,
+      "hexId": "0x138",
+      "en": "{SPEED:02}{POS:01}{WINDOW:02}I appreciate your coming so far{L2}to rescue me.  As I thought,{L3}you are the legendary Hero.{WAITKEY}{SCROLL}I have felt this from the first{SCROLL}time we met.{SCROLL}[...]  [...]  [...]{WAITKEY}{SCROLL}Ganon is waiting inside of his{SCROLL}tower to pass through the{SCROLL}gate linking the two worlds.{WAITKEY}{SCROLL}Once Ganon enters the Light{SCROLL}World, it is unlikely that{SCROLL}anyone can stop him.{WAITKEY}{SCROLL}But if he stays in the closed{SCROLL}space of this world, you can{SCROLL}find him wherever he runs.{WAITKEY}{SCROLL}Now, go to the Tower Of{SCROLL}Ganon!  We will use our{SCROLL}combined powers to break the{WAITKEY}{SCROLL}barrier.  Let's return peace to{SCROLL}the country without fail[...]{SCROLL}[...]  [...]  [...]{SFX:2D}{END}",
+      "tr": "{SPEED:02}{POS:01}{WINDOW:02}Beni kurtarmak için buralara{L2}kadar geldiğin için minnettarım.{L3}Düşündüğüm gibi, efsanevi{WAITKEY}{SCROLL}Kahraman sensin. Bunu ilk{SCROLL}karşılaştığımız andan beri{SCROLL}hissediyordum. [...]  [...]{WAITKEY}{SCROLL}Ganon, iki dünyayı birleştiren{SCROLL}kapıdan geçmek için kulesinde{SCROLL}bekliyor.{WAITKEY}{SCROLL}Ganon bir kez Aydınlık Dünya'ya{SCROLL}geçerse, kimsenin onu{SCROLL}durdurabileceğini sanmıyorum.{WAITKEY}{SCROLL}Ama bu kapalı dünyada kaldığı{SCROLL}sürece, nereye kaçarsa kaçsın{SCROLL}onu bulabilirsin.{WAITKEY}{SCROLL}Şimdi Ganon'un Kulesi'ne git!{SCROLL}Güçlerimizi birleştirip engeli{SCROLL}kıracağız.{WAITKEY}{SCROLL}Ülkemize barışı mutlaka geri{SCROLL}getirelim[...]{SCROLL}[...]  [...]  [...]{SFX:2D}{END}"
+    },
+    {
+      "id": 313,
+      "hexId": "0x139",
+      "en": "{SPEED:02}{POS:01}{WINDOW:02}May the way of the Hero lead{L2}to the Triforce.{END}",
+      "tr": "{SPEED:02}{POS:01}{WINDOW:02}Kahraman'ın yolu Triforce'a{L2}çıksın.{END}"
+    },
+    {
+      "id": 314,
+      "hexId": "0x13A",
+      "en": "{SPEED:02}{POS:01}{WINDOW:02}Do you understand?{L2}    >  Yes{L3}        Not at all{CHOOSE}{END}",
+      "tr": "{SPEED:02}{POS:01}{WINDOW:02}Anladın mı?{L2}    >  Evet{L3}        Hiç anlamadım{CHOOSE}{END}"
+    },
+    {
+      "id": 315,
+      "hexId": "0x13B",
+      "en": "{NAME}, we are going to break{L2}the barrier of Ganon's Tower{L3}with our power.{END}",
+      "tr": "{NAME}, gücümüzle Ganon'un{L2}Kulesi'ndeki engeli kırmak{L3}üzereyiz.{END}"
+    },
+    {
+      "id": 316,
+      "hexId": "0x13C",
+      "en": "{SPEED:02}{POS:01}{WINDOW:02}I appreciate your coming so far{L2}to rescue me.  As I thought,{L3}you are the legendary Hero.{WAITKEY}{SCROLL}I have felt this from the first{SCROLL}time we met.{SCROLL}[...]  [...]  [...]{WAITKEY}{SCROLL}Ganon is waiting inside of his{SCROLL}tower to pass through the{SCROLL}gate linking the two worlds.{WAITKEY}{SCROLL}Once Ganon enters the Light{SCROLL}World, it is unlikely that{SCROLL}anyone can stop him.{WAITKEY}{SCROLL}But if he stays in the closed{SCROLL}space of this world, you can{SCROLL}find him wherever he runs.{WAITKEY}{SCROLL}Some maidens still need your{SCROLL}help, though.  Once you rescue{SCROLL}them all, go to Ganon's Tower.{WAITKEY}{SCROLL}We who are of the blood-line of{SCROLL}the wise men will then use our{SCROLL}power to break{WAITKEY}{SCROLL}Ganon's barrier!  {SCROLL}{NAME}[...]  You must return{SCROLL}peace to this country[...]{END}",
+      "tr": "{SPEED:02}{POS:01}{WINDOW:02}Beni kurtarmak için buralara{L2}kadar geldiğin için minnettarım.{L3}Düşündüğüm gibi, efsanevi{WAITKEY}{SCROLL}Kahraman sensin. Bunu ilk{SCROLL}karşılaştığımız andan beri{SCROLL}hissediyordum. [...]  [...]{WAITKEY}{SCROLL}Ganon, iki dünyayı birleştiren{SCROLL}kapıdan geçmek için kulesinde{SCROLL}bekliyor.{WAITKEY}{SCROLL}Ganon bir kez Aydınlık Dünya'ya{SCROLL}geçerse, kimsenin onu{SCROLL}durdurabileceğini sanmıyorum.{WAITKEY}{SCROLL}Ama bu kapalı dünyada kaldığı{SCROLL}sürece, nereye kaçarsa kaçsın{SCROLL}onu bulabilirsin.{WAITKEY}{SCROLL}Fakat bazı bakirelerin hala{SCROLL}yardımına ihtiyacı var. Hepsini{SCROLL}kurtarınca Ganon'un Kulesi'ne{WAITKEY}{SCROLL}git. Bilgelerin soyundan gelen{SCROLL}bizler o zaman gücümüzle{SCROLL}Ganon'un engelini kıracağız!{WAITKEY}{SCROLL}{NAME}[...] Bu ülkeye barışı{SCROLL}geri getirmelisin[...]{END}"
+    },
+    {
+      "id": 317,
+      "hexId": "0x13D",
+      "en": "Ahah[...] {NAME}!{L2}I have been waiting for you!{L3}Heh heh heh[...]{WAITKEY}{SCROLL}I was hoping I could make Zelda{SCROLL}vanish in front of your eyes.{SCROLL}Behold!  The last moment of{WAITKEY}{SCROLL}Princess Zelda!{END}",
+      "tr": "Aha[...] {NAME}!{L2}Seni bekliyordum!{L3}Heh heh heh[...]{WAITKEY}{SCROLL}Zelda'yı gözlerinin önünde{SCROLL}yok etmeyi umuyordum.{SCROLL}İşte! Prenses Zelda'nın{WAITKEY}{SCROLL}son anı!{END}"
+    },
+    {
+      "id": 318,
+      "hexId": "0x13E",
+      "en": "Ho ho ho[...]  With this, the{L2}seal of the seven wise men is{L3}at last broken.{WAITKEY}{SCROLL}It is now only a matter of time{SCROLL}before evil power covers this{SCROLL}land[...]{WAITKEY}{SCROLL}After all, the legendary Hero{SCROLL}cannot defeat us, the tribe of{SCROLL}evil, when we are armed with{WAITKEY}{SCROLL}the Power of Gold.{SCROLL}Ho ho ho[...] Now, I must go!{END}",
+      "tr": "Ho ho ho[...] Böylece Yedi{L2}Bilge'nin mührü nihayet{L3}kırıldı.{WAITKEY}{SCROLL}Karanlık gücün bu toprakları{SCROLL}sarması artık an meselesi[...]{WAITKEY}{SCROLL}Ne de olsa efsanevi Kahraman{SCROLL}bile, Altın Güç ile kuşanmış{SCROLL}olan biz kötülük soyunu{WAITKEY}{SCROLL}yenemez.{SCROLL}Ho ho ho[...] Şimdi gitmeliyim!{END}"
+    },
+    {
+      "id": 319,
+      "hexId": "0x13F",
+      "en": "Oh, so?[...]  You mean to say you{L2}would like to be totally{L3}destroyed?  Well, I can make{WAITKEY}{SCROLL}your wish come true!{END}",
+      "tr": "Öyle mi?[...] Yani tamamen{L2}yok edilmek istediğini mi{L3}söylüyorsun? Pekala, dileğini{WAITKEY}{SCROLL}gerçekleştirebilirim!{END}"
+    },
+    {
+      "id": 320,
+      "hexId": "0x140",
+      "en": "Grrrrugh!  Well met!  Like the{L2}true Hero that you are[...]{L3}But I am not ready to admit{WAITKEY}{SCROLL}defeat yet.  I will draw you{SCROLL}into the Dark World!{END}",
+      "tr": "Grrrrugh! İyi dövüştün!{L2}Gerçek bir Kahraman gibi[...]{L3}Ama henüz yenilgiyi kabul{WAITKEY}{SCROLL}etmiş değilim. Seni Karanlık{SCROLL}Dünya'ya çekeceğim!{END}"
+    },
+    {
+      "id": 321,
+      "hexId": "0x141",
+      "en": "Ho ho ho!  It's great that you{L2}could come all the way here,{L3}{NAME}.{WAITKEY}{SCROLL}I'm very happy to see you{SCROLL}again, but{SCROLL}you'd better believe that we{WAITKEY}{SCROLL}will not have a third meeting!{SCROLL}Prepare to meet your doom!{END}",
+      "tr": "Ho ho ho! Buralara kadar{L2}gelebilmen gerçekten harika,{L3}{NAME}.{WAITKEY}{SCROLL}Seni tekrar gördüğüme çok{SCROLL}sevindim ama şuna inan ki,{SCROLL}üçüncü bir karşılaşmamız{WAITKEY}{SCROLL}olmayacak!{SCROLL}Sonunla yüzleşmeye hazırlan!{END}"
+    },
+    {
+      "id": 322,
+      "hexId": "0x142",
+      "en": "Wah ha ha!  What do you want,{L2}little man?  Do you have{L3}something to ask me?{WAITKEY}{SCROLL}    >  I want the flippers{SCROLL}        I just dropped by{CHOOSE}{END}",
+      "tr": "Vah ha ha! Ne istiyorsun,{L2}ufaklık? Bana soracak bir{L3}şeyin mi var?{WAITKEY}{SCROLL}    >  Yüzgeçleri istiyorum{SCROLL}        Sadece uğradım{CHOOSE}{END}"
+    },
+    {
+      "id": 323,
+      "hexId": "0x143",
+      "en": "Wah ha ha!  But I don't just{L2}give flippers away for free.{L3}I sell them for 500 Rupees a{WAITKEY}{SCROLL}pair.{WAITKEY}{SCROLL}What do you do?{SCROLL}    >  Pay 500 Rupees{SCROLL}        Quit after all{CHOOSE}{END}",
+      "tr": "Vah ha ha! Ama yüzgeçleri{L2}bedavaya vermem. Çiftini{L3}500 Rupiye satıyorum.{WAITKEY}{SCROLL}Ne yapacaksın?{SCROLL}    >  500 Rupi öde{SCROLL}        Vazgeç{CHOOSE}{END}"
+    },
+    {
+      "id": 324,
+      "hexId": "0x144",
+      "en": "Wah ha ha!  One pair of{L2}flippers coming up.  I will{L3}give you a free bonus with{WAITKEY}{SCROLL}your purchase.{SCROLL}I will let you use the magic{SCROLL}water ways of the sea folk{WAITKEY}{SCROLL}which link lakes and rivers.{SCROLL}When you see a whirlpool, dive{SCROLL}into it.  You never know where{WAITKEY}{SCROLL}you'll surface!  Wah ha ha!{END}",
+      "tr": "Vah ha ha! Bir çift yüzgeç{L2}hemen geliyor. Alışverişinin{L3}yanında sana bedava bir{WAITKEY}{SCROLL}hediye daha vereceğim.{SCROLL}Deniz halkının gölleri ve{SCROLL}nehirleri birbirine bağlayan{WAITKEY}{SCROLL}büyülü su yollarını kullanmana{SCROLL}izin veriyorum. Bir girdap{SCROLL}gördüğünde içine dal.{WAITKEY}{SCROLL}Nereden çıkacağını asla{SCROLL}bilemezsin! Vah ha ha!{END}"
+    },
+    {
+      "id": 325,
+      "hexId": "0x145",
+      "en": "Wade back this way when you{L2}have more Rupees[...]{L3}Wah ha ha!  I'll see you again!{END}",
+      "tr": "Daha fazla Rupin olduğunda{L2}yüzüp geri gel[...]{L3}Vah ha ha! Görüşürüz!{END}"
+    },
+    {
+      "id": 326,
+      "hexId": "0x146",
+      "en": "Great!  Whenever you want to{L2}see my fishy face, you are{L3}welcome here.{WAITKEY}{SCROLL}[...]{SCROLL}Wah ha ha!  Good bye[...]!{END}",
+      "tr": "Harika! Bu balıksı suratımı{L2}ne zaman görmek istersen{L3}buraya gelebilirsin.{WAITKEY}{SCROLL}[...]{SCROLL}Vah ha ha! Hoşça kal[...]!{END}"
+    },
+    {
+      "id": 327,
+      "hexId": "0x147",
+      "en": "Hi {NAME}!{L2}Elder?  Are you talking about{L3}the grandpa?  OK,  but don't{WAITKEY}{SCROLL}tell any of the bad people{SCROLL}about this.{SCROLL}He's hiding in the palace past{WAITKEY}{SCROLL}the castle.{SCROLL}I will mark the spot on your{SCROLL}map.  Here you are[...]{SFX:2D}{END}",
+      "tr": "Selam {NAME}!{L2}Bilge mi? Dededen mi{L3}bahsediyorsun? Tamam, ama{WAITKEY}{SCROLL}bunu kötü adamlardan{SCROLL}kimseye söyleme.{SCROLL}Kalenin ilerisindeki sarayda{WAITKEY}{SCROLL}saklanıyor.{SCROLL}Yerini haritanda{SCROLL}işaretleyeceğim. İşte[...]{SFX:2D}{END}"
+    },
+    {
+      "id": 328,
+      "hexId": "0x148",
+      "en": "Did you meet the grandpa?  If{L2}all the bad people go away, he{L3}can come back to the village.{END}",
+      "tr": "Dedeyle görüştün mü? Tüm{L2}kötü adamlar giderse köye{L3}geri dönebilecek.{END}"
+    },
+    {
+      "id": 329,
+      "hexId": "0x149",
+      "en": "You're new here, aren't you?{L2}Did you come here looking for{L3}the Power Of Gold?{WAITKEY}{SCROLL}Well, you're too late.  It will{SCROLL}obey only the first person who{SCROLL}touches it.{WAITKEY}{SCROLL}The man who last claimed the{SCROLL}Power Of Gold wished for this{SCROLL}world.  It reflects his heart.{WAITKEY}{SCROLL}Yes, I came here because of{SCROLL}greed for the Golden Power,{SCROLL}and look what happened to me[...] {WAITKEY}{SCROLL}To restore the Golden Land, a{SCROLL}person worthy of the Golden{SCROLL}Power must defeat the man who{WAITKEY}{SCROLL}created this place[...]{SCROLL}Until that time, I am stuck in{SCROLL}this bizarre shape.{WAITKEY}{SCROLL}But what a mischievous thing{SCROLL}to leave lying around[...]{SCROLL}The Power Of Gold[...]{WAITKEY}{SCROLL}Triforce[...]{END}",
+      "tr": "Burada yenisin, değil mi?{L2}Buraya Altın Güç'ü aramaya{L3}mı geldin?{WAITKEY}{SCROLL}Eh, çok geç kaldın. O yalnızca{SCROLL}kendisine ilk dokunan kişiye{SCROLL}itaat eder.{WAITKEY}{SCROLL}Altın Güç'ü en son ele geçiren{SCROLL}adam bu dünyayı diledi. Burası{SCROLL}onun kalbini yansıtıyor.{WAITKEY}{SCROLL}Evet, Altın Güç'e duyduğum{SCROLL}açgözlülükle buraya geldim{SCROLL}ve başıma gelene bak[...]{WAITKEY}{SCROLL}Altın Diyar'ı eski haline{SCROLL}getirmek için Altın Güç'e{SCROLL}layık biri, burayı yaratan{WAITKEY}{SCROLL}adamı yenmek zorunda[...]{SCROLL}O zamana kadar bu tuhaf{SCROLL}halde sıkışıp kaldım.{WAITKEY}{SCROLL}Ama ortalıkta bırakmak için{SCROLL}ne yaramaz bir şeymiş[...]{SCROLL}Altın Güç[...]{WAITKEY}{SCROLL}Triforce[...]{END}"
+    },
+    {
+      "id": 330,
+      "hexId": "0x14A",
+      "en": "     -Mysterious Pond-{L2}Won't you throw something in?{L3}{WAITKEY}{SCROLL}What will you do?{SCROLL}    > Throw an item{SCROLL}       Don't try it{CHOOSE}{END}",
+      "tr": "     -Gizemli Gölet-{L2}İçine bir şey atmaz mısın?{L3}{WAITKEY}{SCROLL}Ne yapacaksın?{SCROLL}    > Bir eşya at{SCROLL}       Vazgeç{CHOOSE}{END}"
+    },
+    {
+      "id": 331,
+      "hexId": "0x14B",
+      "en": "Don't do it!{END}",
+      "tr": "Sakın yapma!{END}"
+    },
+    {
+      "id": 332,
+      "hexId": "0x14C",
+      "en": "Don't do it!{END}",
+      "tr": "Sakın yapma!{END}"
+    },
+    {
+      "id": 333,
+      "hexId": "0x14D",
+      "en": "I will give this back to you{L2}then.  Don't drop it again.{END}",
+      "tr": "Öyleyse bunu sana geri{L2}vereyim. Bir daha düşürme.{END}"
+    },
+    {
+      "id": 334,
+      "hexId": "0x14E",
+      "en": "How many Rupees will you toss?{L2}    > {NUMBER:01}{NUMBER:00} Rupees{L3}       {NUMBER:03}{NUMBER:02} Rupees{CHOOSE}{END}",
+      "tr": "Kaç Rupi atacaksın?{L2}    > {NUMBER:01}{NUMBER:00} Rupi{L3}       {NUMBER:03}{NUMBER:02} Rupi{CHOOSE}{END}"
+    },
+    {
+      "id": 335,
+      "hexId": "0x14F",
+      "en": "You are an honest person.{L2}I like you.{L3}I will give you something{WAITKEY}{SCROLL}important[...]{SCROLL}These are the Silver Arrows.{SCROLL}To give Ganon his last{WAITKEY}{SCROLL}moment, you definitely need{SCROLL}them!  I know I don't quite have{SCROLL}the figure of a faerie.{WAITKEY}{SCROLL}Ganon's cruel power{SCROLL}is to blame!{SCROLL}You must defeat Ganon!{END}",
+      "tr": "Dürüst bir insansın.{L2}Seni sevdim.{L3}Sana çok önemli bir şey{WAITKEY}{SCROLL}vereceğim[...]{SCROLL}Bunlar Gümüş Oklar.{SCROLL}Ganon'un işini bitirmek için{WAITKEY}{SCROLL}bunlara kesinlikle ihtiyacın{SCROLL}olacak! Pek bir periye{SCROLL}benzemediğimi biliyorum.{WAITKEY}{SCROLL}Bunun sorumlusu Ganon'un{SCROLL}zalim gücüdür!{SCROLL}Ganon'u yenmelisin!{END}"
+    },
+    {
+      "id": 336,
+      "hexId": "0x150",
+      "en": "{L2}   Great Luck.{END}",
+      "tr": "{L2}   Büyük Şans.{END}"
+    },
+    {
+      "id": 337,
+      "hexId": "0x151",
+      "en": "{L2}   Good Luck.{END}",
+      "tr": "{L2}   İyi Şans.{END}"
+    },
+    {
+      "id": 338,
+      "hexId": "0x152",
+      "en": "{L2}   A Little Luck.{END}",
+      "tr": "{L2}   Azıcık Şans.{END}"
+    },
+    {
+      "id": 339,
+      "hexId": "0x153",
+      "en": "{L2}   Big Trouble.{END}",
+      "tr": "{L2}   Büyük Bela.{END}"
+    },
+    {
+      "id": 340,
+      "hexId": "0x154",
+      "en": "For your reference, today you{L2}will have{END}",
+      "tr": "Bilgin olsun, bugünkü falın{L2}şunu gösteriyor[...]{END}"
+    },
+    {
+      "id": 341,
+      "hexId": "0x155",
+      "en": "You found a piece of Heart!{L2}                 [H1][H2]{END}",
+      "tr": "Bir Kalp Parçası buldun!{L2}                 [H1][H2]{END}"
+    },
+    {
+      "id": 342,
+      "hexId": "0x156",
+      "en": "You found a piece of Heart!{L2}                 [H3][H2]{END}",
+      "tr": "Bir Kalp Parçası buldun!{L2}                 [H3][H2]{END}"
+    },
+    {
+      "id": 343,
+      "hexId": "0x157",
+      "en": "You found a piece of Heart!{L2}                 [H4][H5]{END}",
+      "tr": "Bir Kalp Parçası buldun!{L2}                 [H4][H5]{END}"
+    },
+    {
+      "id": 344,
+      "hexId": "0x158",
+      "en": "You found a piece of Heart!{L2}                 [H6][H7]{L3}Your Heart level increased!{END}",
+      "tr": "Bir Kalp Parçası buldun!{L2}                 [H6][H7]{L3}Kalp seviyen yükseldi!{END}"
+    },
+    {
+      "id": 345,
+      "hexId": "0x159",
+      "en": "You found a Heart Container!{L2}                 [H6][H7]{L3}Your Heart level increased!{END}",
+      "tr": "Bir Kalp Kabı buldun!{L2}                 [H6][H7]{L3}Can seviyen arttı!{END}"
+    },
+    {
+      "id": 346,
+      "hexId": "0x15A",
+      "en": "I will sooth your wounds and{L2}comfort your weariness[...]{L3}Close your eyes and relax[...]{END}",
+      "tr": "Yaralarını iyileştirip{L2}yorgunluğunu alacağım[...]{L3}Gözlerini kapat ve rahatla[...]{END}"
+    },
+    {
+      "id": 347,
+      "hexId": "0x15B",
+      "en": "Oh?  Who are you, Mr. Bunny?{L2}This world is like the real{L3}world, but evil has twisted it.{WAITKEY}{SCROLL}The Golden Power is what{SCROLL}changed your shape to reflect{SCROLL}what is in your heart and mind.{WAITKEY}{SCROLL}I am always changing my mind,{SCROLL}so I turned into a ball[...]{SCROLL}But if you have a ball called{WAITKEY}{SCROLL}the Moon Pearl, you can keep{SCROLL}your original shape here.{END}",
+      "tr": "Ha? Sen de kimsin, Bay Tavşan?{L2}Bu dünya gerçek olana benzer,{L3}ama kötülük onu çarpıttı.{WAITKEY}{SCROLL}Altın Güç, kalbinde ve aklında{SCROLL}olanı yansıtacak şekilde{SCROLL}biçimini değiştirdi.{WAITKEY}{SCROLL}Ben hep fikrimi değiştirdiğim{SCROLL}için bir topa dönüştüm[...]{SCROLL}Ama Ay İncisi denen bir küren{WAITKEY}{SCROLL}varsa burada kendi gerçek{SCROLL}biçimini koruyabilirsin.{END}"
+    },
+    {
+      "id": 348,
+      "hexId": "0x15C",
+      "en": "You didn't change your shape?{L2}You aren't just a normal guy,{L3}are you?{END}",
+      "tr": "Biçimin değişmedi mi?{L2}Sen sıradan biri değilsin,{L3}değil mi?{END}"
+    },
+    {
+      "id": 349,
+      "hexId": "0x15D",
+      "en": "What do you want?!{L2}Do you have something to say{L3}to me, silly rabbit?!{WAITKEY}{SCROLL}I came here to get the Power{SCROLL}Of Gold but now I'm a freak and{SCROLL}I can't go back to the real{WAITKEY}{SCROLL}world!  If I only had the Moon{SCROLL}Pearl from the Tower Of Hera, I{SCROLL}could go back to my original{WAITKEY}{SCROLL}shape!  I've got good reason{SCROLL}to be stressed out!{SCROLL}So back off!  Shoo shoo!{END}",
+      "tr": "Ne istiyorsun?!{L2}Bana söyleyecek bir şeyin mi{L3}var, şapşal tavşan?!{WAITKEY}{SCROLL}Altın Güç'ü almak için buraya{SCROLL}geldim ama şimdi ucubeye{SCROLL}döndüm ve gerçek dünyaya{WAITKEY}{SCROLL}dönemiyorum! Hera Kulesi'ndeki{SCROLL}Ay İncisi elimde olsaydı{SCROLL}eski halime dönebilirdim!{WAITKEY}{SCROLL}Gergin olmak için yeterince{SCROLL}sebebim var!{SCROLL}Uzak dur! Kışt kışt!{END}"
+    },
+    {
+      "id": 350,
+      "hexId": "0x15E",
+      "en": "WOW!  Your shape didn't change!{L2}You got the Moon Pearl, huh?{END}",
+      "tr": "VAY CANINA! Biçimin değişmedi!{L2}Ay İncisi'ni buldun, ha?{END}"
+    },
+    {
+      "id": 351,
+      "hexId": "0x15F",
+      "en": "In such a dangerous world you{L2}may need many things.  Select{L3}something that you like[...]{END}",
+      "tr": "Böyle tehlikeli bir dünyada{L2}pek çok şeye ihtiyacın olur.{L3}Beğendiğin bir şey seç[...]{END}"
+    },
+    {
+      "id": 352,
+      "hexId": "0x160",
+      "en": "Hi, may I help you?  You can{L2}open two chests for 30 Rupees.{L3}Why don't you play?{WAITKEY}{SCROLL}What will you do?{SCROLL}    > Play here{SCROLL}       Maybe next time{CHOOSE}{END}",
+      "tr": "Selam, yardımcı olabilir miyim?{L2}30 Rupiye iki sandık{L3}açabilirsin. Oynamaz mısın?{WAITKEY}{SCROLL}Ne yapacaksın?{SCROLL}    > Burada oyna{SCROLL}       Belki başka zaman{CHOOSE}{END}"
+    },
+    {
+      "id": 353,
+      "hexId": "0x161",
+      "en": "Well, come back and play some{L2}time.  I'll be waiting for you.{L3}Until then, good bye!{END}",
+      "tr": "Peki, başka bir zaman yine gel{L2}de oyna. Seni bekliyor olacağım.{L3}O zamana dek hoşça kal!{END}"
+    },
+    {
+      "id": 354,
+      "hexId": "0x162",
+      "en": "Hey kid!{L2}You can open a chest after{L3}paying Rupees!{END}",
+      "tr": "Hey ufaklık!{L2}Sandığı ancak Rupileri{L3}ödedikten sonra açabilirsin!{END}"
+    },
+    {
+      "id": 355,
+      "hexId": "0x163",
+      "en": "You can't open any more{L2}chests.  The game is over.{END}",
+      "tr": "Artık daha fazla sandık{L2}açamazsın. Oyun bitti.{END}"
+    },
+    {
+      "id": 356,
+      "hexId": "0x164",
+      "en": "All right, kid.{L2}Choose well!  Good luck!{END}",
+      "tr": "Pekala ufaklık.{L2}İyi seç! Bol şans!{END}"
+    },
+    {
+      "id": 357,
+      "hexId": "0x165",
+      "en": "May I help you?  Select the{L2}thing you like (Press the [A]{L3}Button).  Prices as marked!{END}",
+      "tr": "Yardımcı olabilir miyim?{L2}İstediğini seç ([A] Tuşuna{L3}bas). Fiyatlar yazılıdır!{END}"
+    },
+    {
+      "id": 358,
+      "hexId": "0x166",
+      "en": "You don't need that item[...]{L2}Why not select something else?{END}",
+      "tr": "Bu eşyaya ihtiyacın yok[...]{L2}Başka bir şey seçsen?{END}"
+    },
+    {
+      "id": 359,
+      "hexId": "0x167",
+      "en": "Thank you very much.{L2}Whenever you lose your shield,{L3}come back here again.{END}",
+      "tr": "Çok teşekkür ederim.{L2}Kalkanını ne zaman kaybedersen{L3}yine buraya gel.{END}"
+    },
+    {
+      "id": 360,
+      "hexId": "0x168",
+      "en": "Thank you very much.{L2}This is the Medicine of Life.{L3}It helps you recover your Life.{END}",
+      "tr": "Çok teşekkür ederim.{L2}Bu bir Yaşam İksiri.{L3}Canını yenilemeni sağlar.{END}"
+    },
+    {
+      "id": 361,
+      "hexId": "0x169",
+      "en": "Thank you very much.{L2}These are Arrows.  You can't{L3}use them without a Bow.{END}",
+      "tr": "Çok teşekkür ederim.{L2}Bunlar Ok. Yay olmadan onları{L3}kullanamazsın.{END}"
+    },
+    {
+      "id": 362,
+      "hexId": "0x16A",
+      "en": "These are Bombs.{L2}Did you know you can pick up{L3}a Bomb you already placed ?{WAITKEY}{SCROLL}(Press the [A] Button).{END}",
+      "tr": "Bunlar Bomba.{L2}Yere koyduğun bir Bombayı{L3}tekrar alabileceğini biliyor{WAITKEY}{SCROLL}muydun? ([A] Tuşuna bas).{END}"
+    },
+    {
+      "id": 363,
+      "hexId": "0x16B",
+      "en": "Thank you very much.{L2}That is a Bee.  Don't ask me{L3}what it is used for, either.{END}",
+      "tr": "Çok teşekkür ederim.{L2}O bir Arı. Ne işe yaradığını{L3}bana da sorma sakın.{END}"
+    },
+    {
+      "id": 364,
+      "hexId": "0x16C",
+      "en": "Thank you very much.{L2}You can recover one Heart.{END}",
+      "tr": "Çok teşekkür ederim.{L2}Bir Kalp yenileyebilirsin.{END}"
+    },
+    {
+      "id": 365,
+      "hexId": "0x16D",
+      "en": "No no no[...]  I can't sell the{L2}merchandise because you don't{L3}have an empty bottle.{END}",
+      "tr": "Hayır hayır hayır[...] Boş bir{L2}şişen olmadığı için bu malı{L3}sana satamam.{END}"
+    },
+    {
+      "id": 366,
+      "hexId": "0x16E",
+      "en": "You can't carry any more{L2}now, but you may need{L3}some later!{END}",
+      "tr": "Şu an daha fazla taşıyamazsın{L2}ama daha sonra işine{L3}yarayabilir!{END}"
+    },
+    {
+      "id": 367,
+      "hexId": "0x16F",
+      "en": "I never imagined a boy like you{L2}could give me so much trouble.{L3}It's unbelievable that you{WAITKEY}{SCROLL}defeated my alterego, Agahnim{SCROLL}the Dark Wizard, twice!{WAITKEY}{SCROLL}But I will never give you the{SCROLL}Triforce.  I will destroy you{SCROLL}and make my wish to conquer{WAITKEY}{SCROLL}both Light and Dark Worlds{SCROLL}come true without delay.{END}",
+      "tr": "Senin gibi bir çocuğun bana{L2}bu kadar sorun çıkaracağını{L3}hiç düşünmemiştim.{WAITKEY}{SCROLL}Karanlık Büyücü olan diğer{SCROLL}benliğim Agahnim'i iki kez{SCROLL}yenmiş olman inanılmaz!{WAITKEY}{SCROLL}Ama Triforce'u sana asla{SCROLL}vermeyeceğim. Seni yok edip{SCROLL}Aydınlık ve Karanlık Dünya'yı{WAITKEY}{SCROLL}fethetme dileğimi gecikmeden{SCROLL}gerçekleştireceğim.{END}"
+    },
+    {
+      "id": 368,
+      "hexId": "0x170",
+      "en": "You are doing well, lad.  But{L2}can you break through this{L3}secret technique of Darkness?{WAITKEY}{SCROLL}En Garde!{END}",
+      "tr": "İyi gidiyorsun delikanlı. Ama{L2}bu gizli Karanlık tekniğini{L3}aşabilecek misin?{WAITKEY}{SCROLL}Savun kendini!{END}"
+    },
+    {
+      "id": 369,
+      "hexId": "0x171",
+      "en": "Hey kid, this is a secret hide-{L2}out for a gang of thieves!{L3}Don't enter without permission!{WAITKEY}{SCROLL}By the way, I heard that one{SCROLL}of our ex-members is staying{SCROLL}at the entrance to the Desert.{END}",
+      "tr": "Hey ufaklık, burası bir hırsız{L2}çetesinin gizli sığınağı!{L3}İzinsiz içeri girme!{WAITKEY}{SCROLL}Bu arada eski üyelerimizden{SCROLL}birinin Çöl girişinde kaldığını{SCROLL}duydum.{END}"
+    },
+    {
+      "id": 370,
+      "hexId": "0x172",
+      "en": "Yo {NAME}!  This house used{L2}to be a hideout for a gang of{L3}thieves.{WAITKEY}{SCROLL}What was their leader's name[...]{SCROLL}Oh yeah, his name was Blind and{SCROLL}he hated bright light a lot.{END}",
+      "tr": "Selam {NAME}! Bu ev eskiden{L2}bir hırsız çetesinin{L3}sığınağıydı.{WAITKEY}{SCROLL}Liderlerinin adı neydi[...]{SCROLL}Ha evet, adı Blind idi ve{SCROLL}parlak ışıktan nefret ederdi.{END}"
+    },
+    {
+      "id": 371,
+      "hexId": "0x173",
+      "en": "{SPEED:02}{POS:00}{WINDOW:02}Welcome, {NAME}[...]{L2}I   am   the   Essence   Of   The{L3}Triforce.{WAITKEY}{SCROLL}[...]   [...]   [...]{SPEED:01}{WAITKEY}{L1}                                          {L2}                                          {L3}                                          {SPEED:02}{L1}The Triforce will grant the{L2}wishes in the heart and mind of{L3}the person who touches it.{SPEED:01}{WAITKEY}{L1}                                          {L2}                                          {L3}                                          {SPEED:02}{L1}If a person with a good heart{L2}touches it, it will make his good{L3}wishes come true[...]  If an evil-{WAITKEY}{SCROLL}hearted person touches it, it{SCROLL}grants his evil wishes.{SPEED:01}{WAITKEY}{L1}                                          {L2}                                          {L3}                                          {SPEED:02}{L1}The stronger the wish, the{L2}more powerful the Triforce's{L3}expression of that wish.{SPEED:01}{WAITKEY}{L1}                                          {L2}                                          {L3}                                          {SPEED:02}{L1}Ganon's wish was to conquer{L2}the world.  That wish changed{L3}the Golden Land to the Dark{WAITKEY}{SCROLL}World.{SPEED:01}{WAITKEY}{L1}                                          {L2}                                          {L3}                                          {SPEED:02}{L1}Ganon was building up his{L2}power here so he could conquer{L3}the Light World and make his{WAITKEY}{SCROLL}wish come completely true.{SPEED:01}{WAITKEY}{L1}                                          {L2}                                          {L3}                                          {SPEED:02}{L1}But now, you have totally{L2}destroyed Ganon.  His Dark{L3}World will vanish.{SPEED:01}{WAITKEY}{L1}                                          {L2}                                          {L3}                                          {SPEED:02}{L1}The Triforce is waiting for a{L2}new owner.  Its Golden Power is{L3}in your hands[...]{SPEED:01}{WAITKEY}{L1}                                          {L2}                                          {L3}                                          {SPEED:02}{L1}Now, touch it with a wish in{L2}your heart.{L3}[...]  [...]  [...]  [...]{END}",
+      "tr": "{SPEED:02}{POS:00}{WINDOW:02}Hoş geldin, {NAME}[...]{L2}Ben   Triforce'un{L3}Özü'yüm.{WAITKEY}{SCROLL}[...]   [...]   [...]{SPEED:01}{WAITKEY}{L1}                                          {L2}                                          {L3}                                          {SPEED:02}{L1}Triforce, kendisine dokunan{L2}kişinin kalbindeki ve aklındaki{L3}dilekleri gerçekleştirir.{SPEED:01}{WAITKEY}{L1}                                          {L2}                                          {L3}                                          {SPEED:02}{L1}İyi kalpli biri ona dokunursa{L2}iyi dileklerini gerçeğe{L3}dönüştürür[...] Kötü kalpli biri{WAITKEY}{SCROLL}dokunursa onun kötü{SCROLL}dileklerini yerine getirir.{SPEED:01}{WAITKEY}{L1}                                          {L2}                                          {L3}                                          {SPEED:02}{L1}Dilek ne kadar güçlüyse{L2}Triforce da o dileği o denli{L3}kudretle gerçekleştirir.{SPEED:01}{WAITKEY}{L1}                                          {L2}                                          {L3}                                          {SPEED:02}{L1}Ganon'un dileği dünyayı{L2}fethetmekti. Bu dilek Altın{L3}Diyar'ı Karanlık Dünya'ya{WAITKEY}{SCROLL}dönüştürdü.{SPEED:01}{WAITKEY}{L1}                                          {L2}                                          {L3}                                          {SPEED:02}{L1}Ganon, Aydınlık Dünya'yı da{L2}fethedip dileğini tamamen{L3}gerçekleştirmek için burada{WAITKEY}{SCROLL}güç topluyordu.{SPEED:01}{WAITKEY}{L1}                                          {L2}                                          {L3}                                          {SPEED:02}{L1}Ama artık Ganon'u tamamen{L2}yok ettin. Onun Karanlık{L3}Dünya'sı silinip gidecek.{SPEED:01}{WAITKEY}{L1}                                          {L2}                                          {L3}                                          {SPEED:02}{L1}Triforce yeni bir sahip{L2}bekliyor. Altın Güç artık{L3}senin ellerinde[...]{SPEED:01}{WAITKEY}{L1}                                          {L2}                                          {L3}                                          {SPEED:02}{L1}Şimdi, kalbindeki dilekle{L2}ona dokun.{L3}[...]  [...]  [...]  [...]{END}"
+    },
+    {
+      "id": 372,
+      "hexId": "0x174",
+      "en": "All right! Take it, thief!{END}",
+      "tr": "Pekala! Al bakalım, hırsız!{END}"
+    },
+    {
+      "id": 373,
+      "hexId": "0x175",
+      "en": "Whoa[...]  I saw her.{L2}A very nice young lady at the{L3}Waterfall Of Wishing in the{WAITKEY}{SCROLL}hills where the river{SCROLL}begins[...]{SCROLL}{NAME}, you should meet her{WAITKEY}{SCROLL}at least once.  I'm sure you will{SCROLL}like her.{END}",
+      "tr": "Vay[...] Onu gördüm.{L2}Nehrin doğduğu tepelerdeki{L3}Dilek Şelalesi'nde çok hoş{WAITKEY}{SCROLL}bir genç hanım var[...]{SCROLL}{NAME}, onunla en az bir kez{SCROLL}tanışmalısın. Eminim ondan{WAITKEY}{SCROLL}hoşlanacaksın.{END}"
+    },
+    {
+      "id": 374,
+      "hexId": "0x176",
+      "en": "Take some Rupees, but don't{L2}tell anyone I gave them to you.{L3}Keep it between us, OK?{END}",
+      "tr": "Al biraz Rupi, ama bunları{L2}sana benim verdiğimi kimseye{L3}söyleme. Aramızda kalsın, ha?{END}"
+    },
+    {
+      "id": 375,
+      "hexId": "0x177",
+      "en": "Check out the cave east of{L2}Lake Hylia.  Strange and{L3}wonderful things live in it[...]{END}",
+      "tr": "Hylia Gölü'nün doğusundaki{L2}mağaraya bir göz at. İçinde{L3}garip ve harika şeyler var[...]{END}"
+    },
+    {
+      "id": 376,
+      "hexId": "0x178",
+      "en": "You can earn a lot of Rupees{L2}by defeating enemies.  It's{L3}the secret of my success[...]{END}",
+      "tr": "Düşmanları yenerek bir sürü{L2}Rupi kazanabilirsin. Başarımın{L3}sırrı budur[...]{END}"
+    },
+    {
+      "id": 377,
+      "hexId": "0x179",
+      "en": "{NAME}, did you know that if{L2}you destroy frozen enemies{L3}with the Hammer, you will often{WAITKEY}{SCROLL}get a Magic Decanter?{END}",
+      "tr": "{NAME}, donmuş düşmanları{L2}Büyü Çekici'yle parçalarsan{L3}sık sık Büyü Sürahisi{WAITKEY}{SCROLL}çıkacağını biliyor muydun?{END}"
+    },
+    {
+      "id": 378,
+      "hexId": "0x17A",
+      "en": "Tra la la, look for{L2}Sahasrahla.{L3}[...]  [...]  [...]{END}",
+      "tr": "Tra la la, ara bul{L2}Sahasrahla'yı.{L3}[...]  [...]  [...]{END}"
+    },
+    {
+      "id": 379,
+      "hexId": "0x17B",
+      "en": "Oh yah, you found Sahasrahla!{L2}[...]  [...]  [...]{L3}Good job la la!{END}",
+      "tr": "Oh ya, Sahasrahla'yı buldun!{L2}[...]  [...]  [...]{L3}Aferin sana la la!{END}"
+    },
+    {
+      "id": 380,
+      "hexId": "0x17C",
+      "en": "I'm sorry, but you don't{L2}seem to have enough Rupees[...]{END}",
+      "tr": "Üzgünüm, ama görünüşe göre{L2}yeterli Rupin yok[...]{END}"
+    },
+    {
+      "id": 381,
+      "hexId": "0x17D",
+      "en": "Cluck cluck[...]  What?!{L2}You turned me into a human.{L3}I can even speak!{WAITKEY}{SCROLL}Aha, it must be you who is{SCROLL}always teasing my friends.{SCROLL}The Weathercock is always{WAITKEY}{SCROLL}watching you harass them.{SCROLL}Well, this human shape is{SCROLL}uncomfortable for me.{WAITKEY}{SCROLL}Ahhh, I want to be a chicken{SCROLL}again!  Cluck cluck[...]{END}",
+      "tr": "Gıt gıt gıdak[...] Ne?!{L2}Beni insana dönüştürdün.{L3}Konuşabiliyorum bile!{WAITKEY}{SCROLL}Aha, arkadaşlarımı sürekli{SCROLL}kızdıran kişi sensin demek.{SCROLL}Rüzgar Gülü onları rahatsız{WAITKEY}{SCROLL}ettiğini hep izliyor.{SCROLL}Neyse, bu insan hali bana{SCROLL}hiç rahat gelmedi.{WAITKEY}{SCROLL}Ahhh, yine tavuk olmak{SCROLL}istiyorum! Gıt gıt gıdak[...]{END}"
+    },
+    {
+      "id": 382,
+      "hexId": "0x17E",
+      "en": "Pay me 20 Rupees and I'll let{L2}you open one chest.  You can{L3}keep what is inside.{WAITKEY}{SCROLL}What will you do?{SCROLL}    >  Open A Chest{SCROLL}        Escape{CHOOSE}{END}",
+      "tr": "Bana 20 Rupi öde, bir sandık{L2}açmana izin vereyim. İçinden{L3}çıkan senin olur.{WAITKEY}{SCROLL}Ne yapacaksın?{SCROLL}    >  Bir Sandık Aç{SCROLL}        Vazgeç{CHOOSE}{END}"
+    },
+    {
+      "id": 383,
+      "hexId": "0x17F",
+      "en": "All right!  Open the chest you{L2}like!{END}",
+      "tr": "Pekala! İstediğin sandığı{L2}aç bakalım!{END}"
+    },
+    {
+      "id": 384,
+      "hexId": "0x180",
+      "en": "Oh, I see[...]  Too bad.{L2}Drop by again after collecting{L3}Rupees.{END}",
+      "tr": "Ah, anladım[...] Ne yazık.{L2}Biraz Rupi biriktirdikten{L3}sonra yine uğra.{END}"
+    },
+    {
+      "id": 385,
+      "hexId": "0x181",
+      "en": "For 100 Rupees, I'll let you{L2}open one chest and keep the{L3}treasure that is inside.{WAITKEY}{SCROLL}What will you do?{SCROLL}    >  Open A Chest{SCROLL}        Escape{CHOOSE}{END}",
+      "tr": "100 Rupi karşılığında bir{L2}sandık açıp içindeki hazineyi{L3}almana izin veririm.{WAITKEY}{SCROLL}Ne yapacaksın?{SCROLL}    >  Bir Sandık Aç{SCROLL}        Vazgeç{CHOOSE}{END}"
+    },
+    {
+      "id": 386,
+      "hexId": "0x182",
+      "en": "Hi, {NAME}.  Sorry about my{L2}yard.  It's a little over{L3}grown.  Thanks for visiting.{WAITKEY}{SCROLL}I'm glad to have company to{SCROLL}talk to.  I will tell you an{SCROLL}interesting story.{WAITKEY}{SCROLL}There is a lake swimming with{SCROLL}Zoras at the source of the{SCROLL}river, but it is hard to find.{WAITKEY}{SCROLL}The treasure of Zora can turn{SCROLL}people into fish.  Heh heh heh.{SCROLL}I'd love to see that.{END}",
+      "tr": "Selam, {NAME}. Bahçem için{L2}kusura bakma, biraz bakımsız{L3}kaldı. Ziyaretin için sağ ol.{WAITKEY}{SCROLL}Sohbet edecek birinin olması{SCROLL}ne güzel. Sana ilginç bir{SCROLL}hikaye anlatacağım.{WAITKEY}{SCROLL}Nehrin kaynağında Zoraların{SCROLL}yüzdüğü bir göl var ama onu{SCROLL}bulmak hiç kolay değil.{WAITKEY}{SCROLL}Zora hazinesi insanları{SCROLL}balığa çevirebilirmiş. Heh heh.{SCROLL}Bunu görmeyi çok isterdim.{END}"
+    },
+    {
+      "id": 387,
+      "hexId": "0x183",
+      "en": "I haven't had a chance to trim{L2}my hedges recently.  Thanks{L3}for visiting anyway[...]{WAITKEY}{SCROLL}A while ago, there was a boy in{SCROLL}this village who could talk to{SCROLL}animals with his Flute.{WAITKEY}{SCROLL}He had a pet bird that flew{SCROLL}with him everywhere, but{SCROLL}he went to the mountain and{WAITKEY}{SCROLL}never returned.{END}",
+      "tr": "Son zamanlarda çitlerimi{L2}budamaya fırsat bulamadım.{L3}Yine de uğradığın için sağ ol[...]{WAITKEY}{SCROLL}Bir zamanlar bu köyde Flütüyle{SCROLL}hayvanlarla konuşabilen bir{SCROLL}çocuk yaşardı.{WAITKEY}{SCROLL}Her yere onunla uçan evcil bir{SCROLL}kuşu vardı, ama bir gün dağa{SCROLL}gitti ve bir daha hiç{WAITKEY}{SCROLL}dönmedi.{END}"
+    },
+    {
+      "id": 388,
+      "hexId": "0x184",
+      "en": "{POS:00}{SPEED:00}>Start From {NAME}'s House{L2}  Start From Sanctuary{CHOOSE2}{END}",
+      "tr": "{POS:00}{SPEED:00}>{NAME}'in Evinden Başla{L2}  Sığınak'tan Başla{CHOOSE2}{END}"
+    },
+    {
+      "id": 389,
+      "hexId": "0x185",
+      "en": "{POS:00}{SPEED:00}>Start From {NAME}'s House{L2}  Start From Sanctuary{L3}  Start From The Mountain Cave{CHOOSE3}{END}",
+      "tr": "{POS:00}{SPEED:00}>{NAME}'in Evinden Başla{L2}  Sığınak'tan Başla{L3}  Dağ Mağarası'ndan Başla{CHOOSE3}{END}"
+    },
+    {
+      "id": 390,
+      "hexId": "0x186",
+      "en": "{SPEED:00}> Continue Game{L2}   Save and Quit{CHOOSE2}{END}",
+      "tr": "{SPEED:00}> Oyuna Devam Et{L2}   Kaydet ve Çık{CHOOSE2}{END}"
+    },
+    {
+      "id": 391,
+      "hexId": "0x187",
+      "en": "Welcome to the treasure field.{L2}The object is to dig as many{L3}holes as you can in 30 seconds.{WAITKEY}{SCROLL}Any treasures you dig up will{SCROLL}be yours to keep.{SCROLL}It's only 80 Rupees to play.{WAITKEY}{SCROLL}What do you say?{SCROLL}    > I want to dig{SCROLL}       I don't want to dig{CHOOSE}{END}",
+      "tr": "Hazine tarlasına hoş geldin.{L2}Amaç 30 saniyede elinden{L3}geldiğince çok çukur kazmak.{WAITKEY}{SCROLL}Kazıp çıkardığın tüm hazineler{SCROLL}senin olur.{SCROLL}Oynamak sadece 80 Rupi.{WAITKEY}{SCROLL}Ne dersin?{SCROLL}    > Kazmak istiyorum{SCROLL}       Kazmak istemiyorum{CHOOSE}{END}"
+    },
+    {
+      "id": 392,
+      "hexId": "0x188",
+      "en": "Then I will lend you a shovel.{L2}When you have it in your hand,{L3}start digging! (Press the{WAITKEY}{SCROLL}[Y] Button to dig.){END}",
+      "tr": "Öyleyse sana bir kürek ödünç{L2}vereyim. Eline aldığında{L3}kazmaya başla! (Kazmak için{WAITKEY}{SCROLL}[Y] Tuşuna bas.){END}"
+    },
+    {
+      "id": 393,
+      "hexId": "0x189",
+      "en": "I see.  Then I give up.  Save{L2}some Rupees and come back.{END}",
+      "tr": "Anladım. Öyleyse vazgeçtim.{L2}Biraz Rupi biriktirip geri gel.{END}"
+    },
+    {
+      "id": 394,
+      "hexId": "0x18A",
+      "en": "OK!  Time's up, game over.{L2}Come back again.  Good bye[...]{END}",
+      "tr": "Tamam! Süre doldu, oyun bitti.{L2}Yine gel. Hoşça kal[...]{END}"
+    },
+    {
+      "id": 395,
+      "hexId": "0x18B",
+      "en": "Come back again!{L2}I will be waiting for you.{END}",
+      "tr": "Yine gel!{L2}Seni bekliyor olacağım.{END}"
+    },
+    {
+      "id": 396,
+      "hexId": "0x18C",
+      "en": "I can't tell you details, but{L2}it's not a convenient time for{L3}me now.  Come back here again.{WAITKEY}{SCROLL}Sorry.{END}",
+      "tr": "Sana ayrıntıları anlatamam ama{L2}şu an benim için uygun bir{L3}zaman değil. Sonra yine gel.{WAITKEY}{SCROLL}Kusura bakma.{END}"
+    }
+  ]
+}

@@ -1,0 +1,37 @@
+{
+  "description": "ALTTP USA v1.0 File Select (Ana Menü) & Pause Menu (Eşya Menüsü) sabit UI metinleri",
+  "fileSelect": [
+    { "id": "title_main",     "topPc": "0x662AC", "len": 14, "en": "PLAYER  SELECT",           "tr": "OYUNCU  SEÇİMİ" },
+    { "id": "main_copy",      "topPc": "0x662EC", "len": 12, "en": "COPY  PLAYER",             "tr": "OYUN KOPYALA" },
+    { "id": "main_erase",     "topPc": "0x66324", "len": 12, "en": "ERASE PLAYER",             "tr": "OYUNU SİL   " },
+    { "id": "erase_title",    "topPc": "0x6645A", "len": 12, "en": "ERASE PLAYER",             "tr": "OYUNU SİL   " },
+    { "id": "erase_q1",       "topPc": "0x66492", "len": 24, "en": "WHICH PLAYER DO YOU WANT", "tr": "HANGİ KAYDI SİLMEK     " },
+    { "id": "erase_q2",       "topPc": "0x664FA", "len": 10, "en": "TO ERASE ?",               "tr": "İSTERSİN ?" },
+    { "id": "erase_quit",     "topPc": "0x6652A", "len": 4,  "en": "QUIT",                     "tr": "ÇIK " },
+    { "id": "copy_title",     "topPc": "0x66640", "len": 12, "en": "COPY  PLAYER",             "tr": "OYUN KOPYALA" },
+    { "id": "copy_quit",      "topPc": "0x66678", "len": 4,  "en": "QUIT",                     "tr": "ÇIK " },
+    { "id": "copy_which",     "topPc": "0x66691", "len": 11, "en": "(WHICH?)   ",              "tr": "(HANGİSİ?) " },
+    { "id": "copy_towhich",   "topPc": "0x6673E", "len": 11, "en": "(TO WHICH?)",              "tr": "(NEREYE?)  " },
+    { "id": "copy_ok",        "topPc": "0x6524A", "len": 7,  "en": "COPY OK",                  "tr": "TAMAM! " },
+    { "id": "erase_confirm",  "topPc": "0x6543A", "len": 17, "en": "ERASE THIS PLAYER",        "tr": "BU KAYDI SİL!    " },
+    { "id": "register_name",  "topPc": "0x669C5", "len": 22, "en": " REGISTER  YOUR  NAME ",   "tr": "    ADINI  KAYDET     " },
+    { "id": "name_end_1",     "topPc": "0x66B99", "len": 9,  "en": "< >   END",                "tr": "< > BİTİR" },
+    { "id": "name_end_23",    "topPc": "0x66D19", "len": 23, "en": "< >   END     < >   END",  "tr": "< > BİTİR     < > BİTİR" }
+  ],
+  "pauseDoActions": [
+    { "id": "lift_2", "pc": "0x6F93B", "len": 5, "en": "LIFT{2D28}", "tr": "TASI{2D28}" },
+    { "id": "lift_3", "pc": "0x6F94F", "len": 5, "en": "LIFT{2D29}", "tr": "TASI{2D29}" },
+    { "id": "lift_1", "pc": "0x6F963", "len": 5, "en": "LIFT{2D27}", "tr": "TASI{2D27}" },
+    { "id": "read",   "pc": "0x6F977", "len": 5, "en": " READ",      "tr": " OKU " },
+    { "id": "talk",   "pc": "0x6F98B", "len": 5, "en": " TALK",      "tr": "KONUS" },
+    { "id": "pull",   "pc": "0x6F9B3", "len": 5, "en": "PULL ",      "tr": " CEK " },
+    { "id": "run",    "pc": "0x6F9C7", "len": 5, "en": " RUN ",      "tr": " KOS " },
+    { "id": "swim",   "pc": "0x6F9DB", "len": 5, "en": " SWIM",      "tr": " YUZ " }
+  ],
+  "pauseBoxHeaders": [
+    { "id": "pendants",      "pc": "0x6E876", "len": 8, "en": "PENDANTS",      "tr": "KOLYELER" },
+    { "id": "crystals",      "pc": "0x6E92A", "len": 8, "en": "CRYSTALS",      "tr": "KRISTAL " },
+    { "id": "equipment",     "pc": "0x6ED09", "len": 8, "en": "EQUIPMENT",     "tr": "EKIPMAN " },
+    { "id": "dungeon_items", "pc": "0x6ED19", "len": 8, "en": "DUNGEON ITEMS", "tr": "ZINDAN  " }
+  ]
+}
