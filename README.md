@@ -25,12 +25,12 @@ Bu proje, **The Legend of Zelda: A Link to the Past (USA v1.0, unheadered, CRC32
 ## Klasör Yapısı
 
 ```text
-asm/            # 65816 ASM kaynak dosyaları (text_relocation + 4 QoL yaması)
-font/           # 12 Türkçe karakterin piksel sanatı (turkish_glyphs.json), tablo ve önizleme
-text/           # Düzenlenebilir metin dosyaları (dialogues.json, menu_items.json, ui_menus.json, dictionary.json)
-tools/          # Node.js araç zinciri (derleyici, 65816 assembler, BPS/IPS üretici)
-build/          # Derlenen test ROM'u (ALTTP_TR_QoL_Test.sfc)
-patches/        # Dağıtıma hazır yamalar (ALTTP_TR_QoL_Test.bps & .ips)
+├── asm/            # 65816 ASM kaynak dosyaları (text_relocation + 4 QoL yaması)
+├── font/           # 12 Türkçe karakterin piksel sanatı (turkish_glyphs.json), tablo ve önizleme
+├── text/           # Düzenlenebilir metin dosyaları (dialogues.json, menu_items.json, ui_menus.json, dictionary.json)
+├── tools/          # Node.js araç zinciri (derleyici, 65816 assembler, BPS/IPS üretici)
+├── build/          # Derlenen test ROM'u (ALTTP_TR_QoL_Test.sfc)
+└── patches/        # Dağıtıma hazır yamalar (ALTTP_TR_QoL_Test.bps & .ips)
 ```
 
 ---
@@ -38,9 +38,9 @@ patches/        # Dağıtıma hazır yamalar (ALTTP_TR_QoL_Test.bps & .ips)
 ## Kullanım ve Yeniden Derleme
 
 ### Hızlı Kurulum (Derleme Yapmadan Doğrudan Oynamak İçin)
-Kod derlemekle uğraşmak istemiyorsanız **`project/patches/`** klasöründeki hazır yama dosyasını doğrudan kullanabilirsiniz:
-- **Önerilen (CRC32 doğrulamalı):** `project/patches/ALTTP_TR_QoL_Test.bps`
-- **Alternatif:** `project/patches/ALTTP_TR_QoL_Test.ips`
+Kod derlemekle uğraşmak istemiyorsanız **`patches/`** klasöründeki hazır yama dosyasını doğrudan kullanabilirsiniz:
+- **Önerilen (CRC32 doğrulamalı):** `patches/ALTTP_TR_QoL_Test.bps`
+- **Alternatif:** `patches/ALTTP_TR_QoL_Test.ips`
 
 [Flips](https://www.smwcentral.net/?p=section&a=details&id=11474) veya tarayıcı tabanlı [RomPatcher.js](https://www.marcrobledo.com/RomPatcher.js/) aracılığıyla bu `.bps` yamasını temiz **USA v1.0** ROM'unuza (`CRC32: 777AAC2F`, 1.048.576 byte, headersız) uygulayıp **Snes9x**, **bsnes**, **Mesen** veya **RetroArch** ile hemen oynayabilirsiniz.
 
@@ -53,13 +53,16 @@ Kod derlemekle uğraşmak istemiyorsanız **`project/patches/`** klasöründeki 
 
 2. **Orijinal ROM Dosyasını Yerleştirme:**
    - Telif hakları gereği orijinal ROM dosyası bu depoda yer almaz.
-   - `build.js` (`project/tools/rom_utils.js` üzerinden) orijinal ROM'u **`project/` klasörüyle aynı seviyedeki ana (kök) klasörde** ve **tam olarak şu isimle** arar:
+   - `build.js` (`tools/rom_utils.js` üzerinden) orijinal ROM'u **deponun ana (kök) klasöründe** (`tools/`, `patches/` ve `README.md` ile aynı dizinde) **tam olarak şu isimle** arar:
      ```text
      <depo-kök-klasörü>/
      ├── Legend of Zelda, The - A Link to the Past (USA).sfc   <-- Temiz USA v1.0 ROM buraya!
-     └── project/
-         ├── tools/build.js
-         └── ...
+     ├── asm/
+     ├── font/
+     ├── patches/
+     ├── text/
+     └── tools/
+         └── build.js
      ```
    - Dosya tam olarak **No-Intro USA v1.0 (unheadered / 512-byte SMC başlıksız)** olmalıdır:
      - **Dosya adı:** `Legend of Zelda, The - A Link to the Past (USA).sfc`
@@ -67,9 +70,9 @@ Kod derlemekle uğraşmak istemiyorsanız **`project/patches/`** klasöründeki 
      - **CRC32:** `777AAC2F`
 
 3. **Çeviri veya Font Düzenleme (İsteğe Bağlı):**
-   - Diyaloglar için `project/text/dialogues.json` dosyasındaki ilgili kaydın `"tr"` alanını düzenleyin.
-   - Pause Menüsü eşya isimleri için `project/text/menu_items.json` (`"trTop"` / `"trBot"`, satır başına en fazla 8 karakter) ve ana menü / kutu başlıkları için `project/text/ui_menus.json` dosyasını düzenleyin.
-   - Türkçe karakter piksel tasarımını değiştirmek isterseniz `project/font/turkish_glyphs.json` dosyasını düzenleyebilirsiniz.
+   - Diyaloglar için `text/dialogues.json` dosyasındaki ilgili kaydın `"tr"` alanını düzenleyin.
+   - Pause Menüsü eşya isimleri için `text/menu_items.json` (`"trTop"` / `"trBot"`, satır başına en fazla 8 karakter) ve ana menü / kutu başlıkları için `text/ui_menus.json` dosyasını düzenleyin.
+   - Türkçe karakter piksel tasarımını değiştirmek isterseniz `font/turkish_glyphs.json` dosyasını düzenleyebilirsiniz.
 
 4. **Tek Komutla Derleme ve Yama Üretme:**
    Ana (kök) klasörde terminal / PowerShell açıp şu komutu çalıştırın:
@@ -77,5 +80,5 @@ Kod derlemekle uğraşmak istemiyorsanız **`project/patches/`** klasöründeki 
    node tools/build.js
    ```
    Bu komut orijinal ROM'u bozmadan bellekte kopyasını alır, tüm Türkçe satır genişliklerini (`<= 168px`) ve 65816 ASM hook'larını doğrular, SNES checksum'ını günceller ve bit-birebir doğrulanmış çıktıları üretir:
-   - **Oynanabilir ROM:** `project/build/ALTTP_TR_QoL_Test.sfc`
-   - **Yama Dosyaları:** `project/patches/ALTTP_TR_QoL_Test.bps` ve `project/patches/ALTTP_TR_QoL_Test.ips`
+   - **Oynanabilir ROM:** `build/ALTTP_TR_QoL_Test.sfc`
+   - **Yama Dosyaları:** `patches/ALTTP_TR_QoL_Test.bps` ve `patches/ALTTP_TR_QoL_Test.ips`
