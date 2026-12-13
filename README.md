@@ -25,13 +25,12 @@ Bu proje, **The Legend of Zelda: A Link to the Past (USA v1.0, unheadered, CRC32
 ## Klasör Yapısı
 
 ```text
-project/
-├── asm/            # 65816 ASM kaynak dosyaları (text_relocation + 4 QoL yaması)
-├── font/           # 12 Türkçe karakterin piksel sanatı (turkish_glyphs.json), tablo ve önizleme
-├── text/           # Düzenlenebilir metin dosyaları (dialogues.json, menu_items.json, ui_menus.json, dictionary.json)
-├── tools/          # Node.js araç zinciri (derleyici, 65816 assembler, BPS/IPS üretici)
-├── build/          # Derlenen test ROM'u (ALTTP_TR_QoL_Test.sfc)
-└── patches/        # Dağıtıma hazır yamalar (ALTTP_TR_QoL_Test.bps & .ips)
+asm/            # 65816 ASM kaynak dosyaları (text_relocation + 4 QoL yaması)
+font/           # 12 Türkçe karakterin piksel sanatı (turkish_glyphs.json), tablo ve önizleme
+text/           # Düzenlenebilir metin dosyaları (dialogues.json, menu_items.json, ui_menus.json, dictionary.json)
+tools/          # Node.js araç zinciri (derleyici, 65816 assembler, BPS/IPS üretici)
+build/          # Derlenen test ROM'u (ALTTP_TR_QoL_Test.sfc)
+patches/        # Dağıtıma hazır yamalar (ALTTP_TR_QoL_Test.bps & .ips)
 ```
 
 ---
