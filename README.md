@@ -74,7 +74,7 @@ Kod derlemekle uğraşmak istemiyorsanız **`project/patches/`** klasöründeki 
 4. **Tek Komutla Derleme ve Yama Üretme:**
    Ana (kök) klasörde terminal / PowerShell açıp şu komutu çalıştırın:
    ```bash
-   node project/tools/build.js
+   node tools/build.js
    ```
    Bu komut orijinal ROM'u bozmadan bellekte kopyasını alır, tüm Türkçe satır genişliklerini (`<= 168px`) ve 65816 ASM hook'larını doğrular, SNES checksum'ını günceller ve bit-birebir doğrulanmış çıktıları üretir:
    - **Oynanabilir ROM:** `project/build/ALTTP_TR_QoL_Test.sfc`
