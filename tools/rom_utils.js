@@ -2,7 +2,12 @@ const fs = require('fs');
 const path = require('path');
 const crypto = require('crypto');
 
-const ORIGINAL_ROM_PATH = path.resolve(__dirname, '..', '..', 'Legend of Zelda, The - A Link to the Past (USA).sfc');
+const ROM_FILENAME = 'Legend of Zelda, The - A Link to the Past (USA).sfc';
+const ORIGINAL_ROM_CANDIDATES = [
+  path.resolve(__dirname, '..', ROM_FILENAME),
+  path.resolve(__dirname, '..', '..', ROM_FILENAME)
+];
+const ORIGINAL_ROM_PATH = ORIGINAL_ROM_CANDIDATES.find(p => fs.existsSync(p)) || ORIGINAL_ROM_CANDIDATES[0];
 const EXPECTED_CRC32 = 0x777AAC2F;
 const EXPECTED_SIZE = 1048576; // 1 MiB (unheadered)
 

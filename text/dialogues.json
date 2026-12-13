@@ -138,7 +138,7 @@
       "id": 22,
       "hexId": "0x016",
       "en": "Meet the elder of the village{L2}and get the Master Sword.{END}",
-      "tr": "Köyün bilgesiyle görüş ve{L2}Usta Kılıç'ı elde et.{END}"
+      "tr": "Köyün bilgesiyle görüş ve{L2}Master Sword'u elde et.{END}"
     },
     {
       "id": 23,
@@ -150,7 +150,7 @@
       "id": 24,
       "hexId": "0x018",
       "en": "I sense that a mighty evil{L2}force guides the wizard's{L3}actions and augments his{WAITKEY}{SCROLL}magical power.  The only{SCROLL}weapon potent enough to{SCROLL}defeat the wizard is the{WAITKEY}{SCROLL}legendary Master Sword.{SCROLL}It is said that the village elder{SCROLL}is a descendant of one of the{WAITKEY}{SCROLL}seven wise men.  Maybe{SCROLL}he can tell you more[...]{SCROLL}I will mark his house on your{WAITKEY}{SCROLL}map.  But watch your every{SCROLL}move!  I am certain that the{SCROLL}castle soldiers will be looking{WAITKEY}{SCROLL}for you now!  [...]    [...]    [...]{SFX:2D}{SCROLL}I will hide Princess Zelda here.{SCROLL}Do not worry!  Seek the elder!{WAITKEY}{SCROLL}[...]    [...]    [...]{SCROLL}Do you understand?{SCROLL}    > Yes{SCROLL}       Not at all{CHOOSE}{END}",
-      "tr": "Büyücünün eylemlerini yöneten{L2}ve büyüsüne güç katan karanlık{L3}bir kudret hissediyorum.{WAITKEY}{SCROLL}Büyücüyü alt edebilecek tek{SCROLL}silah, efsanevi Usta Kılıç'tır.{SCROLL}Köy bilgesinin Yedi Bilge'den{WAITKEY}{SCROLL}birinin soyundan geldiği{SCROLL}söylenir. Belki sana daha fazla{SCROLL}bilgi verebilir[...]{WAITKEY}{SCROLL}Evini haritada işaretleyeceğim.{SCROLL}Ama her adımına dikkat et!{SCROLL}Kaledeki askerler kesinlikle{WAITKEY}{SCROLL}seni arıyor olacaktır![...]{SFX:2D}{SCROLL}Prenses Zelda'yı burada{SCROLL}saklayacağım. Endişelenme!{WAITKEY}{SCROLL}Hemen bilgeyi bul!{SCROLL}[...]    [...]    [...]{WAITKEY}{SCROLL}Anlaşıldı mı?{SCROLL}    > Evet{SCROLL}       Hiç anlamadım{CHOOSE}{END}"
+      "tr": "Büyücünün eylemlerini yöneten{L2}ve büyüsüne güç katan karanlık{L3}bir kudret hissediyorum.{WAITKEY}{SCROLL}Büyücüyü alt edebilecek tek{SCROLL}silah, efsanevi Master Sword.{SCROLL}Köy bilgesinin Yedi Bilge'den{WAITKEY}{SCROLL}birinin soyundan geldiği{SCROLL}söylenir. Belki sana daha fazla{SCROLL}bilgi verebilir[...]{WAITKEY}{SCROLL}Evini haritada işaretleyeceğim.{SCROLL}Ama her adımına dikkat et!{SCROLL}Kaledeki askerler kesinlikle{WAITKEY}{SCROLL}seni arıyor olacaktır![...]{SFX:2D}{SCROLL}Prenses Zelda'yı burada{SCROLL}saklayacağım. Endişelenme!{WAITKEY}{SCROLL}Hemen bilgeyi bul!{SCROLL}[...]    [...]    [...]{WAITKEY}{SCROLL}Anlaşıldı mı?{SCROLL}    > Evet{SCROLL}       Hiç anlamadım{CHOOSE}{END}"
     },
     {
       "id": 25,
@@ -162,7 +162,7 @@
       "id": 26,
       "hexId": "0x01A",
       "en": "Take the three Pendants into{L2}the Lost Woods.  The Master{L3}Sword awaits you there.{END}",
-      "tr": "Üç Kolyeyi Kayıp Orman'a{L2}götür. Usta Kılıç orada{L3}seni bekliyor.{END}"
+      "tr": "Üç Kolyeyi Kayıp Orman'a{L2}götür. Master Sword orada{L3}seni bekliyor.{END}"
     },
     {
       "id": 27,
@@ -240,7 +240,7 @@
       "id": 39,
       "hexId": "0x027",
       "en": "{NAME}, you are wonderful!{L2}As I thought, you have the{L3}power of the Hero inside you!{WAITKEY}{SCROLL}Now, you should get the Master{SCROLL}Sword.  I am confident that you{SCROLL}can defeat the evil wizard!{END}",
-      "tr": "{NAME}, harikasın!{L2}Tahmin ettiğim gibi, içinde{L3}Kahramanın gücü varmış!{WAITKEY}{SCROLL}Artık Usta Kılıç'ı almalısın.{SCROLL}Kötü büyücüyü yenebileceğine{SCROLL}yürekten inanıyorum!{END}"
+      "tr": "{NAME}, harikasın!{L2}Tahmin ettiğim gibi, içinde{L3}Kahramanın gücü varmış!{WAITKEY}{SCROLL}Artık Master Sword'u almalısın.{SCROLL}Kötü büyücüyü yenebileceğine{SCROLL}yürekten inanıyorum!{END}"
     },
     {
       "id": 40,
@@ -264,13 +264,13 @@
       "id": 43,
       "hexId": "0x02B",
       "en": "Who? Oh, it's you, {NAME}!{L2}What can I do for you, young{L3}man?  The elder?  Oh, no one{WAITKEY}{SCROLL}has seen him since the wizard{SCROLL}began collecting victims[...]{SCROLL}[...]   [...]   [...]{WAITKEY}{SCROLL}What?  Master Sword?  Well, I{SCROLL}don't remember the details{SCROLL}exactly, but[...]{END}",
-      "tr": "Kim o? Ah, sensin {NAME}!{L2}Senin için ne yapabilirim genç{L3}adam? Bilge mi? Ah, büyücü{WAITKEY}{SCROLL}kurbanlarını toplamaya{SCROLL}başladığından beri kimse onu{SCROLL}görmedi[...]   [...]   [...]{WAITKEY}{SCROLL}Ne? Usta Kılıç mı? Şey,{SCROLL}ayrıntıları tam olarak{SCROLL}hatırlamıyorum ama[...]{END}"
+      "tr": "Kim o? Ah, sensin {NAME}!{L2}Senin için ne yapabilirim genç{L3}adam? Bilge mi? Ah, büyücü{WAITKEY}{SCROLL}kurbanlarını toplamaya{SCROLL}başladığından beri kimse onu{SCROLL}görmedi[...]   [...]   [...]{WAITKEY}{SCROLL}Ne? Master Sword mu? Şey,{SCROLL}ayrıntıları tam olarak{SCROLL}hatırlamıyorum ama[...]{END}"
     },
     {
       "id": 44,
       "hexId": "0x02C",
       "en": "Long ago, a prosperous people{L2}known as the Hylia inhabited{L3}this land[...]{WAITKEY}{SCROLL}Legends tell of many treasures{SCROLL}that the Hylia hid throughout{SCROLL}the land[...]{WAITKEY}{SCROLL}The Master Sword, a mighty{SCROLL}blade forged against those{SCROLL}with evil hearts, is one of{WAITKEY}{SCROLL}them.  People say that now it{SCROLL}is sleeping deep in the forest[...]{SCROLL}[...] [...] [...]{WAITKEY}{SCROLL}Do you understand the legend?{SCROLL}    > Yes{SCROLL}       Not at all{CHOOSE}{END}",
-      "tr": "Çok eskiden, Hylialılar diye{L2}bilinen refah içinde bir halk{L3}bu topraklarda yaşardı[...]{WAITKEY}{SCROLL}Efsaneler, Hylialıların bu{SCROLL}diyara pek çok hazine{SCROLL}sakladığını anlatır[...]{WAITKEY}{SCROLL}Kötü kalplilere karşı dövülmüş{SCROLL}kudretli kılıç Usta Kılıç da{SCROLL}onlardan biridir.{WAITKEY}{SCROLL}İnsanlar onun artık ormanın{SCROLL}derinliklerinde uyuduğunu{SCROLL}söyler[...] [...] [...]{WAITKEY}{SCROLL}Efsaneyi anladın mı?{SCROLL}    > Evet{SCROLL}       Hiç anlamadım{CHOOSE}{END}"
+      "tr": "Çok eskiden, Hylialılar diye{L2}bilinen refah içinde bir halk{L3}bu topraklarda yaşardı[...]{WAITKEY}{SCROLL}Efsaneler, Hylialıların bu{SCROLL}diyara pek çok hazine{SCROLL}sakladığını anlatır[...]{WAITKEY}{SCROLL}Kötü kalplilere karşı dövülmüş{SCROLL}kudretli Master Sword da{SCROLL}onlardan biridir.{WAITKEY}{SCROLL}İnsanlar onun artık ormanın{SCROLL}derinliklerinde uyuduğunu{SCROLL}söyler[...] [...] [...]{WAITKEY}{SCROLL}Efsaneyi anladın mı?{SCROLL}    > Evet{SCROLL}       Hiç anlamadım{CHOOSE}{END}"
     },
     {
       "id": 45,
@@ -552,7 +552,7 @@
       "id": 91,
       "hexId": "0x05B",
       "en": "You won the Pendant Of Wisdom!{L2}With this, you have collected{L3}all three Pendants!  Go now to{WAITKEY}{SCROLL}the Lost Woods to get{SCROLL}the Master Sword!{END}",
-      "tr": "Bilgelik Kolyesi'ni kazandın!{L2}Böylece üç Kolyenin hepsini{L3}topladın! Şimdi Usta Kılıç'ı{WAITKEY}{SCROLL}almak için Kayıp Orman'a git!{END}"
+      "tr": "Bilgelik Kolyesi'ni kazandın!{L2}Böylece üç Kolyenin hepsini{L3}topladın! Şimdi Master Sword'u{WAITKEY}{SCROLL}almak için Kayıp Orman'a git!{END}"
     },
     {
       "id": 92,
@@ -672,13 +672,13 @@
       "id": 111,
       "hexId": "0x06F",
       "en": "This is it!  The Master Sword!{L2}[...]  [...]  [...]{L3}No, this can't be it[...] Too bad.{END}",
-      "tr": "İşte bu! Usta Kılıç!{L2}[...]  [...]  [...]{L3}Hayır, bu olamaz[...] Ne yazık.{END}"
+      "tr": "İşte bu! Master Sword!{L2}[...]  [...]  [...]{L3}Hayır, bu olamaz[...] Ne yazık.{END}"
     },
     {
       "id": 112,
       "hexId": "0x070",
       "en": "{WINDOW:02}{SPEED:03}Suddenly, Sahasrahla contacts{L2}you telepathically[...]{L3}[...]  [...]  [...]{WAITKEY}{SCROLL}{NAME}, it is extraordinary{SCROLL}that you won the Master Sword{SCROLL}that makes evil retreat[...]{WAITKEY}{SCROLL}With this shining sword, I{SCROLL}believe you can deflect the{SCROLL}wizard's evil powers.{WAITKEY}{SCROLL}{SCROLL}The destiny of this land{SCROLL}is in your hands.{WAITKEY}{SCROLL}Please, {NAME}[...]{END}",
-      "tr": "{WINDOW:02}{SPEED:03}Ansızın Sahasrahla seninle{L2}telepati yoluyla konuşur[...]{L3}[...]  [...]  [...]{WAITKEY}{SCROLL}{NAME}, kötülüğü geri{SCROLL}püskürten Usta Kılıç'ı alman{SCROLL}olağanüstü bir şey[...]{WAITKEY}{SCROLL}Bu parıldayan kılıçla,{SCROLL}büyücünün kara güçlerini{SCROLL}savuşturacağına inanıyorum.{WAITKEY}{SCROLL}{SCROLL}Bu diyarın kaderi artık{SCROLL}senin ellerinde.{WAITKEY}{SCROLL}Lütfen, {NAME}[...]{END}"
+      "tr": "{WINDOW:02}{SPEED:03}Ansızın Sahasrahla seninle{L2}telepati yoluyla konuşur[...]{L3}[...]  [...]  [...]{WAITKEY}{SCROLL}{NAME}, kötülüğü püskürten{SCROLL}Master Sword'u alman çok{SCROLL}olağanüstü bir şey[...]{WAITKEY}{SCROLL}Bu parıldayan kılıçla,{SCROLL}büyücünün kara güçlerini{SCROLL}savuşturacağına inanıyorum.{WAITKEY}{SCROLL}{SCROLL}Bu diyarın kaderi artık{SCROLL}senin ellerinde.{WAITKEY}{SCROLL}Lütfen, {NAME}[...]{END}"
     },
     {
       "id": 113,
@@ -792,7 +792,7 @@
       "id": 131,
       "hexId": "0x083",
       "en": "You got the Pendant Of Power!{L2}You have now collected all{L3}three Pendants!  Go forth now{WAITKEY}{SCROLL}to the Lost Woods for the{SCROLL}Master Sword!{END}",
-      "tr": "Güç Kolyesi'ni aldın!{L2}Artık üç kolyenin hepsini{L3}topladın! Şimdi Usta Kılıç{WAITKEY}{SCROLL}için Kayıp Orman'a doğru{SCROLL}yola çık!{END}"
+      "tr": "Güç Kolyesi'ni aldın!{L2}Artık üç kolyenin hepsini{L3}topladın! Şimdi Master Sword{WAITKEY}{SCROLL}için Kayıp Orman'a doğru{SCROLL}yola çık!{END}"
     },
     {
       "id": 132,
@@ -1104,7 +1104,7 @@
       "id": 183,
       "hexId": "0x0B7",
       "en": "The Hero's triumph on{L2}Cataclysm's Eve{L3}Wins three symbols of virtue.{WAITKEY}{SCROLL}The Master Sword he will then{SCROLL}retrieve,{SCROLL}Keeping the Knight's line true.{END}",
-      "tr": "Felaket Arifesinde{L2}Kahramanın zaferi,{L3}Üç erdem nişanını getirir.{WAITKEY}{SCROLL}Usta Kılıç'ı kavrar eli,{SCROLL}Şövalye soyunu{SCROLL}sadakatle sürdürür.{END}"
+      "tr": "Felaket Arifesinde{L2}Kahramanın zaferi,{L3}Üç erdem nişanını getirir.{WAITKEY}{SCROLL}Master Sword'u kavrar eli,{SCROLL}Şövalye soyunu{SCROLL}sadakatle sürdürür.{END}"
     },
     {
       "id": 184,
@@ -1164,7 +1164,7 @@
       "id": 193,
       "hexId": "0x0C1",
       "en": "{WINDOW:02}Listen well, {NAME}.{L2}Even with the Master Sword,{L3}you cannot inflict physical{WAITKEY}{SCROLL}harm on the wizard.{SCROLL}You must find a way to return{SCROLL}his own evil magic power to him.{END}",
-      "tr": "{WINDOW:02}İyi dinle, {NAME}.{L2}Usta Kılıç ile bile büyücüye{L3}fiziksel zarar veremezsin.{WAITKEY}{SCROLL}Kendi kötü büyü gücünü ona{SCROLL}geri döndürmenin bir yolunu{SCROLL}bulmalısın.{END}"
+      "tr": "{WINDOW:02}İyi dinle, {NAME}.{L2}Master Sword ile bile büyücüye{L3}fiziksel zarar veremezsin.{WAITKEY}{SCROLL}Kendi kötü büyü gücünü ona{SCROLL}geri döndürmenin bir yolunu{SCROLL}bulmalısın.{END}"
     },
     {
       "id": 194,
@@ -1446,7 +1446,7 @@
       "id": 240,
       "hexId": "0x0F0",
       "en": "{POS:01}Hocus pocus!{L2}Even the mighty Master Sword{L3}cannot harm the wizard's body.{END}",
-      "tr": "{POS:01}Hokus pokus!{L2}Kudretli Usta Kılıç bile{L3}büyücünün bedenine zarar{WAITKEY}{SCROLL}veremez.{END}"
+      "tr": "{POS:01}Hokus pokus!{L2}Kudretli Master Sword bile{L3}büyücünün bedenine zarar{WAITKEY}{SCROLL}veremez.{END}"
     },
     {
       "id": 241,
@@ -1626,13 +1626,13 @@
       "id": 270,
       "hexId": "0x10E",
       "en": "Hold up the Master Sword and{L2}you will get the magic of{L3}Ether.{END}",
-      "tr": "Usta Kılıç'ı havaya kaldır,{L2}Ether büyüsünü{L3}kazanacaksın.{END}"
+      "tr": "Master Sword'u havaya kaldır,{L2}Ether büyüsünü{L3}kazanacaksın.{END}"
     },
     {
       "id": 271,
       "hexId": "0x10F",
       "en": "Hold up the Master Sword and{L2}you will get the magic of{L3}Bombos.{END}",
-      "tr": "Usta Kılıç'ı havaya kaldır,{L2}Bombos büyüsünü{L3}kazanacaksın.{END}"
+      "tr": "Master Sword'u havaya kaldır,{L2}Bombos büyüsünü{L3}kazanacaksın.{END}"
     },
     {
       "id": 272,
@@ -1770,7 +1770,7 @@
       "id": 294,
       "hexId": "0x126",
       "en": "You have collected the three{L2}Pendants.{L3}If you are indeed the Hero who{WAITKEY}{SCROLL}has Wisdom, Courage and Power,{SCROLL}the Master Sword sleeping in{SCROLL}the forest will be yours.{END}",
-      "tr": "Üç Kolyeyi de topladın.{L2}Eğer gerçekten Bilgelik,{L3}Cesaret ve Güç sahibi{WAITKEY}{SCROLL}Kahraman sensen, ormanda{SCROLL}uyuyan Usta Kılıç senin{SCROLL}olacaktır.{END}"
+      "tr": "Üç Kolyeyi de topladın.{L2}Eğer gerçekten Bilgelik,{L3}Cesaret ve Güç sahibi{WAITKEY}{SCROLL}Kahraman sensen, ormanda{SCROLL}uyuyan Master Sword senin{SCROLL}olacaktır.{END}"
     },
     {
       "id": 295,

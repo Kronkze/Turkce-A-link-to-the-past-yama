@@ -1,0 +1,4 @@
+# Telif hakkı koruması: Orijinal ve derlenen ROM dosyalarını dışla
+*.sfc
+*.smc
+build/
